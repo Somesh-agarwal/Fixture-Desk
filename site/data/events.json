@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T15:26:20Z",
+ "generated_utc": "2026-11-29T23:03:16Z",
  "note": "Collected automatically from the sources listed on each event.",
  "events": [
   {
@@ -346,7 +346,7 @@
    "venue": "Lusail International Circuit",
    "country": "Qatar",
    "round": "Round 22, Qatar Grand Prix (Race)",
-   "status": "Scheduled",
+   "status": "Awaiting Result",
    "notes": [],
    "uid": "f1-2026-22-race",
    "source_id": "f1",
