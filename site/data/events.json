@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T07:06:18Z",
+ "generated_utc": "2026-12-09T20:35:31Z",
  "note": "Collected automatically from the sources listed on each event.",
  "events": [
   {
@@ -346,8 +346,10 @@
    "venue": "Yas Marina Circuit",
    "country": "UAE",
    "round": "Round 23, Abu Dhabi Grand Prix (Race)",
-   "status": "Awaiting Result",
-   "notes": [],
+   "status": "Needs Review",
+   "notes": [
+    "No result found three days after the expected finish."
+   ],
    "uid": "f1-2026-23-race",
    "source_id": "f1",
    "sport": "Motorsport",
