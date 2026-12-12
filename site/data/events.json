@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T23:14:47Z",
+ "generated_utc": "2026-12-12T08:40:48Z",
  "note": "Collected automatically from the sources listed on each event.",
  "events": [
   {
@@ -281,7 +281,7 @@
      "tier": "Official"
     }
    ],
-   "verified": "2026-12-11",
+   "verified": "2026-12-12",
    "first_seen": "2026-10-01"
   },
   {
@@ -328,7 +328,7 @@
      "tier": "Official"
     }
    ],
-   "verified": "2026-12-11",
+   "verified": "2026-12-12",
    "first_seen": "2026-10-07"
   }
  ]
