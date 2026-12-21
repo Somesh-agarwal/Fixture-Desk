@@ -1,15 +1,15 @@
 {
- "last_run": "21 Dec 2026, 14:54 GMT",
- "last_run_utc": "2026-12-21T14:54:19Z",
+ "last_run": "21 Dec 2026, 23:30 GMT",
+ "last_run_utc": "2026-12-21T23:30:26Z",
  "failed": [
   "football-data.org",
   "CricketData.org",
   "Wikipedia: 2026 BWF World Tour",
   "Wikipedia: 2026 ATP Tour",
   "Wikipedia: 2026 WTA Tour",
-  "Wikipedia: 2025–26 Men's FIH Pro League",
+  "Wikipedia: 2025-26 Men's FIH Pro League",
   "Wikipedia: 2026 ISSF World Cup",
-  "Wikipedia: 2026–27 Indian Super League"
+  "Wikipedia: 2026-27 Indian Super League season"
  ],
  "sources": [
   {
@@ -40,25 +40,19 @@
    "name": "Wikipedia: 2026 ATP Tour",
    "ok": false,
    "count": 0,
-   "note": "AI extraction unavailable this run"
+   "note": "KeyError: 'query'"
   },
   {
    "name": "Wikipedia: 2026 WTA Tour",
    "ok": false,
    "count": 0,
-   "note": "AI extraction unavailable this run"
+   "note": "KeyError: 'query'"
   },
   {
-   "name": "Wikipedia: 2025–26 Men's FIH Pro League",
+   "name": "Wikipedia: 2025-26 Men's FIH Pro League",
    "ok": false,
    "count": 0,
-   "note": "AI extraction unavailable this run"
-  },
-  {
-   "name": "Wikipedia: 2026 World Wrestling Championships",
-   "ok": true,
-   "count": 0,
-   "note": "no dates in the tracking window"
+   "note": "KeyError: 'query'"
   },
   {
    "name": "Wikipedia: 2026 ISSF World Cup",
@@ -67,27 +61,21 @@
    "note": "AI extraction unavailable this run"
   },
   {
-   "name": "Wikipedia: 2026–27 Indian Super League",
+   "name": "Wikipedia: 2026-27 Indian Super League season",
    "ok": false,
    "count": 0,
-   "note": "AI extraction unavailable this run"
-  },
-  {
-   "name": "Wikipedia: End-of-year rugby union internationals",
-   "ok": true,
-   "count": 0,
-   "note": "no dates in the tracking window"
+   "note": "KeyError: 'query'"
   },
   {
    "name": "News: BBC Sport",
    "ok": true,
-   "count": 34,
+   "count": 23,
    "note": ""
   },
   {
    "name": "News: BBC Sport Cricket",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "note": ""
   },
   {
@@ -99,19 +87,19 @@
   {
    "name": "News: Google News: Indian sport",
    "ok": true,
-   "count": 38,
+   "count": 19,
    "note": ""
   },
   {
    "name": "News: Google News: Indian cricket",
    "ok": true,
-   "count": 85,
+   "count": 45,
    "note": ""
   },
   {
    "name": "News: Google News: sport controversy",
    "ok": true,
-   "count": 22,
+   "count": 17,
    "note": ""
   }
  ],
