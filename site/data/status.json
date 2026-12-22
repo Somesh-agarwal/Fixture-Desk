@@ -1,15 +1,15 @@
 {
- "last_run": "21 Dec 2026, 23:30 GMT",
- "last_run_utc": "2026-12-21T23:30:26Z",
+ "last_run": "22 Dec 2026, 03:30 GMT",
+ "last_run_utc": "2026-12-22T03:30:11Z",
  "failed": [
   "football-data.org",
   "CricketData.org",
   "Wikipedia: 2026 BWF World Tour",
   "Wikipedia: 2026 ATP Tour",
   "Wikipedia: 2026 WTA Tour",
-  "Wikipedia: 2025-26 Men's FIH Pro League",
+  "Wikipedia: 2025–26 Men's FIH Pro League",
   "Wikipedia: 2026 ISSF World Cup",
-  "Wikipedia: 2026-27 Indian Super League season"
+  "Wikipedia: 2026–27 Indian Super League"
  ],
  "sources": [
   {
@@ -40,19 +40,19 @@
    "name": "Wikipedia: 2026 ATP Tour",
    "ok": false,
    "count": 0,
-   "note": "KeyError: 'query'"
+   "note": "AI extraction unavailable this run"
   },
   {
    "name": "Wikipedia: 2026 WTA Tour",
    "ok": false,
    "count": 0,
-   "note": "KeyError: 'query'"
+   "note": "AI extraction unavailable this run"
   },
   {
-   "name": "Wikipedia: 2025-26 Men's FIH Pro League",
+   "name": "Wikipedia: 2025–26 Men's FIH Pro League",
    "ok": false,
    "count": 0,
-   "note": "KeyError: 'query'"
+   "note": "AI extraction unavailable this run"
   },
   {
    "name": "Wikipedia: 2026 ISSF World Cup",
@@ -61,45 +61,45 @@
    "note": "AI extraction unavailable this run"
   },
   {
-   "name": "Wikipedia: 2026-27 Indian Super League season",
+   "name": "Wikipedia: 2026–27 Indian Super League",
    "ok": false,
    "count": 0,
-   "note": "KeyError: 'query'"
+   "note": "AI extraction unavailable this run"
   },
   {
    "name": "News: BBC Sport",
    "ok": true,
-   "count": 23,
+   "count": 15,
    "note": ""
   },
   {
    "name": "News: BBC Sport Cricket",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "note": ""
   },
   {
    "name": "News: BBC Sport Football",
    "ok": true,
-   "count": 27,
+   "count": 23,
    "note": ""
   },
   {
    "name": "News: Google News: Indian sport",
    "ok": true,
-   "count": 19,
+   "count": 14,
    "note": ""
   },
   {
    "name": "News: Google News: Indian cricket",
    "ok": true,
-   "count": 45,
+   "count": 25,
    "note": ""
   },
   {
    "name": "News: Google News: sport controversy",
    "ok": true,
-   "count": 17,
+   "count": 6,
    "note": ""
   }
  ],
