@@ -1,6 +1,6 @@
 {
- "last_run": "23 Dec 2026, 13:33 GMT",
- "last_run_utc": "2026-12-23T13:33:44Z",
+ "last_run": "23 Dec 2026, 21:53 GMT",
+ "last_run_utc": "2026-12-23T21:53:24Z",
  "failed": [
   "football-data.org",
   "CricketData.org",
@@ -37,6 +37,12 @@
    "note": "RuntimeError: GitHub's AI service is not answering requests from this repository yet"
   },
   {
+   "name": "Wikipedia: 2026 Diamond League",
+   "ok": true,
+   "count": 0,
+   "note": "no dates in the tracking window"
+  },
+  {
    "name": "Wikipedia: 2026 ATP Tour",
    "ok": false,
    "count": 0,
@@ -69,37 +75,37 @@
   {
    "name": "News: BBC Sport",
    "ok": true,
-   "count": 38,
+   "count": 43,
    "note": ""
   },
   {
    "name": "News: BBC Sport Cricket",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "note": ""
   },
   {
    "name": "News: BBC Sport Football",
    "ok": true,
-   "count": 24,
+   "count": 26,
    "note": ""
   },
   {
    "name": "News: Google News: Indian sport",
    "ok": true,
-   "count": 30,
+   "count": 15,
    "note": ""
   },
   {
    "name": "News: Google News: Indian cricket",
    "ok": true,
-   "count": 82,
+   "count": 47,
    "note": ""
   },
   {
    "name": "News: Google News: sport controversy",
    "ok": true,
-   "count": 16,
+   "count": 18,
    "note": ""
   }
  ],
