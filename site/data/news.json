@@ -1,6 +1,883 @@
 {
- "generated_utc": "2026-12-29T14:53:02Z",
+ "generated_utc": "2026-12-29T22:40:01Z",
  "items": [
+  {
+   "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T22:32:54Z",
+   "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "Arsenal must use 'special talent' Dowman - Arteta",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T22:31:51Z",
+   "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "Electric Cross ends Greaves' dream run",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T22:29:51Z",
+   "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "uk",
+    "global"
+   ]
+  },
+  {
+   "title": "Five star Leeds thrash Hull to move into top four",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T22:29:08Z",
+   "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "Marmoush scores but Tottenham held at home by Brighton",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T22:29:05Z",
+   "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "'She's world class' - Greaves' historic run is just the start",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T22:21:16Z",
+   "summary": "If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "uk",
+    "global"
+   ]
+  },
+  {
+   "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T22:12:39Z",
+   "summary": "How Everton and Man City players rated following their Premier League match.",
+   "source": "BBC Sport Football",
+   "feed": "BBC Sport Football",
+   "regions": [
+    "uk",
+    "global"
+   ]
+  },
+  {
+   "title": "South Africa Women vs India Women, 2nd T20I: Kapp guides South Africa to 29 run win to level series 1-1 - Cricket World",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRDA2SjFYSi0yNVU4ME1IRUtSVk5IU25TM25YbGs0MVlIT041cjNhSF9laVlsQ2x3Y0ZMUlNGRmtMcEZ2TFVyUFJDZzhkT01ybXdEVFhlbG10UnRrV0RWeHlPQlpuRl9NMC1rVnNnTmZ1NkZUOUZGbTc1NnBic29zdS0wcnNFaDBnMC1haWpJTnhOSFZnRWJPeU9lZmZwWm9rY3lPV2lvZ0d2bk1sRkt5dkt3ZVpJTWRDcl9SZnF2VWlkSC0yZzlLdlE5elNzTmtGNFY5bk5VMVU?oc=5",
+   "published_utc": "2026-12-29T22:07:30Z",
+   "summary": "South Africa Women vs India Women, 2nd T20I: Kapp guides South Africa to 29 run win to level series 1-1 Cricket World",
+   "source": "Cricket World",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Amanjot Kaur speaks to the media following India's second T20I against South Africa - Cricket World",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTFRZ3VxLUt2X1R5WHlIZ0VsdnI5WXNZZFVGSXNMUGJ1VXNwN096OUd1Z3dkd05LLWMwdkwtRlN0OVl5aXFnOVBnbjU3MXBTUnRrblNTY0pMZ09RQjgxWl9qUFFvTmEyTWI0aE1CQVRYeGpuQ0h0V29reGwwbEJveUxkS2FEQ25jeHdRdXdXOTNZLWdrVkYwZWt5ZWp6LVFEN0RvQklTVFBNMnpoWUhRV1RjYVBSRU8zbXkwNUpvRQ?oc=5",
+   "published_utc": "2026-12-29T22:04:03Z",
+   "summary": "Amanjot Kaur speaks to the media following India's second T20I against South Africa Cricket World",
+   "source": "Cricket World",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Key questions for Wednesday's Scottish Premiership",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T22:01:57Z",
+   "summary": "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
+   "source": "BBC Sport Football",
+   "feed": "BBC Sport Football",
+   "regions": [
+    "uk",
+    "global"
+   ]
+  },
+  {
+   "title": "Year-Ender 2026: India's most disappointing defeats in international cricket - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWVdVYW12OUd6MFRJR2tHczFyeVVDY3ZJUUQzM2hXcXdEUWpiRFpjSUZRZktRMGtkb0ZaakpuX1dDUGxQSzFaOWs2XzZxZnd0MVYtVkdpVHNPWXowU3MzYVpnclFsWUVfOG02Q21ELTNkbUdOOElpQ1V2VkJweGN4Rmd3TElSRUFpQWVudVp3OENjWDQ?oc=5",
+   "published_utc": "2026-12-29T21:54:10Z",
+   "summary": "Year-Ender 2026: India's most disappointing defeats in international cricket NewsBytes",
+   "source": "NewsBytes",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "India Scripts History at POSA Aerial Sports World Championship 2026 in Greece — Ranks 3rd Overall with 18 Medals - Hindustan Metro",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3TzQ3X1FWLUdzalJhVTNaUXF4REJ3ZERBdTdhckRPNXNObFo3bUdRWHJEOFVRdXBhVDNaN1FjREljcmdtaXZFM21CaFZLUUNhUFlEMkFuLTJfaDEtR2EtRUtqRWRKakt0VldncVh4TjJnWEQyT1A0aERTeGVCWFE?oc=5",
+   "published_utc": "2026-12-29T21:02:31Z",
+   "summary": "India Scripts History at POSA Aerial Sports World Championship 2026 in Greece — Ranks 3rd Overall with 18 Medals Hindustan Metro",
+   "source": "Hindustan Metro",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Kapp, Tryon power South Africa women to 29-run win over India in 2nd T20I to level series 1-1 - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb3pZQXFrV3hMLThvc0JmaDlWLVJHS3E0NkhfcWR4YWJGYWFMWTBxVWxuSlFXNUlHU3ZJbmNXaHhaNFNBa2M5QkpvMFJNRzByYUxESmk4X3gyVFVyZ1llaXVsVUdabnRKN3lpX1dHNVFoRS14TmFTbV9zVUgyaG1hNDBPaVp1ZHZMd1liWnpCQmI4NTZsY3QxdEFpTU9iSEM0M1dtaWkzQzZtSkZyNnZSRWdvd0FERWFXRkZGZFd6SVJlc1ZmTkRmNUxRX0RlaHZGMzREX1ZJMzVGeFFjU2x5bnJwZkk?oc=5",
+   "published_utc": "2026-12-29T20:30:00Z",
+   "summary": "Kapp, Tryon power South Africa women to 29-run win over India in 2nd T20I to level series 1-1 ANI News",
+   "source": "ANI News",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "'How can that stand?' - O'Hara joins Spurs stars in protest after Brighton goal - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0tlX2l0Rjc1cDdhX2tVdzlQbUJ2bVFoMnRqN01CVnlXNWpGd1lrb1BxWXpQOTNRTDB4WEdOMUlvV1hqZm84Sm9NSWRhYTVNc0J5cm1zb1lrUGdQNnBoRDR2MjhyckJYRHBzTkVZeVhYY01QU2hyVkFLejhRcEdHVnJNN01TcWx2R0d0bjJoVlZSYXFIdlowNzhtQ2VmSDFLY1BHbA?oc=5",
+   "published_utc": "2026-12-29T20:20:00Z",
+   "summary": "'How can that stand?' - O'Hara joins Spurs stars in protest after Brighton goal The Sun",
+   "source": "The Sun",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Tryon’s five-wicket haul sinks India - SA Cricket Mag",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByXy11WUYxYUF3RVRxbW43bU9YTUEyb1VHNXlwMk5adXppaEFzZDFhUEljaG5RR2hfNFo3bXBxQXpZX1JyY3N4TDJmbnJwN0NpWENQNDhFNklYbjVlYmJtWjlGZ2xodTNHdWlLS0RwVUtrNk0?oc=5",
+   "published_utc": "2026-12-29T20:01:04Z",
+   "summary": "Tryon’s five-wicket haul sinks India SA Cricket Mag",
+   "source": "SA Cricket Mag",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Man City's Donnarumma dropped for Everton game",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T20:00:14Z",
+   "summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "Marizanne Kapp, Chloe Tryon Power South Africa To Series-Levelling Win Over India - Outlook India",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTJmZ3lKV1ZUbG9MTzZZRmNlUWVSWEZOVzUzaHozMDFVbXFLcEh2c1EybExHMGdzUm1NY0hZUEQzRnZYdzFOTDFKZkxqWFZkVFZrX0hPQUtIV3diUkRZcTJ4MmlLQ1ZwN3hLSXQ0cDZxZ3BDczU0TWFJeVlqWXVkWWZWeXZxZW53bkNvTEptWlByUXVwY2JqU21RRGlIMWc?oc=5",
+   "published_utc": "2026-12-29T19:56:27Z",
+   "summary": "Marizanne Kapp, Chloe Tryon Power South Africa To Series-Levelling Win Over India Outlook India",
+   "source": "Outlook India",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Women’s Cricket: India beat South Africa by 5 wickets in first T20I of 3-match series in Benoni - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRldSSmdfQUVCbXVpMkpob3ZUZno1d2xKTmF3dmo2NTdGTE90RW9hVWQ4OGMxel9MMHJzdUl0X0ZMZkk0dy12dS1sZ0NSODcxcUowVVZSZkhrNlVWQmh4a0ZQRVJQdXZSdm9Zdjd0OERucjZKMWEtNmxKN040dFFQbXdadER1Y3BCWngxdU1lSVFBRkxGREJwUFY5blBoVnVybXV2clBFSFluclg1NkZEcg?oc=5",
+   "published_utc": "2026-12-29T19:49:15Z",
+   "summary": "Women’s Cricket: India beat South Africa by 5 wickets in first T20I of 3-match series in Benoni News On AIR",
+   "source": "News On AIR",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Kapp, Tryon power Proteas to series-levelling victory over India - HeraldLIVE",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWdCUFVSY01aMFpFRHp4dk1hWm01YWg3bktLS0FYSzNRc2hJcHBvTWxhbWRRUmI5b2J5MTVfb0FEVXBqNnhTN2JYQzRlbmRTbmcyVF96ZjFTZmdoYW5hcHBsVk5mUi0zemFiekloNHVrVzItaTl1ZlEtaHRrNHZ3TEZHTVZocVp2SXQ2bzFKS0NsSTlmRzNyb0l3?oc=5",
+   "published_utc": "2026-12-29T19:49:15Z",
+   "summary": "Kapp, Tryon power Proteas to series-levelling victory over India HeraldLIVE",
+   "source": "HeraldLIVE",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Oxford to appoint Appleton as interim head coach",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T19:18:47Z",
+   "summary": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
+   "source": "BBC Sport Football",
+   "feed": "BBC Sport Football",
+   "regions": [
+    "uk",
+    "global"
+   ]
+  },
+  {
+   "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T19:13:29Z",
+   "summary": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "india",
+    "uk"
+   ]
+  },
+  {
+   "title": "Kapp’s 71 leads South Africa Women to 179/6 against India in T20I - The News Mill",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOXBVN3hpRDhBUG9ud1d6MUlSVXVuUXRSc3pNTEd2eFhiQmQ3a0sxNzVER3ZFOWMyYnRMT2NDSG0yeVNqbklsRmlSQjZFMEsyWld5MTlGOVNUNlNLVm5vc2d1QjhweWwwbFpDVVZmRl94MjJQVXJ6cDhENEJIN21MR2NDWHo5UjlHSkVnUFlXcV95ZGgybGdyZW10QlAwZw?oc=5",
+   "published_utc": "2026-12-29T19:02:57Z",
+   "summary": "Kapp’s 71 leads South Africa Women to 179/6 against India in T20I The News Mill",
+   "source": "The News Mill",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Golfweek's most-read PGA Tour stories of 2026: Masters controversy, caddie walkouts and LIV Golf suspension - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnJYY2pKRkZSRllfV21oOGdTV28xaEFJb3JFR09aMlg0OEFaRE9JaDdDTXE1c0E1XzlkOUxKR3pnZXJTUC01TWYwN3gzdDM4d2dmZDd4cjF1bnZPcU9zdVd5ck5rM1N5dHBUXzVHd2lPcXllYWRLWFV6SDN4OWI5aXJB?oc=5",
+   "published_utc": "2026-12-29T19:01:01Z",
+   "summary": "Golfweek's most-read PGA Tour stories of 2026: Masters controversy, caddie walkouts and LIV Golf suspension Yahoo",
+   "source": "Yahoo",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Packers' Matt LaFleur Challenges Controversial Penalty Call After Loss To Bears On Christmas - Wisconsin Sports Heroics",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZdUxEbXdhWk5DUWs1VHpFdUFxY1ZqTy1NenBTcnhJQzA3U1NpVmxCNmEzZjZWMUt5cWRocEp5RlZoTU05eFpZWEtWZFVLLVlTTER4SmpCdnp1NFRJWXUwU2lMT3A2R0t0aUN0cWJ6ZHB0VUxvS1hYdDV4R2Zndw?oc=5",
+   "published_utc": "2026-12-29T19:00:04Z",
+   "summary": "Packers' Matt LaFleur Challenges Controversial Penalty Call After Loss To Bears On Christmas Wisconsin Sports Heroics",
+   "source": "Wisconsin Sports Heroics",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Marizanne Kapp's 71 powers South Africa to 179/6 against India in second T20I - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVN6TXVHcjBPbjBzandKcUdpLUxTWFBBYWR1NmZ6UU9pOVMzRUZhdVNjWDhuQWhLLS0td1ZzTm02N1YybWNNdEhnRXdubzFJUDl4azlQOURtZG9QV0hxN3J4ZnMwVTNwQUN6cWJMaWdpYWhxOEJCcXZobGFVVFB2aEExblNoaWZhWnVCNWY4d3NnSEJnUy05ZVp6QUZCZlVhVFNmcnVLRjFNb3RrRXBUbmFaSGdQQWh6b21nLWNJSnl1VFpoZFBOeXloazNxUQ?oc=5",
+   "published_utc": "2026-12-29T18:59:00Z",
+   "summary": "Marizanne Kapp's 71 powers South Africa to 179/6 against India in second T20I ANI News",
+   "source": "ANI News",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "At just 15, India’s Vaibhav Sooryavanshi is rewriting cricket history - Toronto Sun",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS3k2NnZ6ZEJkUW4teE5uS2sxTEpDOTJsQTc0V2dLQ0VmNFQxRjJfWXNCdWFablEwZGlRVUtSMFZCQzlSTlZzWExidEFoQkhQc2w0dEx0WmJ4RC0xSFhaTGZVclQ3TWctc2VIN3ZsNFpqSlJvM1ZZaHQ5NjlNZWVwVzczUTRhT3JlX0RJ?oc=5",
+   "published_utc": "2026-12-29T18:49:19Z",
+   "summary": "At just 15, India’s Vaibhav Sooryavanshi is rewriting cricket history Toronto Sun",
+   "source": "Toronto Sun",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Waugh says India remain tough to beat at home - Telangana Today",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TRjNCaC1pR0E2cjR4eVg4U2tFYzFhSHZsTGxfTlRsdmFEaWhHandyV2w5OGlydkZMTFFscHpZYk15cFI4cGlFeFM5VVJsVGhvdGw0OXRhOWFqNjN5Y2FnMDI2TlhIejJYaEt1UA?oc=5",
+   "published_utc": "2026-12-29T18:36:24Z",
+   "summary": "Waugh says India remain tough to beat at home Telangana Today",
+   "source": "Telangana Today",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "10-year jail and Rs five lakh fine for dope offenders as Lok Sabha passes bill - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbng2d1hGTmF5RThYVm52LW84QmN6VVpoZ0ZKTlBPYW5ick1hTzI4SElWbkNmdUtTRVViRnpENUpUOTlrYXZoMTNLLTFDR3dQSXlGcVdsYXVVS256bkNjcTlFcmJUX0FsdmxCY0RqRENlME1mVUs5ZGo0MzlWZlFub0RPZl9kaFA3cWpRdDdBdlA4dl9zTUhXNVB1ZjFva0hIT1V6NDdWZjNHcGFaeVlmXzRNOEVYTklYb2M2ZW1GbE9tZWVEMTJqdHlQX0FBLUN6bjVlMHBheXXSAeYBQVVfeXFMTnNmdFEyZEJ0WUpvS3R1ZjFTWGRiS3NPenJ0RWxTcVFINFVHNUNOcnh6ZWZ6TmZnUnl4UUlYdWZUUG5pbDZfMFA3UVpBdUc1eUoxa25YU1dVQUw3cHdHVlE1ZkVhTXQxSGVISXA5bGNmb1hWUm5QMVNydWNVNDJhaFprRnRSNkotVnkwMnZHVllsMnlfa00xWWgxVHkySnN2anFsRVdRSjVrVDhpekVZMk9RaFJVS3oyczQzME80eF9MajBsdXBaaWZiTW5fVGtrUUx5dVlZWEVsNEVFMGpYa0tMbktOTlE?oc=5",
+   "published_utc": "2026-12-29T18:34:57Z",
+   "summary": "10-year jail and Rs five lakh fine for dope offenders as Lok Sabha passes bill The New Indian Express",
+   "source": "The New Indian Express",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "The Stanley Cup winner hoping to take ice hockey to new heights in Scotland",
+   "link": "https://www.bbc.co.uk/sport/ice-hockey/articles/ck055l7j9mm1o?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T18:09:03Z",
+   "summary": "BBC Scotland's Scott Mullen talks to Glasgow Clan head coach Jack Skille before the first of two historic ice hockey matches at the Hydro.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "uk",
+    "global"
+   ]
+  },
+  {
+   "title": "Italy Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTUlzb0xJZlVvdUN1ZnJTYUtNa3FoZ1VwMzVwSTBkN0J1ZVIyWWtLaVdFVFhhVHMydzFtTTlHX3RuMV9WQ3BMQTI4bDhPcjdBUmFzbXlMTnpBX2Z3bzlfNHJGSThyUQ?oc=5",
+   "published_utc": "2026-12-29T17:57:37Z",
+   "summary": "Italy Cricket Team matches, scorecards, news and statistics Cricbuzz",
+   "source": "Cricbuzz",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Honesty wins: Rajkot local returns Sri Lanka cricketer Janith Liyanage's lost wallet - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVVZ4MHRVSlZvSHpNampKdXUzcjFFZkhIOFZva0tZRTJqenBSOVJyVHB6WmRMNE4zaWpra1JKdW44STYxZW51WW9VaC1wMHNNSEluU3d3azFJalpKcVNZQzlzSlMzLWFhOTNlS0FHSmI1RzRqc29NLW1tSjdjdWFsa0JxMWVQV0s0VzhCMlBZS1g2QlMxZjNGYklsai1sNFd6bk1wRjJVLUlwUGJfT1gyS2xRR3BNR2FMZ0E0UnFPR3VqbUlLZ2o1OEpJVUhqSWs3ZzU1dWFB0gHbAUFVX3lxTFBnVFl0bG9XWlpmQkZNS0xIZUE3N2ZIeGdSZXgyclFUMjB1SkVKVm55dVFoRDhVeHh2bllpM1VFaExqZ1dDaWxrOGk2SkJlZ1pUS1NHRDhsbkxNNkoxbHlUTHJtR0hoNzRGNXk1elAwQWlnaVo0MWp4ZFdzcDJoamw2ZUxKeHVFbEtaWDhTYkFXS2F4djYtbFVDbWc3MFdlZV9pSm1YMWxKalNRR1ZvSHBGOGRuUVlnTmItTF9ScjhBSC1OekhfLWVCeklPRGJYYnUya3dsSHcyMU5JRQ?oc=5",
+   "published_utc": "2026-12-29T17:45:33Z",
+   "summary": "Honesty wins: Rajkot local returns Sri Lanka cricketer Janith Liyanage's lost wallet India Today",
+   "source": "India Today",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "South Africa score 179/6 against India in second Women”s T20I - ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRldMekZOY05kRmZmR2xpM2F3dVhtbW5WQWwtWHJTanZybFgteXc0UnZjYUdqenFCd1drWjRGNHJ1T2VYYTNZS3ItY2JVc3NVb2VGNW5UZkFhOUxIdjBaMDFjTXA4d0ptVXJIZndZdXByMzdZa2M5T1QzTTBJQTkyNFFFcFo1bFZESjJUTmd4T05lRVJJcV9QQnIxMNIBoAFBVV95cUxNejR4aUQzRUVhX1Vid2lUWXA3QTNTeWFqYW94a3ZUTVlhTFVNTGMyVlhsZkp0a0xBM2dTRUJ6eDkxY1k2YnVGZkZfLVdya1hUdXcxM3A4NGt2U0xYSTBTSl9nX3hMeXdwVEJ6TVJWVHBvZFZmWkVBZTRIa2JZNS1uMjdMNzUtYjlkUkwtOWpUUzgzMWVhOUJHS1FscmVLY0RO?oc=5",
+   "published_utc": "2026-12-29T17:45:04Z",
+   "summary": "South Africa score 179/6 against India in second Women”s T20I ThePrint",
+   "source": "ThePrint",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "'Can't Thank You Enough': Janith Liyanage's Emotional Note For Indian Man Who Found His Wallet - Outlook India",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMjE0LXhkenpSdXlpU3RJSTNsbDF0R2V1eVcwcDZVRHhkRTBqazY1ODhiRFdycURCX2NPdlUzTWJNY0VBYm5JRTg1RTdSNzU1QU9ZUThkZUJzT3RpWHpLZUNHRFJsM0NDR1htZ1czNUtmUEo0RzVqNFREV1lVYVFFcTBkVjI0cUtVYU10OFNuQmZNeGpObmRxTDJTSFJyVXFMS2fSAa8BQVVfeXFMTzNRMzN4RE51TGQzMXBZT1JMekh5TGxONXRuQlprLW9HcDctSFA5NHVVZElGcTkyLVVPX25WSXdIcElGekZ4cXhfNkNtSzZPSUF5YVRZSnVpNW0wd0dzbm1HWl9VWjBxMlBZek1xYTBzT2RUUTZNQ2VERXpRaXJxNk1tbVppdFVKUF9UMkNFY0NDN2xSRFdRQzQtY3lDaHdDMldrS2d4My0tVWRQNURhQQ?oc=5",
+   "published_utc": "2026-12-29T17:37:38Z",
+   "summary": "'Can't Thank You Enough': Janith Liyanage's Emotional Note For Indian Man Who Found His Wallet Outlook India",
+   "source": "Outlook India",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Indian Man Helps Sri Lanka Cricketer Janith Liyanage Recover Lost Wallet - News18",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNXV2YVRwTXRGbmp5U3NYRTlocTZqZ0xkMlBOd1VhMmRSZ0lZSnNpY2RLVGc1bFZGODRPX3VpbTc2ZnQtUlA1dVhVZVh1aWhRdXM1QWFrbTNCVE13UzNiS2xSc0FRb21IUHBnU0IxVEw1REl2bFp0akY3UGNSOEttdDBQZTJCSlVlRi1iLVJjUlAxMWRFc0cwdldlM2pNdl9Dc2JDbXluNVM4cV9CZEpSNmItUEZGOGpYUDVMQjZ3a9IBxAFBVV95cUxOM1hjWkVsOVJwOVlSeE9KSzZlQjAxRG1kM0lnRXlxQWw1Y0oyMmNXNlFJN29BWHg1ek5sU215VDZHQVpyendIVGxqSWlMYjgzdE56UnUxZEJuX0VfamNGdHRIWk1yOVFINHp3QXNoLWRJRzhUSXpjOEtESU0xc2Q1Q2VWa1ZaSUx3WVBLWTg2bzhHMDc2VEhHMzdHQ1M2Um9yOTBnQ0hXY3NOVFNJM0l0SHVneHdZbWpBNWZ0UDdicVViQWZn?oc=5",
+   "published_utc": "2026-12-29T17:33:42Z",
+   "summary": "Indian Man Helps Sri Lanka Cricketer Janith Liyanage Recover Lost Wallet News18",
+   "source": "News18",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Why did clubs fail to vote through youth football changes in 2026?",
+   "link": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T17:30:56Z",
+   "summary": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "Fofana Apologizes to Chelsea Fans After Interview Controversy - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pbk5UU1UzMkw4blZUaHJnMDZybUlvX0NBOUV5TEpJRmdSTHdFZlBicmY5M1NTelhVcmxzWGs1ZzRZMXF5bGdVeUVuckNoeU1xMllOR01kajFqMng2RTNGNXlySk9MUWkzdHc?oc=5",
+   "published_utc": "2026-12-29T17:22:00Z",
+   "summary": "Fofana Apologizes to Chelsea Fans After Interview Controversy Demokratis.co.id",
+   "source": "Demokratis.co.id",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Aluko likely to lead Ipswich in next two games",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T17:20:53Z",
+   "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "Sree Charani becomes first bowler from Test-playing nations to record 50 T20I wickets in a calendar year - Sportstar",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObDZKa28waDZLSVJjWHhWRzFUbVpSVHo5YlFjMDVqbHV2ek9qMGFjVHhRcGRNLVhJZTMxdEp2M0c0YlBXdXB3blhNNVBVcGROREd5RWhWVmx1clp0OE1RZk1id0FpcjZqbjJvb3UxU2JwNVU4aW0xMlU5VXdzNk1lM09OMkhHeERPLXRzQTdhQjZ0bW1QdFdqYk44dXFTNnBlRDJqUnRPSDhsbGJJblVqSlpXZ0pXSDRBT2hTVzlpR3VURXJuZjhNTjRDdnNnWjVSZy1ZNkU4N29yOXFCRGV5eWtWM3jSAesBQVVfeXFMTlY2TDJzYnBWSHU1YkJ5UHFpamRpLWx5SmV4YU5UOEtvc2Z1OHVINGJELXFvT2hMUDZQZWdaUE9tM3R4M1FkSTRCeTB4dUJYTnBna243V3hpaU1Pb1FES0FxVHhhSWt2TEVRUGtDN2RWN0ZNLWRkWWx0ZHliR0JUa0xTRnJFLWJJQmk4QVQwSzZ2Y182bWhMblVucFFodkdITWNGdExmSHlNUktkNkR6b2MxZTViZllLODB2WkFISGJiWTBHd1ptQ1pkVWlab0NXdTZHZFFIRnpHb281LVZiMUhuWXN4cXJ2SXVHSQ?oc=5",
+   "published_utc": "2026-12-29T17:00:53Z",
+   "summary": "Sree Charani becomes first bowler from Test-playing nations to record 50 T20I wickets in a calendar year Sportstar",
+   "source": "Sportstar",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Don Cherry caught in major Hockey Hall of Fame controversy - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR184ZUhRd1NpcENQWUpvaUNyYzMyTVk5czdyQU04NXgySVU5bUtTMERzXzVGX0l1Sm1VR0E4eGxGb3ZfaGlUS2VEMjcyNmxSRXBSZmd4aVg3Rk1LSzQ3MHF4cG94anYwWHVIVk5qVnZxT29ubFlfenBvWFBXaHJkc00wSDVOa3R0YzJj?oc=5",
+   "published_utc": "2026-12-29T16:54:43Z",
+   "summary": "Don Cherry caught in major Hockey Hall of Fame controversy Yahoo Sports",
+   "source": "Yahoo Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Controversy Hits England Cricket, \"Well-Known Figure\" Could Face Charges Of Sexual Assault, Spiking: Report - NDTV Sports",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDI0ZUg5TGRBT2dRU1J3UHRZV0RFRjZ6ZlpkNHRMQTM2NFBRMks1ekN5R3Utb2owaUlqSGF2V2VTajNTVDVGTWlhcEhEUnhkMjB3dEJVLVRETlJQNnhib1RlYkhBcnpWakNrVTNTYTNzbTg0WFVPeDl5X0VGamU1VXBqSHp5NW5WWVVqd2JHbm9zSkNzeTVfdE8wUWRDc256OHpNUUhsU0JhLWdoYXVoU0VWbEkzVnNqYjM0QjZ0Tzg1QS0ybVI1RFZEMFE1VGRPRUJWUGl3czN3Zms?oc=5",
+   "published_utc": "2026-12-29T16:53:30Z",
+   "summary": "Controversy Hits England Cricket, \"Well-Known Figure\" Could Face Charges Of Sexual Assault, Spiking: Report NDTV Sports",
+   "source": "NDTV Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Lost in Rajkot, returned in Pune: Sri Lankan cricketer Janith Liyanage thanks stranger for finding his wa - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQcVJUT25FY1hrZUp0VEZEdmFobEtZeHVCQkRTRzFhcTFhYWh0ckthWV9QSExSdGdWeDJMdkxWNzN1LURMUWZfRWo4d3J1b0NfRThMVU8zMTRfUWFKcGhYNHl5MVdIZkFMNjROS2hZZXN5NmZMNkhXYlVmMjlZQUwwTGFuaXNEdWw5RlQ0bG9tT195NkJubEs2eHVJSmFrVDU1Wm94elM3YUlIeDVFb193QVhFOGw4Z21iQnJsa0FaVzQ0Y0lKaURUVzFEdlhSYjFrQTdZNGZ3UGtVbmNEX1BPbVE5TFdYOW54T1c0bW45NlpyU2x4cm5VcXgzLWRya1VQSF9feS10SzZlRlJHUXpEVmtLZ3FxdFFPM2hydktreVNDbTkya2NkX0hpWdIBsAJBVV95cUxOcW5OUC1Sc21fUDV3d2lNdk9Na29jY0VIVUlhdWxZUV9aZTA2N3BBd29IZlVfTnZ1dE8tcV9fWHdYakdwaXMyY1hEc1V1dUUzYXZ3SGJCbnhUdDQ4VDJMc0NuUnZYcjYxY0VpTHBMQTB5aHVEQmdDV190eFhnZmR3NDNpc1Q0ck9CaVJtSHNXWGswV0pROGZlUDJxYUw5dllqcWh1MlJMQ3BPdDQ2dVNZV0ZiNE1Eb0RUWVBiMVNJUnJOdFRST1RucFNzRHg3MWZTelVSSWhnQ194cEotSUV1WVA3Z3dHTlBla2RlNmczdUN1OUpnaGRDcF9wY2pKNUdUbTlBb0xON3JRY0wzeEdZZzJ6Nk5faDV1MGZJY2o0eWxTX21BZlh4S0hGa3FwRUhk?oc=5",
+   "published_utc": "2026-12-29T16:51:00Z",
+   "summary": "Lost in Rajkot, returned in Pune: Sri Lankan cricketer Janith Liyanage thanks stranger for finding his wa The Times of India",
+   "source": "The Times of India",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Ball by Ball Commentary & Live Score - SA-W vs IND-W, 2nd T20I - Cricinfo",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQnp5WkZVYnhOSkJzYnFHb2RrbDJjT3Y3R0JCUE9hdHRoUmEwNGtWTG9FT3RUR2pYOTE1RVB3TUlKVFVtR01INzlxUUlYWnpreXdXQ2JiNmc0NDN1Y3FWcVEzRGhsbmsxR1dmTlExbHRCbXZUeHFpYWFSUzIwZjI5MXQyeG5QeTg0REkzTlZtS09mZmFlOWpRSWFIekduVXBNVVl2NjQzRmZWV3NSdG9kYzBaX1NUdElodHljU3BnM1Z6cV9odXZtSXIzWmcwTkttY3dEM2FNYUJ2QkY3V1VBTml0S00?oc=5",
+   "published_utc": "2026-12-29T16:49:44Z",
+   "summary": "Ball by Ball Commentary & Live Score - SA-W vs IND-W, 2nd T20I Cricinfo",
+   "source": "Cricinfo",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T16:47:20Z",
+   "summary": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "Lossiemouth eases to victory in December Hurdle",
+   "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6n00j917994o?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T16:42:48Z",
+   "summary": "Lossiemouth retains the December Hurdle title with a comfortable win at the final day of the Leopardstown Christmas Festival.",
+   "source": "BBC Sport",
+   "feed": "BBC Sport",
+   "regions": [
+    "uk",
+    "global"
+   ]
+  },
+  {
+   "title": "Mohammed Shami opens up on omission from India team, reveals if Gautam Gambhir played a role in keeping out of national team - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLVU2b1JYb3kzMC1FQmdfTUE5eF9qeHV1M1kwVW5adFVxV0E0WkhrNkhhOGhkY09tajV2QmVXelRwemFlRkp6bndMbjM0Tm13QS1ELWpQZG01Y1NTdzI3WTNyejh2V1UwOExRR0lZMmJVQWM0Y3ZQSXNoUTZCcmFEanZ2QXN3Wm1ERGhFaVkzMXBZN3VrZVdJ?oc=5",
+   "published_utc": "2026-12-29T16:41:34Z",
+   "summary": "Mohammed Shami opens up on omission from India team, reveals if Gautam Gambhir played a role in keeping out of national team Yahoo Sports",
+   "source": "Yahoo Sports",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "SA-W vs IND-W live streaming details, where & how to watch 2nd T20I of India women's tour of South Africa - Khel Now",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LV3czdzdKN1hrOUp1T244RWpYRmtvT2RweWtVa0ZnOHFDMGZIQ2NxTVRtUDV1S3VZd3JkUTBVOFJTVWlQeklWRGtaRGpER0xNV0g4SERFaWtQV0pxYWo3NndWNFRoVDBzaV9qczZPYmx3Y1ZzM3NTeVVB?oc=5",
+   "published_utc": "2026-12-29T16:41:00Z",
+   "summary": "SA-W vs IND-W live streaming details, where & how to watch 2nd T20I of India women's tour of South Africa Khel Now",
+   "source": "Khel Now",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Virat Kohli became calmer after meeting Anushka Sharma: Harsha Bhogle recalls Rahul Dravid's words - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdGh4Z09aOVJPQ20ycUZGQzgzeEdDRnpxTXZBekFVZHFKMWlWY0dyYUt2MzAtVzZ4WE8wYzhJamdWUDVic2twU0FuYzc4UmJ0OXVwbks4TkpxNXdMOXlGa0FMQk4wU1hZMU9OZXphX2pYZW5FVTNwZl9wazlBWHZXUE5vVjVidjVUWWlZVFB6SHg2Y0d5OEt2TFNqWVlyakVzcXZKcUdWQlRMMHVfNlA2Z0g2TmFNbDVTMWpyc0VrUVdhOHdKUWM0X09jYXJ0eUNHamFlWjdzdUlreUFaWjJ3S1VqT1RXazZKNFdqWU95aDlkTEVDX1E?oc=5",
+   "published_utc": "2026-12-29T16:36:00Z",
+   "summary": "Virat Kohli became calmer after meeting Anushka Sharma: Harsha Bhogle recalls Rahul Dravid's words ANI News",
+   "source": "ANI News",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Barcelona legend defends VAR despite controversy – “We need technology” - Barca Universal",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY2ZJcUgtdkxKWU5NUmpuX2Fxd09wVmRfTnRiMWtpRjgxZG1iNk12MXF3R1FDWkl5OGlqTXRDTnBaeUY5V3JvRy1HeWp2aWpMV0E4YmFIZHBNZ05DdlA3aGMtSzFrYjhfYjBXVXJxaWNVeXYwQmYybzZrb2Z5LVFKazNheEJTeWowTTRsOVU3U1BlRG1BOFlqWEJPdw?oc=5",
+   "published_utc": "2026-12-29T16:22:53Z",
+   "summary": "Barcelona legend defends VAR despite controversy – “We need technology” Barca Universal",
+   "source": "Barca Universal",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Mohamed Salah New Year 2027: Christmas photo controversy explained - jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MY1hXUjc4dHRsaERHR2RsUnZsdTJaNGVOdHdhMGZiZEtBU0R6YVctVm9CdG9qb3B4am11ZGZQME44ZTJfRTcwYlRKQVY?oc=5",
+   "published_utc": "2026-12-29T16:21:40Z",
+   "summary": "Mohamed Salah New Year 2027: Christmas photo controversy explained jadwallive.com",
+   "source": "jadwallive.com",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Sports@2026: A year of grit, glory, historic wins and emotional farewells - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeGJhbTdMMVJKQ09SQy15ZEh5OXBDeU5IbkdlUy00VUNCZDNzbDRSWUQ2ckhNTS1Ec2lBX1pjSTMwanczOWgwUlViWFRteE9WbVYtbndUR0VDTkpNUUtwYUFiZ2hLTzEwQWNJN2dpZFFtbkRBUkJvaVBrZVR5RWJ1TzdXOXJEUThQQVpNRnlIQnREcmR4bGp1U3RyN2k2SjFkWm01OW1RYllDSDB5RDJnZ2xEbmxiNlB5TlIxZU5QNjFVOWh3OVlxZGJ4YVRka1o2RFJqX0pIRzNma3JQOExTMkVOVdIB6AFBVV95cUxQaDVkM25PdE4zTTh4eEhsSFpmeU5MdUc3YkduYjhUeFNnSXhUWkxoVU5UWjFOdDd6V2RvUkd3UjVJN0RJNVdTeUtKTGhZbjF4WS1IX0lkVGl3SVhEUFNyU0VDckVsY0dFaGt2Tll0QlhMV2FodGg5Z1M4Y01rb2dQVzhVQ3pway11cFM3c1J0YXBRb2lfQnQ1MXYtZktvSmYwdEhleEU3cWhGa1U4eDVtTFdhWHRySGtGamxfVWtlcmdudmJFWk95bThHSVV0NHE0dWdSY1FzbUhGYUJpQjdHMkpTbXVnY1V2?oc=5",
+   "published_utc": "2026-12-29T16:12:45Z",
+   "summary": "Sports@2026: A year of grit, glory, historic wins and emotional farewells Business Standard",
+   "source": "Business Standard",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Triumphs, controversies, disappointments: 10 sporting events that shaped Africa in 2026 - Western Post",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2tFdkJoUUlvV0JoYWo1U2VZNWhsRXNrRFN2R1hudTYtVW9xc3Z4R3RvTDcxUnpiak9iTjREUWtOano0a2Rvdzc5RWRYOTdZclloci0xRTBESHNmMmUwM0ZsLVhUX2REd0JlVWVBSjNfa1FfLWhva0kzOTlkUkRUYXV2NWdZdTV0T3ZIak1Vd0pjcW1rdzU3ekFjbXVDS0E1NEd3ZjNqTFE1X1doSVJQRTNR?oc=5",
+   "published_utc": "2026-12-29T16:11:33Z",
+   "summary": "Triumphs, controversies, disappointments: 10 sporting events that shaped Africa in 2026 Western Post",
+   "source": "Western Post",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Test Match Special Podcast",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+   "published_utc": "2026-12-29T16:11:00Z",
+   "summary": "Joe Root reflects on England’s huge defeat to South Africa at Centurion.",
+   "source": "BBC Sport Cricket",
+   "feed": "BBC Sport Cricket",
+   "regions": [
+    "uk",
+    "india",
+    "global"
+   ]
+  },
+  {
+   "title": "Cricket Coverage - SA-W vs IND-W, 2nd T20I Analysis - Cricinfo",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOG44VGo3VFlCM05Talh2UXFlU1lqbFB3M28tZmh2X1MtTF9mcWpsb2dQZWdvektKc19vYzY1ckFHYW9pVjhTR2dSOHpEeGV6VWJBNlJUcnIwZm0wRW5zc1Y2dEVaaV9VLTFaNFlMWWM5dGJMb3Nic081UmZFelNjVkp4VGZQN2xGNDlKZzNhUmY0bjZoUTRqbkFUekdvVFU4aUhZaWt3dFMxLTZwdVdSZVhTRVRGekMzQW5RQ1RFeEtpaFNNQ2ZfRW1UZjhSNW1tclJ3?oc=5",
+   "published_utc": "2026-12-29T16:09:53Z",
+   "summary": "Cricket Coverage - SA-W vs IND-W, 2nd T20I Analysis Cricinfo",
+   "source": "Cricinfo",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Sydney Sweeney's Provocative Ad Sparks Sports Star Backlash - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkJ0N0tWS1g1SE1QdEZ0eWl3MVJ5UU82TDQ1R0ZCdXdpWUI0OFhsenJrNkg1ZEJwLU1hM1lweTVIME1kMkN4U3V2ZmhuVWVyQk5LaWNUODVzZ1JieFdBQVV6bjFtai1vRFQyRTdxVk04LWJ5RFhsdzQ4MXhzY2pBM3ZqekRPUQ?oc=5",
+   "published_utc": "2026-12-29T16:08:04Z",
+   "summary": "Sydney Sweeney's Provocative Ad Sparks Sports Star Backlash 조선일보",
+   "source": "조선일보",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Sydney Sweeney’s Novig ad ranks among 2026’s most memorable ads - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GYk15TzJSTE81czZCTUtoN1lxMmNnWVdhRmRyLVYzWUxLUVYxRDdkNU1yclNhVDVoVjdRbUFXMWxPVktVWkFFX2pmeHU1aElLZEp5T2dwNHlaVVhKRnZNLWl4OXVUVzM1UFB0Snl6bEYxUkFsNTh5ckR3ODhXVWPSAZMBQVVfeXFMTllKNVdvNXc1V1dxTEZvdThQZUZkTVdoQkI4cW1MY040RGlPdm5kY3RtVy1yVmdva0FqUFBGMkRaUm0zenVkM3dSUXZLZ2RVOEo0c2RaVzZRWldtZ1VwdmFrTmFvN2NSNHRXVWNpSmdObDBOdVJzdW1ONHplRVJpSjZtaW1aSVRqbzZ5azVTUUp6cXNv?oc=5",
+   "published_utc": "2026-12-29T16:07:00Z",
+   "summary": "Sydney Sweeney’s Novig ad ranks among 2026’s most memorable ads Chosunbiz",
+   "source": "Chosunbiz",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Lara Challenges Canelo to Rematch 12 Years After Controversy - Peradaban.id",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xYXB1cEE4b2lxZTQxMjNmUmNoVlFld2VGTXF4eFVIVFlHZ1ZueEZkM3RMZWNOallHUm1Vd2ctNHl1NWdaUEpPbkNqVkZzR2hfNTNwVW5Nd3dDUlZhdmRmWlQ1WQ?oc=5",
+   "published_utc": "2026-12-29T16:01:51Z",
+   "summary": "Lara Challenges Canelo to Rematch 12 Years After Controversy Peradaban.id",
+   "source": "Peradaban.id",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Mohammed Shami questions India's farewell culture; says Virat Kohli & Rohit Sharma deserve respect - Khel Now",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DOFNUREt2THNBblZteldoVWN2SWFOQjdiRmkzUjhsRW9ZQk52RENTTnVvYkxWdGxMTF9fVFBPeHJUWFJ4UzFqSlVNUFhfMGtUYkdyUzJUMVVfZVFBVEFwRmY4bUp1WkxGWG5kV3ZhdHJDZkR3bnh2WnlHZE4wQQ?oc=5",
+   "published_utc": "2026-12-29T15:57:00Z",
+   "summary": "Mohammed Shami questions India's farewell culture; says Virat Kohli & Rohit Sharma deserve respect Khel Now",
+   "source": "Khel Now",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Lost wallet in India, Sri Lankan cricketer gets it back - Rediff.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVdtOG42anFNeXlNOERFS2RpT2RwSjVyQnJPTUF3RXFjRXp2bTlyRy0tSTB0d1RFeDlveTlvQXR5RHV5QWtSN1ZJcmNFS2pjOE80MVI2N3dlM1BkSl9qbGtFams4bXNFcTZucHpMOTFKRHpGU1Uxd3U0TFJ6Nmk4dlBJYkN3STFBenpiY0ZrTDI2QXZwMFMzb3U0RHBDMXlwWHlWWDd3TFPSAasBQVVfeXFMTzBic1hneUV6dU9VNlRzc3MzWklWbXU0cXgtN3V4SU1qY0hlbWNBNG9jRGx3Nk1CT2ppSHl4RG03a2VZdFpRdW14RU5xZ3BOMlpyRXJDNldXcnprLVhxZk9IS0w2MjVZcHc4bE5GcE9VVUpzTG9Qd3N0Z3lLZ3RQRS1GdURZQnJUeUV0QmxNX1dwN1MyRl9RMnVaTzY5T2Q2OGtEY2VRTGNVRGlV?oc=5",
+   "published_utc": "2026-12-29T15:56:35Z",
+   "summary": "Lost wallet in India, Sri Lankan cricketer gets it back Rediff.com",
+   "source": "Rediff.com",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "'In India, You Don't Get Respect Like Other Countries': Mohammed Shami On Farewell Matches - News18",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeERBOGU2NldUUzRkSjFZMlM4VFlSYk0tU2d2Sm01LVRIcnFyRWp3M1R4bUZLa3QtUlJfa2tYTEFDX3RBNUlvUWtfUmpocEo2NFhxNlpfdUpKLUs1R1FnbF9EWW9BWVJkMTdCTm5QeC1sVm56M0RjUWJaMHVhMmcydEt6UEc0Rkl4TW1iUXg2M29va3NGM3hoaFhuOTZEQ2pJZm8zVjNqOHRpSGJwZW11WHhQUzViMjdjbzB5UlotN0lEZFBLbmtfZXRxNTlBUmpo0gHWAUFVX3lxTE1TMWhFWVdVclhUcTF0LXNzMzFfNzFwcWR2VE5KdXFUcGptMDdKVnB4Y1lwYmN2RnY5c2tIbUZqWk5JVlBSalY3WjEzd1hfUHZVV2tQQUJFemIwNUFXc25aX0R5bGw4T0dzbDNWeVNNMll1amhTQ0NKQkx1aEYwdUFzNXJmVWMzZmZ3RFlBQ0dJbXJQOU5BSm11NlpPT1dYMGhmM2w1SkFJRFlZV0cwbnppVU5Ed1hHYWN2ZFduSGFjNXFEekcxcnNQcjNldnR3VjlmUzJsN2c?oc=5",
+   "published_utc": "2026-12-29T15:37:50Z",
+   "summary": "'In India, You Don't Get Respect Like Other Countries': Mohammed Shami On Farewell Matches News18",
+   "source": "News18",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "D.J. Reed has fun online after controversial late-game call - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FRHhocmJyYjJScDBWRTNjUUJrZWR6MF9YZG9vSE5RcFF5TUJfeTZGQl9ldV9sc3BhZnU4dlprX2ZrLTVOT3YyT0ktQnZVSmI4U0VjTm9aQVBSWnVyeUM4aVEtRVpyNmlzTUQzQ19OYlJUUXE2Y2ZERkFFNHk?oc=5",
+   "published_utc": "2026-12-29T15:34:43Z",
+   "summary": "D.J. Reed has fun online after controversial late-game call Yahoo Sports",
+   "source": "Yahoo Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Wesley Fofana apologises to Chelsea fans over controversial interview - Bournemouth Echo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlBhWVFfT3VnelQ3bm1ZS0YtWFhzUjBFTkFjc0F1Y212dk50blU1TjZpLTE3bUZNcHNUZWsxc0JJaE5BOHNqdVpGTXFtdzR4bjQ3cW1TM0wzVkpjWkRCbEt0UVlINGoyMkpUMlRDamNSQ21oTXY4THZ5Y3psQjQ2Q0Rqc1FIRU1rOWZ0cUU1VG9UVWZOajdMVVdaZ0tLeTR3R1R5dDBJUGxMVzV3NVVKUnd1ckk2Mnh0dV9mZA?oc=5",
+   "published_utc": "2026-12-29T15:31:17Z",
+   "summary": "Wesley Fofana apologises to Chelsea fans over controversial interview Bournemouth Echo",
+   "source": "Bournemouth Echo",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Sri Lanka Star Gets Lost Wallet Back In Pune, Shares Heartwarming Message - NDTV Sports",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa2djUEp0TEl6VmJ1OHlVWkNGQWxwbldQelpWRzhRNklubTh2V0VTQkJxck9QMzFIcndycE5HTDhGR1daS2JOOHdUNm4tMnFjdjYwNHFiMXJGc196MnJUQkRSNW8zU0N1WUl0dXY4YTZRRlp3QUltZlRoYVZCV0hfNG5TenFLOHg0RDhkb1lKWU1LZTUyZ05FVkNrOTlRTWo1VG9qbkhLXy1wSE5hVk03ZTdXdEU1MDBWa2dsWWs1OXZBdGRUYmlkb0JCQWQ?oc=5",
+   "published_utc": "2026-12-29T15:26:07Z",
+   "summary": "Sri Lanka Star Gets Lost Wallet Back In Pune, Shares Heartwarming Message NDTV Sports",
+   "source": "NDTV Sports",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Copyright Implications Of Recording And Sharing Live Cricket Matches - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcWpEeUtpMFFuLWJKV1FGV01pRlhrTFNTcW5NSTNxUllLUnFlWGt4NF91bzk4M0k1bEpPS0ZqRlJpY0dqbndWWG85OFZXemVzT0hNOGs3UTBtN0ZNNkwwOWVKNFM3TEp2UVF5M3lOcFN2WWY1dy1ObFhMZ3FvSHAzR2dFZVlmVzJsdmpKbEc5alYyaTk4Mm04enVBVjFqa19hV2F2SzBDT3hlNDR2Y2wzdFk5NUpZQjNmMmpaTlFSNEtkSjliUUFDY3pHMjRoZ1k?oc=5",
+   "published_utc": "2026-12-29T15:23:01Z",
+   "summary": "Copyright Implications Of Recording And Sharing Live Cricket Matches Legal 500",
+   "source": "Legal 500",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "‘Warm and memorable moment’: IOA president P. T. Usha meets PM Narendra Modi - DD News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcUJLZ0NkWUoxUTI4TjVIeFUwMC1MZWdlN2J4dGFQcjFhQ0ljdWNxSGdJaTlXcHNvcjZRdkpLTUl6S1R3UGpsWVRCa0QwbFRncUszd1JNRnhfMnozQUF1MWRZQnUxMzBrbkxfYWE4Nm8xQnNSSm00MnRXeENfYzR2c1Y5ZWpZVFVEcW1FSG5wY0FLdklzZHYyME5VNERvQQ?oc=5",
+   "published_utc": "2026-12-29T15:21:29Z",
+   "summary": "‘Warm and memorable moment’: IOA president P. T. Usha meets PM Narendra Modi DD News",
+   "source": "DD News",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "WTC Final scenarios: Where does India stand in race after South Africa's Boxing Day Test triumph? - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQa245YU5SQzRrNHFhRWRRNUtTZEJqUDJuSzFRQzZhZEt2Z0lacXE3Z1BsYlltcElKd1RqNUNoOTRicHo0RVVjQ3U3ZUw2RkdTYnN1OTRaOXBFZGlWR2E5S1hUaXZMd3h2RTU4VHo2N2tOQlFHeXJtTGJmV2lEOEx0UmRkc2xqSlFhdW5JWkdyNFY2dW1LSExjT0l2TWNwUGRfeGxZbG5aaUxEeFBaNFFiTHIyNDZlMFZNMHRVcTVTMWVHX2c4dlJLUkJmbGNtalpHblgzZnU3MEtTWGVLR2FJaHlUR25YY3RNMm1XbVVPaWpnOHh6UENiM3VjbHBfU3cyZ2FzbFQtMNIBjAJBVV95cUxNQjFPRXpieURDRWNzbUpYbm50ZlFteTZLNXBUZl9ydG11UG90WDNkS2NSTGNwNUR5TW9TZUNPU1ZCZlFpcnd2MTVFQVZiOHhUNG1tSHJMYVJzRjFZbzRSUmNXWTRYejMyMU9HMU5sb2NBV3VBam9Ib2lHc2Vtc29JRFFWbGtWRFYzcUhmemlkS3NIWGZIbjdFTGZidEJQQTl6Ym1OdmYtSEJMNFkzdEJhWElfYzJxRGIyelpPczVPMEowM0NQY1RUZTZWOVQ5dU93a2JfYmlQdzJORC1ZSGdqck1WdkJqalZuVTNZMVpXY2U4ck1DSTZ2WTlacHFSMVNjblNTdlJxNXloc0NO?oc=5",
+   "published_utc": "2026-12-29T15:19:00Z",
+   "summary": "WTC Final scenarios: Where does India stand in race after South Africa's Boxing Day Test triumph? The Times of India",
+   "source": "The Times of India",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Entering a busy restaurant is anxiety-triggering for me: Sania Mirza - India Today",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa09VajBRRUQ1Yi1mVnBNR0M2a1RCakdZYUJTcDN2ZWNadmNqbWgyS01lS3pfR1NzbWxDR2YwREpKSEd6bGNsVm1kTmtJV1lIUFNlN19US3VUTkkxVFVRaTlvYUI1MUdmdGlSX2tvN1diQU5rd1ByeW9aSzVhV3FJZTFvV0k0bjhiaUpVcmdtbUttTzdweDhBUUhDSkk2Ymx0MzQtU3dSTFpNRXNFVGZV0gG0AUFVX3lxTE5TV09qcXYxT2pTRFdtMS02QmJSRVdkeHh6akc2S2hyWmtOS1hCSGZ4OG5nb0JQdjhnSUlOa2M0aW9tMG1teEdHYzlhNjBpVXRQelNpTWhhblJVT09BZl9xNkcxWHJENHctX3lJbnNFMHNDREduTDRyZDYzMmJFbjNiQkdFZlQ5aVJCR3EzR05sZmUxLWxFaXJTYVJEWTFBYjZpZmk1VEZNb2xPb2tRSkJVUURzQw?oc=5",
+   "published_utc": "2026-12-29T15:18:48Z",
+   "summary": "Entering a busy restaurant is anxiety-triggering for me: Sania Mirza India Today",
+   "source": "India Today",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "\"Sourav Ganguly Got On Match Referee's Nerves\": Steve Waugh On Toss Delays In 2001 India-Australia Tests - NDTV Sports",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFpLVGhlSklEQ1JoZ0JTWndtZW10OFYxT2kxY2dZcW5aUGJPTV9vM1JmZFV4VER3dHAxU2ItY3ZwSmh3MGFadWJXczU1X01DY3p1NEVMUXYtX2hlTUVlMDdCSUtWZnZPV2ZiUzB6OVJ3cTJHUWZfUVhseWwtUENTM0FqYWs0NWw3OHF6ZldPZEhaTS1mY0dNOXJWNU5LZE5ZajZMYnBFSTRadTBaWGJQRjFaYnBsS2JjSF9OXzI5TEVaLU1zbVFXb3FqVkp0bEhxWVh0bU1LR1o?oc=5",
+   "published_utc": "2026-12-29T15:16:34Z",
+   "summary": "\"Sourav Ganguly Got On Match Referee's Nerves\": Steve Waugh On Toss Delays In 2001 India-Australia Tests NDTV Sports",
+   "source": "NDTV Sports",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Joe Brady Gives Blunt Response to Controversial Bills-Broncos Fumble - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTV8xN0JzVXJJRFMxaDdlZ1ZlQjdVZWhXSEFKUkFSV0pVdUpxM2FCbFNRcUpfSEFSWnFIeVU3QldEcEhxZGV3NmozcFAwUmJRYVU5eURUNW5lQnMzYmFQdUcwRGhUZTNvdWkzRjFLaFRDV1ZTYllrQUxFRU9fT3pDZlNvSTJiRFlsX0Vn?oc=5",
+   "published_utc": "2026-12-29T15:13:05Z",
+   "summary": "Joe Brady Gives Blunt Response to Controversial Bills-Broncos Fumble Yahoo Sports",
+   "source": "Yahoo Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "FIFA Vetted NFF Normalisation Committee Members, Enakhena Insists Amid Appointment Controversy - LEADERSHIP Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1pyOEU2VU5LVk1IeEhzelZKVmdFc2JUUjRnU1VoNWJBUmwzUzE2SUE5TTFibThvNnFyc1pOLW9WZTdMSVgyUzBOSmVOUjhjcF9PQW4xekkta2tiOG1DOFJYRjhJM0xsWGtxMHZNMjhBUmxZWVd5RXE4V1hrTUR1czlUMWhwd01kVGs5aDFOY2I2cE1EOXNMT3B4Y0JKT2RZQmJBeXBwdzB3WHh0ejd6WUNuLVVodGc?oc=5",
+   "published_utc": "2026-12-29T15:04:40Z",
+   "summary": "FIFA Vetted NFF Normalisation Committee Members, Enakhena Insists Amid Appointment Controversy LEADERSHIP Newspapers",
+   "source": "LEADERSHIP Newspapers",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Ana Gabriela Controversy: Broadcasters Slammed After Remarks About Julián Quiñones’ Late Wife - Athlon Sports",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHl3YktQbzQwR3B6dVJHbUN5YUU2bkdJaC1tb01iNUFXVkxqNGt0UXdxcWFJWk5JUzExMlVFRElVdjE3ZzFLYUR1N1h2TXdCQTE3U0RUbFVOcmRsTXpFVnBsd09PYVNoMDg0WFJYbnU2UUtjV2VyWEU4Z1VBY3V0ZENqT1l1WF92aXpNdkFhb3ptS1ZFcWRGcjR3?oc=5",
+   "published_utc": "2026-12-29T15:03:00Z",
+   "summary": "Ana Gabriela Controversy: Broadcasters Slammed After Remarks About Julián Quiñones’ Late Wife Athlon Sports",
+   "source": "Athlon Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Why were Mashrafe Mortaza and his father arrested in Bangladesh? - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbndlMms2MnFTemNfTDBjZEZCZHFhMnhVeUlYRGx4Q0pVWXNVbHVkVWg3QjhfaXozZzgwbkRmNzl5dU5jNGhpWDhDSkdUcjhPLW1IMHZhaUpWM1RzM29xc0E2a0c0UnlNRFVGeF8zZVlsZjhfWUJuaUVtYTBVM0c5d01JY1RVYVpqeXU2ZlJQY09xdlJJZzZxVUdBdWwwQWIxbHRkamRiRC1XWTROYmlfcF9tRUtNeUQ2Z21aR2J6aE8zS3UzdElwNFd5LUhORUduN3d5Z9IB2wFBVV95cUxNc0x6X1phd2ZvanB1ZzViRnh6M0c5ZjNyMDF6dWd0M3V2R0xrSXFNSXR1czNWTjE3ZnFTUmFIUGYwTnRSeTVYUnJieUZzbTQ5VlhOWlpTMF9wemhhODk5TC1TUkRiVlFWUDB3MXZaaDEwbGItVFJfN1htZVdRN0lPY2U1YlhnejNYZy1GNEJ1OFg0OTVHTEdpRDZPeXhkWGpOX1FrQ2hzY051bE5iQk10MUpKenZMX0FJWlE0aGQ5RldIQ2tleHBjVl9qbmJ2c0lxVXhqUVExQzc3NWM?oc=5",
+   "published_utc": "2026-12-29T15:00:10Z",
+   "summary": "Why were Mashrafe Mortaza and his father arrested in Bangladesh? The Indian Express",
+   "source": "The Indian Express",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Eagles star reveals what Nick Sirianni did behind closed doors after Zach Ertz controversy - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdHRtOHRHTDJnTkpIdnZlQl9naDZXY2EyN0VER21fUzJBc2VUQUhPTXUwTDFpWEJYTVVqekE1S0RzWGRHLWVaUXBGNV9uZXI1ZEhQVTdnTkFhaGV4Z09UTGxRZ0llWXpTRlVKS2FYRktlYVVVTTZWcWNsMXdSWE04QXhNaGVTZnhHdEh5dDk3OA?oc=5",
+   "published_utc": "2026-12-29T14:59:02Z",
+   "summary": "Eagles star reveals what Nick Sirianni did behind closed doors after Zach Ertz controversy Yahoo Sports",
+   "source": "Yahoo Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Will South Africa's win over England cost India's WTC 2025-27 final chances? - Khel Now",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZTB4dXZqc2tITUE1Z291RWZkT3FFUDZfbWpQQlZsa25iLVk5dzJpZzRNLXhLaGQ5R3k2WWtWclBNTkxTeGxfbEl2R3BBSG5KY2xTTi04cW1KUXR4dXNFSDVpVG5CODdzSVQ3eE0xOG1Rd1dWNWpVTHUyelFGVjg?oc=5",
+   "published_utc": "2026-12-29T14:54:00Z",
+   "summary": "Will South Africa's win over England cost India's WTC 2025-27 final chances? Khel Now",
+   "source": "Khel Now",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Should India Play Mohammed Siraj In Australia Tests? R Ashwin Has A Clear Take - NDTV Sports",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGhrdlFWcnlBb1BMSzhLMGI1ZXNUbEw4dXZHM2VzSTNVUFc4c09GanZPOVdPMjRHMHVTcGNDSHloN0hyVGxxWW5YMUl5QXFPdFkxamxTaXBpWm1Fc0VXblp0eE5UM1BkeVROR0QyU3gzei1IaEFuUFFYR2U2bHJwNF9teE5mTlJtYjRMbTNobTIzbEQ0OF9SMUVHYVlicW01MTNreVlLSHEwaWR6VmRnd2RHdWswakRYS2FpVDNoWnRTdw?oc=5",
+   "published_utc": "2026-12-29T14:52:49Z",
+   "summary": "Should India Play Mohammed Siraj In Australia Tests? R Ashwin Has A Clear Take NDTV Sports",
+   "source": "NDTV Sports",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Updated WTC Points Table after South Africa beat England in 2nd Test: What it means for India - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTFyc0dVRnUzZDREdnczS3A2cTAwN3NlQm9QajAxcmpxcHpBcEVpMDBLX2ZvRmJRUFI3UjVDQnVnVDEzR2hOY29pX19KdmdGX1VXRU9IMWJ4MGJnOTAyOVR6VmUwUlNTQTI1RU03cmQ2YmhPRGQzcTF5TW80eFZNVHdsb2IwZ1BZLVp1UjJ5cUJ6YUc1bmZ6NkgxNnpJTnhpc29qSFZrOG9Sb3NId09qbVlEMEJ2LVdXa3dn0gHCAUFVX3lxTE1vWlh1cl9rZ25MZVBVR2hpNEhhN0RXeXd0QnZQLTg5ZG00VXE2VlQ0NFJGeFU3Y1RQRkdWMThPV1R2SFlwSHVnNVNpU3c4TERsdC1vVmRNcHVGbXVYeGJQdk5BeDRETGlGOWFpWWdnSVVFNTE2UF9wX1NwNm4zbEF4bEhJeEZxeXZvZTNMZFR0dVprbEt1aUxtLW5UNHdqb05HeWh5NE1TY1I2dFlseGNkcnJKdE5CX2JmZ2pSWVFIVmNR?oc=5",
+   "published_utc": "2026-12-29T14:52:34Z",
+   "summary": "Updated WTC Points Table after South Africa beat England in 2nd Test: What it means for India The Indian Express",
+   "source": "The Indian Express",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "4 hundreds & counting! Yashasvi Jaiswal knocks on India’s ODI door with sensational Vijay Hazare Trophy 2026-27 run - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUEtnM092dllJaXFpYWpVd1RJb01jNDZJRGhIRE5KZWxCaTJYV0syVmtweWRheTNsbzItTGFrRGNBcG9IV3lZWEgwM2p6TlpMT0lwNnBJRXRLVi1vNlpWOGRkWmxsUWNucWRTRkNuSjVUVnlJcGxGTWk0RUFFaFl1V2JfeDN0emhOZXlwdC1DczU3N0pyc3VpSDFvUEgwSXo1RXQ0dVZhY05pVlJMd3ctY05ENmM5TDNqenpQX3NmV3FLbEhWQXU5UEtsOWFUTmU5ajVmcHZWQkxPd2JScmRnSDZteG9VYW95NU1MUFFxVVo0UGI4Y19KREEzamh0Q2l2OExSUWZfMC3SAY4CQVVfeXFMT2o0UFYwOU80YjhuTW1IT0dyc0NOSEJ0cGdtWmhZVlBDRDRwMFQzV3RYMmVVY3lrRExNZ09wX0MweG1qVm5Cc00wNHJRZm5PSGtWam80MFpWZDJSMGt0dEswOVd6SURTUWptOE9fREVZWkcyVVQwckhuWFF6TVVsWWV5RGtGdkJwRnp0MlBPdEhQeVlrVFlLdUs2emxSbDJwcFltT2NGQU5jdkV0MktGbFN0OFQ2bGxHMGpsSGpSTXVYZGw2czdQNmRQMjRHbk1KWmlJNFdUMmVuM2hobjRHQ3hPTXN6Tkx1S0gzUHV4Nkw4Q2s2MksxS2N1UHFLYzlUZkhGZXE3RFl6bThLMjVn?oc=5",
+   "published_utc": "2026-12-29T14:52:03Z",
+   "summary": "4 hundreds & counting! Yashasvi Jaiswal knocks on India’s ODI door with sensational Vijay Hazare Trophy 2026-27 run Livemint",
+   "source": "Livemint",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Quotes that made headlines in Indian sports in 2026 - The Bridge",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeFcxT3hHdng5NTQwLUVqc0tIOE5ndy1EdkNDUHNqYVpqQ09peVAya3lpb2hjWVBwaDd2bDRTdjM0LTFMdGxvNHBVN2dfSFRwYUdJWmk0ZnhwS0VLU2ZQdlBKRGZPejZzZGVJRWo5dDBGbFdvUU1yQ09xVkY2TWxzT01NQktkZ2FJajlqWmF30gGTAUFVX3lxTE91Qi1QZ1VGaWl0SUd2UlNkT01JNWhpUzdGa3VkeDFralRoU3BURko4RlQxUXl4cXR5bWNDY3pwamUyMy1uYXk0NEVtcmxHU04ydktUd2JfeWp1aENfZmNhMG9tWFNQbWdtd0lhQmlheTFvZERWdUViXzFDTGo3Q1ZDeHdxa3NoTXcwUEF5U2F3Mmh2QQ?oc=5",
+   "published_utc": "2026-12-29T14:45:20Z",
+   "summary": "Quotes that made headlines in Indian sports in 2026 The Bridge",
+   "source": "The Bridge",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "India Introduces New Rules Of Engagement In Fight Against Doping In Sports - NDTV Sports",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUFZvTmdVbVAtNENLdm1GYUlGNE5XUjhaMTVrMkh1WlVGaFI0QVlIcTk3MGRRRjJmM1ZubDdSTUNIY253dWhLUmJKQ08teHBnSnRxb0Zva21BYVdDMlc5MUprRkkxay16cWhWMUw0dlExQ0tjVExQWWlwamlnemJQcF9jQjc4X0huNlNvUUlMZ2hpUlE3QmVMRUNpVmpldkhuc3BZNWxBOUdRVzhLZUxRSk5helFsSE1xMGJzWS1ub3dRaV9yYXFjYWJ4ZTYzeVRKcU9RWmhOQTNqeEtNN1pxUA?oc=5",
+   "published_utc": "2026-12-29T14:44:05Z",
+   "summary": "India Introduces New Rules Of Engagement In Fight Against Doping In Sports NDTV Sports",
+   "source": "NDTV Sports",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
   {
    "title": "Wesley Fofana apologises to Chelsea fans over controversial interview - The Herald",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3M3VnBEbjllN2hzYWh3UVRpQVlsbWMxQk9vT0RJQ2RCQlk0SHBMVElaci15MUNKb0ZjVzZVZGcteC1MLWhZdkR2TU52VjlsODFRTGFPUEk0U3RwcHNoX3d0Z2Q5VEp5c09mc1QxZTZYM3FJOWFEZFNVWDhiZUw3XzFoRWYxS21xdnpzZnUxVlplTXJMMUM2QXhvdWhqdW5ud3VvdlF4dVF2a3UybXpTVFFzUzJUNENC?oc=5",
@@ -24,6 +901,17 @@
    ]
   },
   {
+   "title": "'Fear of Punishment Will Eliminate Doping': Sports Medicine Expert Hails India's New Anti-Doping Law - Times Now",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemJ6RXI1R3hzMkRkUTh5QUFqUWc2Ymd3YW1qRm8yWkVMLWxwQkhOT0I2V2JhR3VLR21GZ0JXYUFmMXc2MjdGTHJvWkxBenIyVTdtcHFjU2hwOFY5c0x5ZjRmbmdyTWhhMEpZX2pkVVFJa3FuNW9fSHVUanVUMDR5dDBLUmVxeFQwQ2wwbzBFakYyM3BEV2thS096cER0bHQ0dHlTOFdMY0VKWGk0cTJBN3BkdjNmbnVUNDlOWDJJU0RjNTJTQnpWdTFILTFxbkthdkxCYkEwRHhJYW85bEVV0gHkAUFVX3lxTE9VaFVtRXpfbmpGNmFsT0tFUUFPb19iMmVMU3FVQm52dUE4NHBjOVBTcTV2MXByaUR2bWY4ZU5kS3h0QW5CTVV6ZnhrX1Fqa3ZnSGtZOFd0SFJ6cExwNjB2alV5bmdRMjVXVHo1dmcxc2EtM3o5SWNCMFFjZ21XblR2cVMtX09WU3k3QW9JYmh0akFRR0poM1k5RDg4ck9TWTYtRHVtZnlyWUJrQ3FsS1QySkVKRUpmSGZqOVZTMnNOUDQxLVVCMmtBWWhLMm50eHBPU1Y5c3BydlNPSWZLeW9HQVE5Yg?oc=5",
+   "published_utc": "2026-12-29T14:36:26Z",
+   "summary": "'Fear of Punishment Will Eliminate Doping': Sports Medicine Expert Hails India's New Anti-Doping Law Times Now",
+   "source": "Times Now",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
    "title": "Fleming 'learning a lot' from 'different' Brook",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
    "published_utc": "2026-12-29T14:35:57Z",
@@ -31,9 +919,9 @@
    "source": "BBC Sport Cricket",
    "feed": "BBC Sport Cricket",
    "regions": [
-    "uk",
+    "global",
     "india",
-    "global"
+    "uk"
    ]
   },
   {
@@ -45,6 +933,17 @@
    "feed": "Google News: Indian cricket",
    "regions": [
     "india"
+   ]
+  },
+  {
+   "title": "Fofana apologises to Chelsea fans after YouTuber interview controversy - 懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44a1ZhWTNZYnpPVFBOS0NBOVNqWFlESFZLZXJ4Wm9vVVloWDVHX1ZYZEFKVjRneXM4ZmwwWGFRX0ZJMFUxWDhHVVNzVVhPd1RhRVE?oc=5",
+   "published_utc": "2026-12-29T14:27:00Z",
+   "summary": "Fofana apologises to Chelsea fans after YouTuber interview controversy 懂球帝",
+   "source": "懂球帝",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
    ]
   },
   {
@@ -120,6 +1019,28 @@
    "published_utc": "2026-12-29T14:12:11Z",
    "summary": "Pochettino on Balogun and the FIFA suspension controversy KarloBag.eu",
    "source": "KarloBag.eu",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "‘Balogun red card controversy impacted USA team very negatively’ – Pochettino speaks out - News.com.au",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVXRBeUNKeVlDUDJkNVM1NkhvaDJxaVF4YzNIazcybkFoXzBIRjNOX2R3VGRHVU1vaWlDTklQWExtMFJUdXBPVXNnenREQk1OeGpRSHVlbGFfVXhfcDB0aFQ4WTlGUERael95Rkc3MEdkNWRPeU82Mklla3RuOUNRUVlvLUw1eDBnWGFzZUNlM0c1ZEdKcGxleGVjUjZUU1AwZnFickt2MmRqNFFrVTdYdWswY3o1VmxpVFdPVVcyY0p2QWFEOUlETDZHMjJaMHIyVW5PS0ZMMUxkRGhTZ3FmbU1pZ1ROSlFx0gHuAUFVX3lxTE9SV2JHMWdfWWw2Tmw5NlMtNXZmM0R6ZV93dFl6RHViVTdVNFlLTFd1blRoU1E3ZjVEVTE0SlFxelA4bzJLdno1c0ZPVUxURWxyUjIyNjEwVUZaVlZmZmlIUHNubW9WaUJMYjlxQVIxdnVvRU12OWcyNjVqYVE5bUlpWVRqcGkyc19QbXNvUXpDQkJsX0R2TkdfeTB6WWk1WUdMcFBVMU0xUXN5a3owYWkwclJOQzRrZWVtS3k4TGJuVlBsUzdNZlU3OUhHTWRoanZ6bm9tT0dmNUViMXdVdWs5Wi1aMGxzRTZCdmYxYlE?oc=5",
+   "published_utc": "2026-12-29T14:09:31Z",
+   "summary": "‘Balogun red card controversy impacted USA team very negatively’ – Pochettino speaks out News.com.au",
+   "source": "News.com.au",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "‘Balogun red card controversy impacted USA team very negatively’ – Pochettino speaks out - Geelong Advertiser",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONjlEZEo2RHdFS1Y0bzEzdUE3X0FSYWxKZEc0WXllNjdNWlJLdk83cnB1cXNIX04yb0pKZkI4Sk8zQjJnal9Vd09PSzRVcTBueDB5TE9ZNi1lR0lRTXVWSlUzTWd0NE12c0pVX1JXOGdZQ240bTh1WThqU29OalVBeHhtQ3ZuQVJvUlZZRF9zcklwOFZMV09oYWZmMGF5N3F1T3o2YTF5NExfZXFJTWdCdmNtazJJU05jSVROR1ROd2lPRUN4RUhiSGtaS2JjYk1aa2hxVFJuYklLY21VczVYSHpsbEFHYl9zdVZ4WDUzcjJjMHVGMjVUaGxB?oc=5",
+   "published_utc": "2026-12-29T14:09:31Z",
+   "summary": "‘Balogun red card controversy impacted USA team very negatively’ – Pochettino speaks out Geelong Advertiser",
+   "source": "Geelong Advertiser",
    "feed": "Google News: sport controversy",
    "regions": [
     "global"
@@ -218,12 +1139,56 @@
    ]
   },
   {
+   "title": "England Cricket Looms At Another Major Controversy; 'Well Known Figure' Faces Sexual Assault Charges: Report - Times Now",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOb3NJeU5JbFRCNlFBejRPdFlkYW5XRzlBMzhZY1otc0NSaXoyZE1OLV9VbzUxWWFQeUZBUjhKdk1WRFU3bFBiMnZZY0U0R3VicTU5ZjJVRGJPZ3dWazh3SU14NzZtUEx6SjJmeHlLdFA1YnRidERpQ3djVlpWeFI3Q0xOdjluUF9Ddy1TNUlSUDRpUHZkSjZCcXF0LWZIazZ2SDFPVlNMd1hsenFJX1pJYnc0Z3hUUy1LLVZQLTc3NE5sZU5keGVTcWRaR3JIalc2aDVHSXJFTmtfYWZxSk9qLXZVSWEyenNQeE5GUGJCSmxRX3BNenAxMGlR0gH_AUFVX3lxTE1hc290aUdVbGJiamxtOVJ4UkMyWUJGTEo4NHNUZk5ITTdXRVZ3Ty01RWYweDFjWFhtYmMtZ3cxMGVodXYzSUdfUFllTjBmNXdRUFRqR0psa1pwczl4WjZlcHpuUl9MQjhFTnNUM3hvVzFvdWJiUE1LbDYyZlpwR0Q2SGsxQkxndzdKX1gxakcxX1BZWmxtMTRxSGxLdGVBRGxjNHJ4X00tV21PYXY0Nk5JZGhqOEtGMEpwbWprWU1UZUM3VnJMYjhLUFVkOHRDRHRiNnNPTVNlbnFaSXRMMElncXk5YldnWEI0aUlGNTRTQ3AyOC15NTBfV3NKVFhmWQ?oc=5",
+   "published_utc": "2026-12-29T13:56:52Z",
+   "summary": "England Cricket Looms At Another Major Controversy; 'Well Known Figure' Faces Sexual Assault Charges: Report Times Now",
+   "source": "Times Now",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "James McClean retires at 37 after controversial 20-year career - GistReel",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSERhbHR3eGI0LUFoSC1DMFJmeG9uaUlYa3BtLTZVWWowX3F4WXNEOFg2bHBlUVZMZEZSUzR1cXZ5eDZIS0VZM0hTQXp3cWd6RVg4eDMya3FUWU9kZ3JWNmV5MHZkR25XNDh0MXNWdTQ3cFlob1JuWGpJUlhyUmZLdFZLU1ZLdC15VTlFQXdFVkhsQQ?oc=5",
+   "published_utc": "2026-12-29T13:52:23Z",
+   "summary": "James McClean retires at 37 after controversial 20-year career GistReel",
+   "source": "GistReel",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Year Ender 2026: Indian Sporting Stars Who Became National Icons - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5FOUYyRndEcXpGMG9wa2taUEo1Rno0RFpVaVEzU2RzRjljc1p2Y2ZSa1JqajdWNFY5b3F3?oc=5",
+   "published_utc": "2026-12-29T13:50:32Z",
+   "summary": "Year Ender 2026: Indian Sporting Stars Who Became National Icons Howl.Link",
+   "source": "Howl.Link",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
    "title": "Cricket match squads | MSS vs GB, Semi Final 2 (Q2 v Q3), Indian Softball Cricket League 2026 - Cricbuzz",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFJwekNrTjRaT2RWcC1WNjFuLXJfa1otR1ItRVZ4dEZQcTRkcVN6aThLREhoMGxjcS03X1Y4eTVzZkNtcW95MXZmYmF3ZmVtVHdQQXNPczE4enRlak8yaHdabllwNUl5ZW5Md0NWd1R0dGRyX2R2Sy1BT2tIQnFrV21BVzBFelpLYW5zUC1GT19zMk9FTVZ6QmIwYTNaTWMxUDZYeU9CazBZak5jeGQ3enBINTBRR0NaWm53?oc=5",
    "published_utc": "2026-12-29T13:46:59Z",
    "summary": "Cricket match squads | MSS vs GB, Semi Final 2 (Q2 v Q3), Indian Softball Cricket League 2026 Cricbuzz",
    "source": "Cricbuzz",
    "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "India's new anti-doping law explained: Jail for drug suppliers, stricter action against doping facilitators - myKhel",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVloVFlLbGRnNHZOcmJqWXdwVjJBd3EwVEJsZ0JkSTI4SUQtbm53d2JQY3M3NXhjQ2phclpsMUZKVEhOWjZLTDAzSHkzYVpsRDhpTnhoV29lVWs3dnlQcG5rdVN2RVRLeXZXNWZFYnNYVXdYUjRaQnF4TklBQ3BIOFQ2c0R1T01RN1E?oc=5",
+   "published_utc": "2026-12-29T13:46:50Z",
+   "summary": "India's new anti-doping law explained: Jail for drug suppliers, stricter action against doping facilitators myKhel",
+   "source": "myKhel",
+   "feed": "Google News: Indian sport",
    "regions": [
     "india"
    ]
@@ -240,6 +1205,17 @@
    ]
   },
   {
+   "title": "Wesley Fofana Apologizes to Chelsea Fans After Controversy - beIN SPORTS",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeDJEbXBkTDNDZ1hPQWtZaklocDc2eVVXRW5aSkpBWU9aZms4VHF6Wi00MnZzTDhZZUlSY05kM3RiN3F4dnpkcXlFQ1E2YklaRVNKTlUzR1huS1Nlb3RoN19DV0ZOb3lXTHM5MTlNekRCamx4RnR0SXBramxhMkNpZ3BUQmszXzRnanlxcEoyd3A4RlY0TmNDMjhMbXRYWEpDWkFJcDRMeHFxcE5fRkRkVVV2NEo3cUJUcXZKSzY5TF9CWDhnOHZNNlk2cDhZeXMybGVxc0ln?oc=5",
+   "published_utc": "2026-12-29T13:38:00Z",
+   "summary": "Wesley Fofana Apologizes to Chelsea Fans After Controversy beIN SPORTS",
+   "source": "beIN SPORTS",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
    "title": "'A Ball Can Change The World': How a Sports Festival Is Uniting Rural India Through Sport - News18",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMkZjb2VMOExxUHI5dG0weElwdFowdEdVSENLOHNheTE1eVh3NUpMSlZ5OUZOcExfanUxSDg2N3dabnF1R3kwdC1oNDVjUzFsRjQ4dWl4bDhMTS1JcS1faUlzS3ZwM1FsOXFtS3ZVaTRVLWVjeWs5SmktelNGeVhQcGdKY1lzZWVsWGViSHhUN2hLOGxRenlNb01jZ19sQTZHNlhFTVFYSFo1MWEtWnVxejdxU1d4NThOYTdvRzlLVXNtUjljVkhtTdIBzgFBVV95cUxNQTNlaWczVlUzNDFBZ21kb0FtSXlLaDIwWFFKU21TNkNnVW1Qa2h1T094elBZekVIQkJHOVlOT1ZNdmtLT1JOMmVBSzFDVlRuY2F6ZlFwdzlpVmxoanZjYnVFYUlEZTYzNWdnR0lVTVlhWV9YOXQ3RDBRdjhWdGVrS0hISW9rTEdtb2ZFVUNHZTJvNVVWZ2xYcDVhbS0tcG1SZlRUNExESk1IU2pvU0NDdWRVTldjUzI5VFFBWTRGck0yYmhZQXdPZXJwZ0U4UQ?oc=5",
    "published_utc": "2026-12-29T13:36:09Z",
@@ -251,12 +1227,34 @@
    ]
   },
   {
+   "title": "'Entirely separate matters': Aminul hopes political tensions won’t affect cricketing ties with India - The Daily Star",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV1p3alhRb0wtYjZ6ZnRKZkRubVpncFF1WFNva3R5dVZXT0pudTdIckdkemhKT2t0SlYzUGpqVUEtRXRsMHJ4Q2plNlhQMzdxMXhRaXY1RVJkQU5WbE1tLThSYVd6bnFDa054QnktdTlaQVAxWVZsdmtNYy1FbWZqbS1rNExiLWRrVy1IN3hsejRfZFNIQy1TVHJILUlJcXRjcmFteFRrR1NldG9MX25xWTdPUUI1TUlQRkx2V2R4MWM4ZXZKcFZCaHhBd1VvNFZVekZtajJJYjZtTG5QazNtMHhB?oc=5",
+   "published_utc": "2026-12-29T13:35:57Z",
+   "summary": "'Entirely separate matters': Aminul hopes political tensions won’t affect cricketing ties with India The Daily Star",
+   "source": "The Daily Star",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
    "title": "The leadership deficit: The IPL is looking elsewhere for its next captains | Cricket - Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWGhRMlJuVzRMd2p3VnBOakpna3JtMjBWQ3VlSnRtYnN1TEx3cmhDT2JhMEdVODF3eGtMc3MtM19QamNJdVNjOFR1OTFrYkdFLVlwM2M4MG15QmNTUWJxeDZieUJNTWJ0NVM4RFhfTUVfbWNLQWJGVHJBdFV4UDVSMFhKMkctVmpzSl9SSmZFdV9UWVp2NGxCQm55QVZpaU1hWXJIMjc3ZjFydGJiSmNKRXRQcEF5UWI2QnJLdEhubzEyY3VMQ29LYWQ1NVlJUdIB0wFBVV95cUxQZE43NVZDc3hiMUZ6N01IWC1BSXd0TWdwRk5oZlEzU0E2RzlCb2w5d1A3Zm8tcUpZTGJwdjl3N3U0Zk44UnBCSXNrYWRDR1N2bUJ3MjdsUTNwVDhlY3ozLWZ0V2ZLQW03akRmVmh5b2VBcW5neW9ONVp4eVVFYS1MY2YwcTZjS2Rsa05Bd0ZaWVotYnFWVXBjMC16djhQTy0zMjQyVEdlM1AyNVlGSTBTVzlnaXVhR0xvaDdqM25JWDBfOUE4b182ZWctS09DUGxaVTdr?oc=5",
    "published_utc": "2026-12-29T13:35:44Z",
    "summary": "The leadership deficit: The IPL is looking elsewhere for its next captains | Cricket Hindustan Times",
    "source": "Hindustan Times",
    "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Lok Sabha passes Anti-Doping Amendment Bill, proposes jail terms for suppliers of banned substances - Sportstar",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ3JqMG80X2JNM2VIUk9rU2ZBR2pzQm9FeXhVUUQ2VWpLMGVPZ2NPVzEyQjBlWms0SldjWWRBUTFJLTR3ZmtocXNnVjE2ZE5ycWhJYzRNblBNTVhqUFlwc2dKOU1mWlBoX19Uc0RwRHlDV056THZCZjNwdnhZRFpDTVpyS2F2d1pnSzdYdUVoSWEyXzJfeWs3a2JnZEpKSVhzTXFrZnZyZVZFQUszanVZbWFfVmk4WVAwSllUSXpZLTZpbjVwTDJVUEc5SnVCV0RseEd3TDE2QUJhTFJFMHpjOFh5Y1Q3bVdHbjhZb2Zn0gH0AUFVX3lxTE83NFpPX0Z3a3U4QWoyM3lGTVY2blN3VHVybWVvbHNsdjlqMVduTjVmSlRqWUZ1eHVnRXdkb2JESllyYklCVEFESGVlSUJ6S0c5dEVzYUZXb2o5Q2NaeHlhbVh2WUtsZzd6a2dvZTNiMEptalRQUXo5dlc3MWVMYXpPUnJEaXZkblNobUt4NGt2aUFwUnYwQ2hySHpYdDVmVnA4cVhXaUtfLVF5aFZaVDFTZjgyMDZlR0ZwUXVvb1hIWHY1OF9RM3BTRnAxQzR1T3pyZEFHRFJOaDRYSjRvSDYyT1NrV0pydi12V2NCa2xfQXhtdkM?oc=5",
+   "published_utc": "2026-12-29T13:22:23Z",
+   "summary": "Lok Sabha passes Anti-Doping Amendment Bill, proposes jail terms for suppliers of banned substances Sportstar",
+   "source": "Sportstar",
+   "feed": "Google News: Indian sport",
    "regions": [
     "india"
    ]
@@ -291,6 +1289,17 @@
    "published_utc": "2026-12-29T13:12:08Z",
    "summary": "Parliament passes anti-doping Bill making supply and trafficking of banned drugs a criminal offence Goa Chronicle",
    "source": "Goa Chronicle",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "16-year-old Nousheen Naz to debut in Hockey India League 2027 - The News Mill",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ254MUxPZmhudUFvQUpQZWZtQ1V2TmVuczBFNnREZ3AzbEFjN2VCZGdNbURNOVNNYzlLSkdYNzdzT0o4WkNvLXN3U01sTjQ2eEVGVmFGdWVSX1Buakk3R2pLSmVId1MzQkZNTUwwLWJHaGVZNTRpWE9MMGY0NHlPM0s4Q1FtdnotTUlERXlEaFhNV1RlUER3ODF3?oc=5",
+   "published_utc": "2026-12-29T13:08:03Z",
+   "summary": "16-year-old Nousheen Naz to debut in Hockey India League 2027 The News Mill",
+   "source": "The News Mill",
    "feed": "Google News: Indian sport",
    "regions": [
     "india"
@@ -343,11 +1352,33 @@
    ]
   },
   {
+   "title": "Anti-doping amendment Bill: What changes in India? - Mathrubhumi English",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORjRsaExQTnhoSHdXbzgySDNISUFjVDBPaDRZb29ZWFR1OG9KQXcxUnlzaXQ2XzYwYzctUFlQN3RGd3JHLWwwOTVIYWtpTHVyT1hEbWRkRHZQbGpZZkxPYTFlRWswVmc1c243dHJkbEdNYTJfbERtY0hzUGl6N1g2R25LWUtPY2pGZzlDYllKV3psMGF6eGF3YWFHTlREdTBwMmxfNGtaN3d1QdIBrwFBVV95cUxNeURyei1YNFpUMUJIckJGOFluejVDMHRzckY1SDZkMWhEWmMyVjRabFl5Q3ZPZW9fRmllampIQi1Jbk1kMk5wX25vYjJIckZ6MjJSQkhPajBiYkd0UXVmMmtPZTZQVUhmbDEtYWJqOWpmb21Ob2tRTGNCQ3FDOXBCS1lLbWVEc1JJMGw2T3ZKeklocmN2QnR6SXpxdGhubWVWSHZZaGhONGNpSml1OXlr?oc=5",
+   "published_utc": "2026-12-29T13:00:15Z",
+   "summary": "Anti-doping amendment Bill: What changes in India? Mathrubhumi English",
+   "source": "Mathrubhumi English",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
    "title": "Packers’ Zaire Franklin gets unexpected break after controversial Kyle Monangai incident - Yahoo Sports",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0g3eGxVN1d1MlEtRDFNTUxTT2VtVmFfdGExRkFGdHBiZDJJVjlZTFgzdGIzbVlOY0V4clNXZUtoN05PdmstSF9LRnZwcDNYbWY2V1BXSmhXY3VLWHluYVJWX1VJaExNZmphVTJCZVF3QkVUeXFjQTh2UU05anhUNnV6Um1Ndm1aOGhkR0dRYk5oOV9vbWc?oc=5",
    "published_utc": "2026-12-29T13:00:06Z",
    "summary": "Packers’ Zaire Franklin gets unexpected break after controversial Kyle Monangai incident Yahoo Sports",
    "source": "Yahoo Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Packers' Zaire Franklin Gets Unexpected Break After Controversial Kyle Monangai Incident - Wisconsin Sports Heroics",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCMFJaYkpDNExYTHlJazJaaVVCVEV6NEptV0hQWmd4MWxmVThXSkJLOFJSQjZnQklTaFkwS2YzQjBkN2NGU2sxWENYS05hMmhqaDFwWDEzUktmb2RFbnlVYzh2UEF4cTlxNE90R3BTR05rb1BrcGRHRm1Jc0taVjg?oc=5",
+   "published_utc": "2026-12-29T13:00:06Z",
+   "summary": "Packers' Zaire Franklin Gets Unexpected Break After Controversial Kyle Monangai Incident Wisconsin Sports Heroics",
+   "source": "Wisconsin Sports Heroics",
    "feed": "Google News: sport controversy",
    "regions": [
     "global"
@@ -381,6 +1412,17 @@
    "published_utc": "2026-12-29T12:55:16Z",
    "summary": "India vs South Africa Women 2nd T20I: Check playing XI, head to head, match time, live streaming, pitch re The Economic Times",
    "source": "The Economic Times",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Yuvraj Singh hails Rishabh Pant as an all-time great Test player, compares India star to Adam Gilchrist - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZnBuZUkxV1RScEc5ZUc5NURTZWRiREhmLVhsVXpLUnRqZVRaQWppN1lqU0ZscjV2eHRBVVVvWF9rN2NqZUtUdFBpSnppbURhT05DYmpjcG1JbUtNZGxfTEhsc2RSaTROc0ZQZ0pPLU96NVZRTVF6TDExLVA3UmplcXl0VEdaVlhoRkxGM01GcDBXUQ?oc=5",
+   "published_utc": "2026-12-29T12:53:17Z",
+   "summary": "Yuvraj Singh hails Rishabh Pant as an all-time great Test player, compares India star to Adam Gilchrist Yahoo Sports",
+   "source": "Yahoo Sports",
    "feed": "Google News: Indian cricket",
    "regions": [
     "india"
@@ -519,6 +1561,17 @@
    ]
   },
   {
+   "title": "India's Cyclists Want a Second Velodrome as Pollution and Equipment Gaps Hold Them Back - Sportscape Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRnFjSXZtSFE2TXl5RUNLTWMyR3VzdEJ4TDVYc3NXVVBkX1hxbkxtWng3TUZfc1FjalI2T2NqYXQ4TzBmZ1NRWElRUW5neXM3Y0liRDhWVlVrWHpTZmRoY215VEk1cVFERUpHMGxndnc3Tzl4b2JnaVlMMVhxRXRURkVGVkgtekpvSE9LdjhTekxrbUU1SjZTMlNFMmNJRkhhU0Jv?oc=5",
+   "published_utc": "2026-12-29T12:24:33Z",
+   "summary": "India's Cyclists Want a Second Velodrome as Pollution and Equipment Gaps Hold Them Back Sportscape Magazine",
+   "source": "Sportscape Magazine",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
    "title": "James McClean announces retirement from football at 37 after controversy-strewn 20-year career - The Irish Sun",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFk1ZUp1N0RRUVRzblRfN0UtYS1OaVF3aGlvbDk0UzNMWk1uNjJhWThBX0ZiTldiY0tEY29YVUJ1VlhKcnZuUE1zZ1BaY2hiLWxISHlUVTJSWVhlSDdZS2lHaGpuY2pyY01yRkV6d0tYQWJMTUMyS1BHZHA5QzFMd09QS3hkakVDOTltZkd5Z01LNnZFUENCaWVvcEk?oc=5",
    "published_utc": "2026-12-29T12:24:15Z",
@@ -559,8 +1612,8 @@
    "source": "BBC Sport",
    "feed": "BBC Sport",
    "regions": [
-    "uk",
-    "global"
+    "global",
+    "uk"
    ]
   },
   {
@@ -638,8 +1691,8 @@
    "source": "BBC Sport",
    "feed": "BBC Sport",
    "regions": [
-    "uk",
-    "global"
+    "global",
+    "uk"
    ]
   },
   {
@@ -765,6 +1818,17 @@
    ]
   },
   {
+   "title": "Sports Minister Mandaviya Tables Bill To Amend Anti-doping Act In Lok Sabha - Cricketnmore",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTVNTWGdnYUVnRDNYbk9uZEhYNkpXdVltTUs5UWg2c0QxaEQ0SS1ZZlk3QjBZdFhhN1hGSFE3MDVfS0hkQXRiMnJHaVhVcU80R3NrME5PTzlWSm1qanl6T3NBTTRRamJqUGFSNTU2STk0UGd5WENNTGdyZmhpUE5mSU1iajROTURpNU5MX2FDTkJRc0FVU0FnSGxKQzU1Z05kaFEyS21pbFE1WGlxcnFhMnV2bU93OHJMZE1QSDdiZ9IBxAFBVV95cUxNSmJwQTVVQ2NWRkZ4aXFGY0o1dXVGYUF3ZThyMzRscVdFeVctTTRYdThCOF9GZ09GOEQ0bDRmcG9TZFJMQjlLUUtnMXJWRi1lRm9WTjBGSUlhWW4xdE9JRmVzYWJOUGM1N3ZzQTYyM2FBdmFXR2VFVm1oV0ZZcWZMTzE1VGdZVkdDUnpsMmlHRVZvMU1uWlBrTzFIdEJHQWE3OXFmd1h6eEpSWGhpUVRsVkFEMWg1d0E5NjFkajRJZlg2ajgz?oc=5",
+   "published_utc": "2026-12-29T10:51:46Z",
+   "summary": "Sports Minister Mandaviya Tables Bill To Amend Anti-doping Act In Lok Sabha Cricketnmore",
+   "source": "Cricketnmore",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
    "title": "No rest for Vaibhav Sooryavanshi! Just two days after India heroics, teenage sensation smashes 45 for Bih - The Times of India",
    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPcGdBWHdOXzBCVWNpeTRSZzdaVEx1dlRoMjg0bVBha1R6S256UkMwQjMxMm13RWtwOENERkZDV3ZzSDE1ZlFLV0NYd2pnd3RCQ3FzLTd4QXZmVnBEVHFwWXVEY2hhdFdfSVluODBrOHZvTkFBM2xqUWFBM25KSlQ1ZVQyV2xyeldjVEpvSkR0ODZCYUEwWjlFRzFfTlJaTU81SDJMSjhkU3h5Y3J1aF9OVUtjNjNfemp3Qk1VRUN5aENCa2loTTRlTkRHQzM0RkZxTlJGM3V3NEFzZjBvRURGakhKZ2x3UUFDOEVWV3o0YnlCTFkxd2VlbnNhajBKMUh3c3o0anN6TEl5V2FURnhqWlYxa1lGUDhnR2dvX2V3ZVoyVTEwby1uZDdYMi1nMHFJQmtEQtIBugJBVV95cUxNaGdkcmtOQWJUSmM2MmdNWjJIc001WEJ2MjJFS0hTN0V4Qkh3LXZETC0zbF8ydG05NUhFS01mLVhhcGNjMjBLbVZFcDhPVzZaZEZYaEFrTFpGWEFYbnlObTczWnZ3UGtMRkxaYmtHZnJGT1UzdE9BVEZ6NE5iOXM4LV9fME5nNU9GQjc4TnhuVmo0c3VHQzVwVm5RbjlCaXpnd0lIcXZrR0NnWG5mdmlhVURBaklvNmNpcXh6NWRrQzM4bjFDaTcxWlQyX0RyZk9vZFBKUWg3UTdIajJYaWMzbk1vbFlPXy1GSEgyUmlLT21CNVNYR2FLM1VYa2dvRzBWUlVnc1VZaEFqeXFZRDFWWU1IUUVqNkxLSHNNQkd2bmEzb0FzMDNqNGVSd1haVmtELU5qUlJ4cDZLQQ?oc=5",
    "published_utc": "2026-12-29T10:46:00Z",
@@ -783,8 +1847,8 @@
    "source": "BBC Sport",
    "feed": "BBC Sport",
    "regions": [
-    "uk",
-    "global"
+    "global",
+    "uk"
    ]
   },
   {
@@ -895,8 +1959,8 @@
    "source": "BBC Sport",
    "feed": "BBC Sport",
    "regions": [
-    "uk",
-    "global"
+    "global",
+    "uk"
    ]
   },
   {
@@ -944,6 +2008,17 @@
    ]
   },
   {
+   "title": "India Women vs South Africa Women 2026: Schedule & Results - Female Cricket",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uZ3BLSjVQbHJ0TGpfOTVfSFlKSnFSRDZialZOX21lQWZmRDZybS01RDZnLXVIdWpORW5IbGxlbVFMcDY3NUNxUG85MA?oc=5",
+   "published_utc": "2026-12-29T09:14:51Z",
+   "summary": "India Women vs South Africa Women 2026: Schedule & Results Female Cricket",
+   "source": "Female Cricket",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
    "title": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
    "published_utc": "2026-12-29T09:12:12Z",
@@ -951,8 +2026,19 @@
    "source": "BBC Sport Football",
    "feed": "BBC Sport Football",
    "regions": [
-    "uk",
-    "global"
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "What goes on in Vaibhav Sooryavanshi’s head before facing first ball? - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRUdtZFc1WHJmcU9Ec0x0UlltWHNlVzdyeEZ3VGNZZ19ZX25NOGk4bkh6aXFRNUhxX1VDYVlVWUtNc2phaWxPRHFmOVZnNktmMDk1OTNPTWdhc0VpWkZDTk1rUjQ1WktLM19qcUlnLXNSSWNtMXJwSG9zSTZnRWpMbkxMLUd0cUU1V1lxbmh6SDdYdTJoVzNSMGVGYktUMFh5ay1KcDlxQmpUdzRUVFB3dHpkczlBaTBnMEZHXzEySTgxZlJxR3V0YtIBzwFBVV95cUxQeHFSdl9LMkk0UTM1MERhMkpmN1RFT0Y4QkVOODdTUDdjajMzU09oZXQ2TTFqQVAzZWhWMmY3U3lBZ052U2RrWjNTZUtLeUpQUzlORUo5LWdrUThYRFpiLUJZazUzNDlvaXRoU1J1bVppRGRwNGpna0JuUGJMSjRkTVI0d3dVVXdtZ0VENmtzMV95TFg5SnkyWFNJeG5UaHFKVFNXWDl4YW8zTDNHWk80b2pxaG44RUN4SklKUl9MM3Y1azdiVFptNHBZdHUwYlE?oc=5",
+   "published_utc": "2026-12-29T09:05:06Z",
+   "summary": "What goes on in Vaibhav Sooryavanshi’s head before facing first ball? The Indian Express",
+   "source": "The Indian Express",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
    ]
   },
   {
@@ -985,8 +2071,19 @@
    "source": "BBC Sport",
    "feed": "BBC Sport",
    "regions": [
-    "uk",
-    "global"
+    "global",
+    "uk"
+   ]
+  },
+  {
+   "title": "Sunelita Toppo’s Rise from Odisha’s Village Hockey to International Medals: APL Pipers Midfielder Sets Her Sights on Another HIL Title - IndiaSportsHub",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPa3RZX3otM1JmcHY1SUk4V0hnM0o2WnZZUTdpYTc5Rl85ZDlVcmM0T0szN0tkZXhLeFFIRHl3RGp2dTZDdjlwR2JIVjUwa2RqOTAxMDFSMUl3OUVYeVI1ZjdSTXBWblVXZ1FxMkJUdFR5RFFReVNjS1MxeVJ0RnQ1WV9PZ3V3MTFYNy12SExQQ0J2T29xZGdZTS1LLWh4U0lBTzlUVFkxVXh3RXFZWE5nUjJja1pLaHdsdWdLenZSMG5pMmtHTVVreE5NQkFVTVhfcWp1VDJ2dTdtTzJhQmdiaHR5MGkwaFI3NzlqbFJuYTZOWFJseTVvaGtRaHlQX3lBOXNN?oc=5",
+   "published_utc": "2026-12-29T08:50:15Z",
+   "summary": "Sunelita Toppo’s Rise from Odisha’s Village Hockey to International Medals: APL Pipers Midfielder Sets Her Sights on Another HIL Title IndiaSportsHub",
+   "source": "IndiaSportsHub",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
    ]
   },
   {
@@ -1152,8 +2249,8 @@
    "source": "BBC Sport Football",
    "feed": "BBC Sport Football",
    "regions": [
-    "uk",
-    "global"
+    "global",
+    "uk"
    ]
   },
   {
@@ -1196,6 +2293,17 @@
    "summary": "Sri Lanka Women U19 Cricket Team matches, scorecards, news and statistics Cricbuzz",
    "source": "Cricbuzz",
    "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Setback for Indian football's overseas recruitment hopes: Ministry rules out sports passport for OCI, PIO cardholders - Dailyhunt",
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOWmJLYjY3cWdhUUJMRGdwclZsWHNFOHFzWU1DdzktTmxXLVQyNzU3VThKZWNiN28zd0NXQnoyZENPUzlDdVRHM2ZfbWh3OEFjdFRHSHctcWRaaHlCT0NzN1MxYk9NS3l4eFpaclNFeTYtT1hYZHR5Ylg2NGZfNF9SQ0hvSms5eHdjZktIVnFHcFowRVRvcmxhaUVMYzhGVlNxeG44QXdKWUVESjMwS2RTSXpfczNBaGZyOVJkbTJWRE1IblNWbW16NEVndFF2aHpJM0JueF9yUWhZNkU5ZkdPVGlySHRHMHhGU1NxNW9GYmxTeGF1STJkdG1weXNMamIyM19JRWgxZ0JpT0dMQ0owcEw4Sm9LWFMycjk2Szl1RU5na1ZQVjlKdENPVmVuUzlPdk1jeFFLZ1Zab29DbUIwV3hTbU1DX0VHWmlhTGtsUUVqVnlTM091WHZwWmVhREtLdzZPTVk1dTFxY0RMWEx4NWlqQW1mVTZjaFJkQnlZTTRsQ3Q1cnJQeGh0ejFxeFlwc2xvVVJR?oc=5",
+   "published_utc": "2026-12-29T07:41:06Z",
+   "summary": "Setback for Indian football's overseas recruitment hopes: Ministry rules out sports passport for OCI, PIO cardholders Dailyhunt",
+   "source": "Dailyhunt",
+   "feed": "Google News: Indian sport",
    "regions": [
     "india"
    ]
@@ -1247,6 +2355,17 @@
   {
    "title": "Irfan Pathan reveals frightening paparazzi incident after Virat Kohli's controversy: 'I... - Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcjdQTmtWbHBZZDJxTFpNZHkyRlkyc1ppcy1zRFhzZUhmLWEtTU5USkx5LUFjZkVKVUlOU0J4X2I0WjdGY2QwMFd3Wm9OYnZmT0x5VXpJZFJsYV85Q2hvWVFmMjg4VzAzT3RFeWRlc1JUbWJiMHpXeFpETElOeDM0VVB2Rlp5RUlROTJqdFZRam5lamZwdXdIY09vWjJvVU1nZUt4OUR1QjNwZFp5ZVZCUUs3NnRxQzNnN1o0X05hRFk4UU5VSUQ1eFYtY05HODhjZVpGcE55Y1RLakVGSVdLM3Y1cHU2YVhQTjBvb2JDdHNpbTg0XzVWbjFsdmZoT1AzVkdWMkVCY3NEeWM50gGSAkFVX3lxTE82eEpTRkc1ZVNuckY5VTRlMG9Ob0JuNGVONlpIS1V5MDhUdlFNYlptLTc4Z2d4VXYtZGh4TEJIeVRpeUVsT09uU3Jzay1qdWhtZ3d2VnBNRzRJcnk4ampPeXNRYnN0VkJjSTBhVmNLVlU2N1lQZEhFazZzcUU1enVFb29oTlowV1RQVWFOdlJnRXpIWmF5OTg0cnp2bElkdWVUenhPY1dTVkpBdU9kV3NZaHRRZURSZTZ4VnJtQkYyY2F0dmJ0QlYzUjVyYVMzTGVwOWtPZXBvRF9PR3NiY1VEZW02cUhITnRyTTFVR3lPemJUaHdXTENBLXpEODBqcnpsQTQ4VDJoT0FPX2E5UFR2cUE?oc=5",
+   "published_utc": "2026-12-29T07:32:42Z",
+   "summary": "Irfan Pathan reveals frightening paparazzi incident after Virat Kohli's controversy: 'I... Moneycontrol.com",
+   "source": "Moneycontrol.com",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "title": "Irfan Pathan reveals frightening paparazzi incident after Virat Kohli's controversy: 'I... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNnhKU0ZHNWVTbnJGOVU0ZTBvTm9CbjRlTjZaSEtVeTA4VHZRTWJabS03OGdneFV2LWRoeExCSHlUaXlFbE9PblNyc2stanVobWd3dlZwTUc0SXJ5OGpqT3lzUWJzdFZCY0kwYVZjS1ZVNjdZUGRIRWs2c3FFNXp1RW9vaE5aMFdUUFVhTnZSZ0V6SFpheTk4NHJ6dmxJZHVlVHp4T2NXU1ZKQXVPZFdzWWh0UWVEUmU2eFZybUJGMmNhdHZidEJWM1I1cmFTM0xlcDlrT2Vwb0RfT0dzYmNVRGVtNnFISE50ck0xVUd5T3piVGh3V0xDQS16RDgwanJ6bEE0OFQyaE9BT19hOVBUdnFB0gGSAkFVX3lxTE82eEpTRkc1ZVNuckY5VTRlMG9Ob0JuNGVONlpIS1V5MDhUdlFNYlptLTc4Z2d4VXYtZGh4TEJIeVRpeUVsT09uU3Jzay1qdWhtZ3d2VnBNRzRJcnk4ampPeXNRYnN0VkJjSTBhVmNLVlU2N1lQZEhFazZzcUU1enVFb29oTlowV1RQVWFOdlJnRXpIWmF5OTg0cnp2bElkdWVUenhPY1dTVkpBdU9kV3NZaHRRZURSZTZ4VnJtQkYyY2F0dmJ0QlYzUjVyYVMzTGVwOWtPZXBvRF9PR3NiY1VEZW02cUhITnRyTTFVR3lPemJUaHdXTENBLXpEODBqcnpsQTQ4VDJoT0FPX2E5UFR2cUE?oc=5",
    "published_utc": "2026-12-29T07:32:42Z",
    "summary": "Irfan Pathan reveals frightening paparazzi incident after Virat Kohli's controversy: 'I... Moneycontrol.com",
    "source": "Moneycontrol.com",
@@ -1369,6 +2488,17 @@
    ]
   },
   {
+   "title": "Indian cricket in 2026: Cup Of Joy, 'Soorya Uday' before a 'Gambhir' End - Press Trust of India",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnQ2dUs3VzlhM1lKUUJmeUNPLXdXRDBFN2NhU0hWOGl2aWQwNURSMTlCbFA2WXZhWTgxUWRvcm1XcmptZDQ0NmY1WHBzdFVwT1hpRjZSeW93VXRYZ1BCSzhXQnBaSk1BSGJCM3BTWmRsWkVTQktGMFhaVDN2aVVDU0p2NU4wbGstb1paMlBHanl0QjBjazlpWVJ6V1oxNEh6Z2ZfSkVJalVUaGljaWpKcA?oc=5",
+   "published_utc": "2026-12-29T06:34:39Z",
+   "summary": "Indian cricket in 2026: Cup Of Joy, 'Soorya Uday' before a 'Gambhir' End Press Trust of India",
+   "source": "Press Trust of India",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
    "title": "Top 3 batters with most runs for India in international cricket in 2026 - Khel Now",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0a3M4eEZ1anZzWmZJYld2RFRaRjFENWs3TmJhMmIxYUg1ZjBBczNLd3hHbnFqQ1k3MS1YdWJoVzhaN2tCUnpzM2NEZ1dtVGk3UGdUMHRhcDZsbkVVYzAyQUpHcnZUVEVGNldTamd0Ylh5TWVNUVV6OTBKdw?oc=5",
    "published_utc": "2026-12-29T06:22:00Z",
@@ -1407,6 +2537,28 @@
    "published_utc": "2026-12-29T05:43:09Z",
    "summary": "Indian cricket in 2026: T20 World Cup triumph and coach drama Mathrubhumi English",
    "source": "Mathrubhumi English",
+   "feed": "Google News: Indian cricket",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Asian Games 2026: India signs off with 85 medals after Gold rush in cricket, hockey and kabaddi - DD News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzcyV1NDejVqM1JEZTRSRzQ1am9oRl95dlZ2b1ZWMEpnWFNobjNVeks5OEJSenlsMDMzd2Q0aGtxX1l1Nmk0azZ6TUx2QUtSTHBDdnhTVlRZem01SWhqX19JT1cyMFBybVExSzJZRHVjV2QzUmsyX3hHbU1WeF9LakMxVlprUmlNSktTS1pEck50MXViTTI0QW5tN0d0Vjd2NTE2RFl0dm85MHFiOGNrRVBsNWptWnpiRnBB?oc=5",
+   "published_utc": "2026-12-29T05:41:38Z",
+   "summary": "Asian Games 2026: India signs off with 85 medals after Gold rush in cricket, hockey and kabaddi DD News",
+   "source": "DD News",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
+   ]
+  },
+  {
+   "title": "Cricket: Mandhana named new India captain as Kaur steps down - DD News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPME53ZEFIc3dzZ3hlUHFObWtzOG9ta3llaWVzWE5fejU4VjgzMTFxNmJDLTJNNXctWmM4YTFYTnJHUkFtX1N0MVpQLWo3UDMyLUZmcktnUHZac0h4NzFidVhybTVoYjF1RUMzT19OVVkycFZ0ZVNKOG9pNjl1MEthSmVCWS1ld0JaUVhRaHl3?oc=5",
+   "published_utc": "2026-12-29T05:36:27Z",
+   "summary": "Cricket: Mandhana named new India captain as Kaur steps down DD News",
+   "source": "DD News",
    "feed": "Google News: Indian cricket",
    "regions": [
     "india"
@@ -1689,6 +2841,17 @@
    ]
   },
   {
+   "title": "I don’t know what I’m missing but this seems to sum up the last 24-48 hours of Barstool controversy? - Barstool Sports",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXBCdUNPd3JUWElicUQwZkg5NG9ta1kzcGlFbHdTaWFsbjVSRTlpVzZfUXZ1Znh2aGd3WFNqV2s3d2wwVlpRUVJmbGtGYTVyejUzdVc1OTk4QUV1OHB2dkZzdHM0azhpcEtBMENmd2FjY0FkenpZVEctUlpsbndLUnFSNkl5WUNFZjhJNTZlajJUUDNsR2ZnOXV5OXdLZUQ3RWg2endpRXBkXzJ2S19wTEIza2wxUlg0d0k4Mg?oc=5",
+   "published_utc": "2026-12-29T02:10:33Z",
+   "summary": "I don’t know what I’m missing but this seems to sum up the last 24-48 hours of Barstool controversy? Barstool Sports",
+   "source": "Barstool Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
    "title": "The meteoric rise of Vaibhav Sooryavanshi - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXpoM01VQlJtdU9wSGdicDZ2UlBFRjc4alBYNjBxcGNCY202QVpCQUROQkJzTmpDU0hqT1RxVlQ3QW03R0lZdlZteUtSZG1ISHhqaEhZekF5My10Uy0zTEFIVnJwU20zWTJ3alhXUVVqdGwzNjlvZWd4MWRfT2xyWnNGOHdpUzlxWW0wZGJjUlhBNFNiSm1ORFpVQndDUXJSNXfSAagBQVVfeXFMTmY2VFNYemF2enJQUXA1VkQzb3dQVTRkTGczc1ZGSXZDaDB6aU5UYV9teVZsS0UxVDAwaHpwNXNVeDdocFpfV2doc3NvX0ZpTms1UEtENkFwY1VRcW5CQW9Tb2kxUXZDZllON1RWZEZPVVlqcDFBcmJVbXJaS3Ezck0xbTZjZnlCUTdsR3ozbUZsMzh1MkpWcWZDdy1YaGtPMHZvZlplYkRJ?oc=5",
    "published_utc": "2026-12-29T02:00:00Z",
@@ -1828,9 +2991,9 @@
    "source": "BBC Sport Cricket",
    "feed": "BBC Sport Cricket",
    "regions": [
-    "uk",
+    "global",
     "india",
-    "global"
+    "uk"
    ]
   },
   {
@@ -1965,6 +3128,17 @@
    "feed": "Google News: sport controversy",
    "regions": [
     "global"
+   ]
+  },
+  {
+   "title": "Year full of sports action a testament to Ludhiana capabilities - The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUXhRenA4QWc5NjB5cW1ESzFSUlAzQ0hkY1oyZU5CSndqUDVhUUxfUklodHJWcW5nb3h5eEExby1FVUgzcFJBVUpRZ1AtNFNILVZSd3VhNTczOGRjcmdTTUxrWERRZkEzMk53aTdPLUtMd2VXWXBDTnd6UUhFQWRoRFByaVljWmNNd3djdW5yUkFNUzMwenBTV0lPd1ZIbWIwRGtRczJLbEp3azjSAa8BQVVfeXFMTU5GNlQzVnY3WUhCWFVRVnJmQ2Nvd2tQLUY3Y2Q3MGc5QjFYN3dvN0lxejVKVGl0UDlsV0NZenhDaW1XMHJsWUxmOUJpSnZCa0oyRFV3Yjh3Tl9oaGtGRzhzUkZzNG1kaURrcnNtRTF3WE96dW0ySlFhbkNlMFNoWUdPS2FQQjBQc3VNMzU2emFIV1lKQWJ1ZFNfQzgzY0ZlQjR6R3hWbGp5dkltb2VZRQ?oc=5",
+   "published_utc": "2026-12-28T21:50:12Z",
+   "summary": "Year full of sports action a testament to Ludhiana capabilities The Tribune",
+   "source": "The Tribune",
+   "feed": "Google News: Indian sport",
+   "regions": [
+    "india"
    ]
   },
   {
@@ -3411,6 +4585,17 @@
    ]
   },
   {
+   "title": "Rattler or Shough? Kellen Moore on potential Saints QB controversy - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT3pXOVBmZElhZEFqYVNQcTl4NF9JbktLRWhWWGc0ekk0Rk5YS1duWGctZWdsV2ZPVUtUR1U4X2U3ODZ4NVZJSTF0dFNOdURqXzhfXzYxOHdSeVhNUGxBbFFJbDRTMUFLdW5CM3ptQVNEbjFxaXFmNWd5SFZkcFhNU194aHV6OHM1ZFBBODNoMC1ROW5T?oc=5",
+   "published_utc": "2026-12-28T11:55:15Z",
+   "summary": "Rattler or Shough? Kellen Moore on potential Saints QB controversy Yahoo Sports",
+   "source": "Yahoo Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
    "title": "Hockey India announces free entry for all HIL 2027 matches in Mohali - The Tribune",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM0ZzXzNhajF1eDBER05xVVpsNEMzTVNzWUcyWjhyY0FUMDlIbXJpRE02c1AwTk81MmpkLXBidTctdHdNVEtQU0NpdWtVWjh1Ql83dkVMT25aRUhKXzU4LUtkMk5qQjhadjk2SmZmZUUtT1ZBUFlLNlhlSlN6bnVwWFE4M2gyY0t1MmZhRnk5eUV5OXRvY2Vkek9MbnZEcVJBYmxZVG1WcHR3OTNGVElxWWYzVlLSAbQBQVVfeXFMUDNGc18zYWoxdXgwREdOcVVabDRDM01Tc1lHMlo4cmNBVDA5SG1yaURNNnNQME5PNTJqZC1wYnU3LXR3TVRLUFNDaXVrVVo4dUJfN3ZFTE9uWkVISl81OC1LZDJOakI4WnY5NkpmZmVFLU9WQVBZSzZYZUpTem51cFhRODNoMmNLdTJmYUZ5OXlFeTl0b2NlZHpPTG52RHFSQWJsWVRtVnB0dzkzRlRJcVlmM1ZS?oc=5",
    "published_utc": "2026-12-28T11:52:05Z",
@@ -4259,6 +5444,17 @@
    ]
   },
   {
+   "title": "‘For me, there is no doubt’: Arsenal controversy sparks call for Premier League VAR change - football360.com.au",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2Jpb1JwMmhQLUd2cTlTVEZqMllDVzQyRzBKNWJYNUpDM3ZBLWg2Sm9YVlVtd1JQejVsNVJLeXVJWFlWeldOV3pOVnVpX2lwRURXeF9iQndWSDFkdGQ5ZzNQVWJncFVwTXk1WElpbXZrSHZZUVZ5Q1FwTzRSX3JTdXpRRG12T01mWlFhbFpR?oc=5",
+   "published_utc": "2026-12-28T02:53:06Z",
+   "summary": "‘For me, there is no doubt’: Arsenal controversy sparks call for Premier League VAR change football360.com.au",
+   "source": "football360.com.au",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
+   ]
+  },
+  {
    "title": "\"Like to take bulls by the horn\": Shreyas Iyer backs himself amid questions over batting form - ANI News",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc1ByTTA1akNfSTRNZ243OVFPVkVyVFN6Q3lYWTBMVDJhV2ljM3YxaHl3NXF5bmR3M0FEb0FzRUcxWUNEYnRYY2J5MEllc0llbXlEREFqUlhBaVNmc0sxMk9feVZQUkVPX0dCMlJlV2taajRqLV9qTEVVbXNhU1pyb01xUklqLS1mUVRBWjNpVVpNMlJVbTJFd19OdElTZmd1VHdCbWxFQ25ydVNlS2pING9RUlZrLUhLM24wdEhRWDYxSDJyNzU1eGh4cElPV2xDcUVOOGlwMWFON19HeElBbFBB?oc=5",
    "published_utc": "2026-12-28T02:40:00Z",
@@ -4544,6 +5740,17 @@
    "regions": [
     "global",
     "uk"
+   ]
+  },
+  {
+   "title": "What's the difference? No-ball controversy erupts at the MCG - Fox Sports",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjFQb05GVUdiRWhpa2NfSmlUYUh5c1pOSjdvMEJSNVEteHJseEJydTJyaEwxRVVaSmdrcUhnX1RCakZEcndFSTNIT015aUhwRWhPeU9WLVJYZDNMNk5RRWNGSThVWnd2ZVN4THVxY0ZueWdzcEtNcnhhR3Zrbm00SVNKRkE2YnEyZzF0NGN2ZF9PalZuV0ZVaXplcklNblQtTkJLVmh3WHBQM0FaZ0J0RTA3NEZwZE9YLW9zNnZZY0I0LTUySnU5MmkwVVI?oc=5",
+   "published_utc": "2026-12-27T23:27:00Z",
+   "summary": "What's the difference? No-ball controversy erupts at the MCG Fox Sports",
+   "source": "Fox Sports",
+   "feed": "Google News: sport controversy",
+   "regions": [
+    "global"
    ]
   },
   {
@@ -5502,1205 +6709,6 @@
    "summary": "Recent Match Report - India vs Sri Lanka 3rd T20I 2026 | cricinfo.com ESPN",
    "source": "ESPN",
    "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Sooryavanshi, Siraj star as India complete 3-0 sweep of Sri Lanka, win 3rd T20I by 17 runs - ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcXFVa2EtS2hhR05mRWFtem1xM3VWV3lPalRmaGowTzQ3N3ZUV0VCRUp2UE1QTzdFd3IxeFY1eWd3MUJCbHhpM2x3X1owSWVtVUVqQ2tHd0NYekEyMWdWV2pKY1p2THFYUWg1U19iN2JSeWVNbE1pdS1tQ01STG9tWHJkMThRRzJyb2ljVlM1ZUl6c1hPbDZad28ySnF2WldTVVBocEZPbDZJdFpYYThFVFZaNUwyRENjQjlaa3BMaWTSAcYBQVVfeXFMTnBFUlZJMTQtQ1U5ZnBWOFR1c0VwZk05WnNRV09Vc1JFOW5GaHRma1lhNTV2RGg1OGtoem1CZEYzRkxqM3RxTkxxUGdJQS1hOEl3MmVyRVZvWTlIQ0p6ODlQYjhtZkVIbVhoRmhOV25rSXQzUnBZYldxU0tackdaZEUzbGJoazJZZU85V0tIUUhDMllGNWkwZ3dJVVVKbGs5SEFVdTJtV2ptVzZJVkpQU3ZiUGwweHBJVGVBOXBLWnNzYzRuLVJR?oc=5",
-   "published_utc": "2026-12-27T17:45:03Z",
-   "summary": "Sooryavanshi, Siraj star as India complete 3-0 sweep of Sri Lanka, win 3rd T20I by 17 runs ThePrint",
-   "source": "ThePrint",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "IND vs SL, 3rd T20I: Sooryavanshi, Shreyas, Tilak fifties help India extend winning run with scrappy victory - Sportstar",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUNrdmd1Y3pac1NpMDRSVHFRdXlZNFVxV2duOHFjbms0SENpc2xTbmtrdjdobzJqdnM2eUhmNFMxazE5OTRJUVp0ZW5nUUxEci1acjFIYW40ZzVvckJYcjd6MDIyZHM0M04wOUVTY2lvc0g2T1N1anRSeWJQcDQ3QjVNRTFLbTY4ZmtBdExxbWtTTXVWZHBpNTRrSjRMSTMxZFRXUXRKOWpPdHVmdV9fVGRvRUp2TEVMT1cycldDS2tvRlFlNjhSY19ZcFdRVHpzX2fSAdgBQVVfeXFMTVozaG5jTjZ2d09aOTdYRFkxU09wN3Z4VlhEOE1aT2hYNG1WMzZSanN2TXQyQlN1Q2pocHE4VUxZbUx4UGQtRkJRdVZia205bzQ1OERKZUdBR1Y5SFJXcENNMVRXd3hJSlV6QnhMa2QyYnRfajk1UGhydjZ4NnIxUDVjMzk4cDhLQlNycklOcTd2N1lEelFHVlJ6akVDbE5DWE9Sa3NpX250bzVHai00bHdRajNHRmhFdTM5cWgtT0h1VGRWSnFaZVpWWkRFUnBfbE9hX0xzTDQy?oc=5",
-   "published_utc": "2026-12-27T17:42:06Z",
-   "summary": "IND vs SL, 3rd T20I: Sooryavanshi, Shreyas, Tilak fifties help India extend winning run with scrappy victory Sportstar",
-   "source": "Sportstar",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India complete T20I series clean sweep with 17-run victory over Sri Lanka in Pune - t2ONLINE",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRG5CZVZyQTliZi1DOEozU2MwVENPSnNja09yZlBxZEsxSzFNbHViMWdydDdHdFViZGdsVFF0Z0RiMTU5aGozS2hOVTVpSklNcGV3amNZd2p5UmRER2RSQk1zODNSandDa0liNkRESjdLWGtDeXdpOTdPbFBBeDFnU1YxdVN3TS1iVkNjZV8tOHpPRXI0VGk3X2dBRDJhYmt2VldNNlpZWG1qQ1dNT0JGQlRKcTd3OFhnTHBxUWtGMWpvU1E?oc=5",
-   "published_utc": "2026-12-27T17:42:00Z",
-   "summary": "India complete T20I series clean sweep with 17-run victory over Sri Lanka in Pune t2ONLINE",
-   "source": "t2ONLINE",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "First Time In Cricket History: India, Sri Lanka Make Unique Six-Hitting Record In Pune - News18",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVTE2aUNhbGN2UDdrZmRqM3VuSVE5VTJndEhWNkl3YWk0YkRMNEZiNGF6Rk9ZamlFVzRad0lmZ0VvR0pfRmgtYWI1TTcxNlozUHVpTllKUEhmS09ZUkdXMXJpRGZSUHJ3eWdsOTRiWlJoZWhIS2NONGYxRVZGRlZvWl90RFFKaHc5ZUJGQTFxNk5kUFRSNXB0OVhaOU91MVFpQldJZXJwV3RHczFLSVhyemlFZTVqa0NnSWJqek5xSWJOam5sSE8wQjNzd2d2bknSAdQBQVVfeXFMTk1LdnhCOWRCY3ktNDU1cDdtM3ZYZENmeW1RMktBOHlpU2p2ajRycFY4eGR6TzYtUFJQcWYtbDJ3U0ZFRURoODZ6R29zMm56MTNwdUN5TmxoUFdUMHZvdE92R2V4ZjhQXzlkazM5cnJMWUVnM04zNUZUZmlQQ1hVMzhFS1hQYi1oLWlZaVVnWnlWT3dWUVl1dmNSYlg2ZkFJMGZsQTdES2diOEtBbllPZUh0eWljVzlpVFZNMTY0ekxmb3JfN3ZDb0h3WFJBdVVBRklsOFU?oc=5",
-   "published_utc": "2026-12-27T17:39:57Z",
-   "summary": "First Time In Cricket History: India, Sri Lanka Make Unique Six-Hitting Record In Pune News18",
-   "source": "News18",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Daryl Mitchell hopes NZ can ride wave of support as India’s ‘second favourite team’ - DD News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazdpNC1yLTZBWW9mYTZKUzV4Wm40aUdsWE5PX3dkVllUc2tHbGFXdEJHRVR2SG1hNnlBMmlldVE0dHVLazFMRWZMUXVQWjJDZHd0aUJnTmtDUzA1c1hEa2x1THlYNXkwbVhOVlFfcVhJZkZaS2hXd2lvTE1WZnFGaW12bzNuOXdtUUVfMlFTaEROeGtITzNCdnlSTDlKMDE1X3JoaU1Qajg1UQ?oc=5",
-   "published_utc": "2026-12-27T17:39:35Z",
-   "summary": "Daryl Mitchell hopes NZ can ride wave of support as India’s ‘second favourite team’ DD News",
-   "source": "DD News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "New Replay Video Vindicates Bills in Pat Bryant Fumble Controversy - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUtqM3A3cDNOUGl5RERWa2trdkkyM25nUUx2dGxjbFBibmVuc2tXX0lKU0dTXzlkUDhkaHlQUnBJQi1FYlR1TXMwVkRYRWNfZkZQUVI4dzJYdHVKZGpOQ0tGUUotekxHMDlfZHRTUGZac0Ztd3VIbGx3aWtBc01HQm4wb2FYZk5NcWFycHdtUQ?oc=5",
-   "published_utc": "2026-12-27T17:39:08Z",
-   "summary": "New Replay Video Vindicates Bills in Pat Bryant Fumble Controversy Yahoo Sports",
-   "source": "Yahoo Sports",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 - FOX Sports",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXdKbzZMamRpR3VQdjRuMnREbzgxRUhYNHQyb0tEZTdNSE5wNDM3dDFGQnVsSDZ3YUg5Z0JpMVVHUzZ0Nm9jbFZKc1NWN3dnWGNxYWJNUmljSlFXbUUtYTBYWXpWdVBncFdlYk1GbjBIREN0ODBkRVd2OUNiTmpnZmZrUEt2TU9GcDJmaS1BcFNpN2lDRVZveDBpRDdGQdIBngFBVV95cUxQV3NHeGVmWWh4X1Y5Q2NSZF9lUjJZcnhaemxmR3dkNDVFN0diMEpTRWNHSVlwT082NWhxc1M3ZS1Gc2VkOXRqd0hqalBURXhPQVcza29TRGxjdkdYXzZBWWVMWmUzbDNMOHNrcnliYWRQdWM1YWx4XzViVW1oMzFkdWxGZ0s4QXhiVDduRS1kenRrUmFYMW51MmZMVEI2Zw?oc=5",
-   "published_utc": "2026-12-27T17:38:24Z",
-   "summary": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 FOX Sports",
-   "source": "FOX Sports",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "IND vs SL T20 2026: Vaibhav Sooryavanshi sizzles as India beat Sri Lanka in third match to create new record - Olympics",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkNrckRlaXlvMnRJQmZONm9RdEtnOVBzdU5IbG9PbjRQbVlRNk14NmNGN1FLdXVPTTFMZlladUQ5SDdQUERrU1Q3RDkwbnBxS3dmeHE4WXJWUTdRUmZFSEdfOV8xb2dkQURQRnZwSlNsbzNHSDR1MTlvcXRPRF8wTEs1ZHp3U2VmTGhj?oc=5",
-   "published_utc": "2026-12-27T17:38:00Z",
-   "summary": "IND vs SL T20 2026: Vaibhav Sooryavanshi sizzles as India beat Sri Lanka in third match to create new record Olympics",
-   "source": "Olympics",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India completes 3-0 T20I sweep over Sri Lanka with 17-run win - The News Mill",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmF3ZThLajlydTZ5R1dBTjFiVkQzNGQzQ2JXRHcxOVRrcFpYM3ZPQXphRVVjZlh1SzhBQ1pRN0FZNk50enA2djY3eEtpTUtmbDkxU0ZSZl9kZnlCYjVBRTVFSk1qOWI2NlQ5NjUwWUVmQVlqRjVZbU9Hel9oNVZUalY0dllrbGZQS25GZFRXYWJhTGFNa2NpSy1n?oc=5",
-   "published_utc": "2026-12-27T17:37:58Z",
-   "summary": "India completes 3-0 T20I sweep over Sri Lanka with 17-run win The News Mill",
-   "source": "The News Mill",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "After Vaibhav Sooryavanshi's carnage, India survive Shanaka's onslaught to beat Sri Lanka by 17 runs, com - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2EzRXctSVhSNGRBUzdodkhGUzZ2ZUFqNTlyYWJ4N2pUamVsRGZxZ0lmN3hORGNPWl9tVTJzNVJhVW9nYXlsRlZsY1lsZGtCYzNLcFUyazRzdkNpZFQ1MG1icVR6NTdWa0hZTzV4bHpnX1h5Vi1CVm9Ham9lVktHeDI4cG9mYWh6cUpja3ZNQUVzUjRHUTlrOEZ2WmNkWjA4aVd1SGttaFpRWHd4cUY4NjA0OEI1cjkyRXFmaTJKTmdHZS1IOG1jN0RSYTZtU0JuNFBaZGs2LUpfVzJDdTlMaXNtY1pTMFd2Y0VJQTNzQlpQZXpWVF9zRXh5ZTFLMXdQZnBLdllXdUZ6NkEzNmpPOFV0RmpSaWlseDJuZDVEbWl0Y1lrTHdRMXlzZnBhX1F3bFFfVk1HWHVpSGp2YWfSAcMCQVVfeXFMTWQxZzNNVUFqd3JDVzlTSWtSdGxFZnR0cllxQkYwVGhBLVFWZDVxSUV6cjBtZkR4Rk5YT3RGSm83emlLS3RRVU1MUmtuUWJ4ek4tSUc4UkpBdjRGUzIzRTB5elJPQXpDV05Zd3RQZG14X1pMbTlEQ3g0VS13bTYwcFhJVndkcVNra2s0TXlPcDJBYnFZSGgzTlppMVRKaHRUSWQxZW9fZGdrcmVubHZ2bElrYkJSYlFNVGliU0pZSFBNcVE1ZWtJcnhsc1FISVFZMjRuZzIwV3V5ZmdERF9WVHgzc0JTSVZobjRXcTRQZE5sejlOdXRMYTNhbjVWNmNiTVQweFh4VFlsQzc1OVJtM0w3SW9KdjhrV0RkS0VSSlZqSmtJRWxYRVBFUDdxLVVhcnRfOFNfV0dXdE5vZkxEODZpTUE?oc=5",
-   "published_utc": "2026-12-27T17:34:00Z",
-   "summary": "After Vaibhav Sooryavanshi's carnage, India survive Shanaka's onslaught to beat Sri Lanka by 17 runs, com The Times of India",
-   "source": "The Times of India",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Eight 250+ Totals! India Rewrite Men’s T20 History With 259/6 Carnage Vs Sri Lanka - Outlook India",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlFCc2hzXzEwLW5BdGdJdkd1bmFKVl9UU2NlVW85X2tzMk5rU090bVJBaDdxbXVKTEI0bGl5RHpid2QxOUdSX0JLc2tPSUlYcHNzaENKWUhKdFZ2RU5fY0lVdnliNk1xUTFrd1h6RUM1R2wxcllST0dUa05iSlZRMmRXN2MxaE5CVExNZ251VHA3LWJvejBOYVRVeGJKa09HMktjdV9QOW1MdUlwOWduQVF4RUE5MWp4R0duR9IBygFBVV95cUxNYUxSQUJqNVhYel9wMnlvWGVjRUJoUmJmbHdITTFRUnlBMGhOOTJ4NXpQZ0JWWVJ4UFByR0JMNE5LMkJfMUQ1REZUZHhpSDBXM0lfV2VjcXB1emFrbzdfTlViaXh4V3R1S1RkUkx6dFhvRDU5TEg3OGdqNUtUMW9BakFkZFJTQWF4VnlrTi1WQUR2V1VBSk1aMFB5aTIxY05jdDYtV3M0UU15WEhVaEhpWXZTeUdiRHE5SVBUMmtMWWg0QkFYNmdLa2xn?oc=5",
-   "published_utc": "2026-12-27T17:29:16Z",
-   "summary": "Eight 250+ Totals! India Rewrite Men’s T20 History With 259/6 Carnage Vs Sri Lanka Outlook India",
-   "source": "Outlook India",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India sweep T20I series 3-0 after 17-run win in final match against Sri Lanka - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY2Z5WThNcVJiYXJ0V0hlVVJsQWNRdUJBal8zdTVuRUhFZWlnX1R4a2ptdlh5eVhjalNmZXllSDNrWUNWVHJqY0NRYzdmczB0eDVoR0FPMlNSMUlRX1lWTmRoTm9rSHQzcEpiYlhtNGNnaDE0Ujk4MzltN0c5Mk1ycERZUVY0ajRpMmtjVTA5b2gtWWN0NldvRkxTS1BGVlpuY2VSQjFBemp0VnZBSzFfUXByQTJsSm1VNzJoY0QxV01LY25hcktKOC1pYlQwX255S1HSAdgBQVVfeXFMTlkxSVhUSXhPREhfTDNCclgwMWFmR0VjWUxsZjlmbFBJYkt0cjlnTWdTNXFNeGZuZXhFb3BvZ2RPSlU3X0FpWU1URGZfdFZOdmdYTmVOMHRnTnpBOE5yVWtrWm9nMVQ3bGQwOUplZ1JYTWFZd3BiNWY3WjZpSzRJemxTS09fQi1NY2tQVXc5TXo1UFlLcm1fb0tGZkw2VlA5cGVMOThpN2J3TVFwUXEzSWZRUm9ENVVkOThObm8tU0JMSXhTbkstckNQY09DVGhoYWhScU5waUx3?oc=5",
-   "published_utc": "2026-12-27T17:27:26Z",
-   "summary": "India sweep T20I series 3-0 after 17-run win in final match against Sri Lanka The Hindu",
-   "source": "The Hindu",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "3rd T20I: India beat Sri Lanka by 17 runs to complete 3-0 series sweep in record-breaking contest - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTmxrelF1bmYxNlhjTWZkYnFFanh1NnhWSjE1d3gxc2xhcmktME00bklaby1Cd2huNVQ2TGFDR0EtcGdoSGZ1LTAzcFBIVDM3Q2lkTVpUZHRBVXFxSXZVSE9mX2Z0OUZ5QzRjU0hzaUd3VXk1UndSMDRGSFZUbE83LWQtWGdObXRmdUg4WTFQaHpSUlJnRFpPV2ltb1A5aUpYY2d5ZHV4RlJpNGVHZjJ3ejFZekZJNDhSMFduazBOQ3RCS292SWFnT1oySG14bk1LRlVlaGNVWWlaN0ZLMUN6V2hYQmNkWmxuT0E?oc=5",
-   "published_utc": "2026-12-27T17:27:00Z",
-   "summary": "3rd T20I: India beat Sri Lanka by 17 runs to complete 3-0 series sweep in record-breaking contest ANI News",
-   "source": "ANI News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Bears get encouraging Kyle Monangai injury update after Zaire Franklin controversy - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGZ4Zkp4UWxyTXE4MjhiWElGVGVvaVJQbnJWYjBWQkh0aEc4MjBmTVpJb0thal92UkZtbVFNSm5vYjItU0xpRGZfdWFRd2FNa0VXa1Iwak5wNWRWU1d0QTlQMS1adkE4RDlwMUpiM3VFcS1TdUJtb3R0MHF5S2E0T0w1bzVYc0xBSEVvWVRMelBYTGVfOEE?oc=5",
-   "published_utc": "2026-12-27T17:25:48Z",
-   "summary": "Bears get encouraging Kyle Monangai injury update after Zaire Franklin controversy Yahoo Sports",
-   "source": "Yahoo Sports",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Bears get encouraging Kyle Monangai injury update after Zaire Franklin controversy - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ3VaQVRkYzZ0cF9vWEdkQVVNXzJDOEpfRnQ5ejZyWkhUN1NMZnJmbFlvaC1LaUF6RURCRC1tU3Z2dWFYOUlXTTRCMWZ5SU9vbWczS1JqSElSYkJob3FnV2R4U04zOW1qVHNMUHJoY1ZXc1k2OVo5TlZGMFBVX1BCaW5GbWtHVkdyaWdRSnBjalQ?oc=5",
-   "published_utc": "2026-12-27T17:25:00Z",
-   "summary": "Bears get encouraging Kyle Monangai injury update after Zaire Franklin controversy New York Post",
-   "source": "New York Post",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "India Defeat Sri Lanka By 17 Runs In High-Scoring Thriller, Complete 3-0 T20I Sweep - News18",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFRpS24xZEdsV3pZUTI3MldhWGZoaFBYTHNBeUdRM19kemhtYXd0WW15RklXWFJrZm9vdy1SNERVYWJpRkJJU2M3VGIzUjFVcEhKb0M1S1ctLWU0STdfSG5FQ0M0TUZjYk8zM0ozV2hMVDBZcV82N1ZmRk5VcTBUaDBmUGRaZjhma1pXUVdoUlJtT0NpTnRDOEFTc3QwcHlBZDl1dmpnXzdmcVM5bzN4T1U1SGtlemVEblJmNGp2VkRORmZxOHfSAcsBQVVfeXFMTlBuclZ6VTBGLVh2b2duMDlfMlRqeWdDTldmZ0Z3MFVManRfRzZEQzRFSXVCc3RVeXlMb0I4aVFqM2dWQzc4SGdkVlRVUFFOakdZU291dXdVcmZEN01FcGQ5TFRpMEs3RjFVbU4tXzRBU2FYbVdCaVV3Z0hXN2VXUzR6Zk1ZSk0zM1NFYWkzcEdZZUtDdFhhTUlISmtLb0VpcDktLXBxQ3phV1FUUm5TQ1Q4Qi1FRmQ5WVpXcHl6cGtfX2xxSHpVakk5c3c?oc=5",
-   "published_utc": "2026-12-27T17:23:47Z",
-   "summary": "India Defeat Sri Lanka By 17 Runs In High-Scoring Thriller, Complete 3-0 T20I Sweep News18",
-   "source": "News18",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India beat Sri Lanka by 17 runs to sweep T20I series 3-0; register record 29 wins in 2026 - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYzg4dnNoOHp4aVpvZC13VWJ5Mkt3R3NxbkZVcDZCMEJtdUgtRVpycVpNeDNnMmwtejlfTnFTbzBjR2F1Ml8yS0xISzI1MU5WbGhzOWJjcEtoc0NHaEM5RE9SNF9uOFUyRXVrOFFlanZMcWsxTVNUVXVMdjVrWUZPODhQZF95bEVuWnBzMkxJZGhPMUtiTFo1UEJkVjc1WWJCbkV4Tkl6Q1NuX2p6Vm8tRWJDR3kxeTVUOV9CejdKTURReDdVYV9tNGxPdzZxNTB5Z0c4V3Bfc1g0TnVBa2FuX2tGWWFVczNsM3JTa0IyUEhzSllo0gH6AUFVX3lxTFA4VFlTSWgxY25lcE1hdF9wRUZnbVZPWHlmZzJfU0pZZVMyeVNscHc4TVNOdHZkTEdYYTh0c3pUYXh5SkV5OUc3UUdCWlBxWEVlcElMdmNpTlZDNmpGT25paWNKTV9oRnhOa0Z4OVd0WGtiWXBjOXVpRHp6T1BPVE1lQ2hLeHg4X1M1aFVQLS1lYWNDejdnUmVETllvcjktWG9aOVpGT1Vmam1IeU91cDhESWpwMFRKUnNhZUNUYi11YnNWMVJMU25GTVYzVFlhWU1jRkRGUzFqUjY4dGZGdGRqNW1YLS1kUlppMnQ4RTNxWEdjd215OWxHTnc?oc=5",
-   "published_utc": "2026-12-27T17:18:55Z",
-   "summary": "India beat Sri Lanka by 17 runs to sweep T20I series 3-0; register record 29 wins in 2026 The Economic Times",
-   "source": "The Economic Times",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Luke Littler's warning to girlfriend as he risks World Darts Championship punishment - Wales Online",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEdPMVQydnFSZTV5T0VPV1JVMEtJUHR0NUVrcU8xQWkxYTREeWJ1MFdlWHZfOU9DZUQyZHA1OVpSNFRXYUF0dVBNa3dSbndSUUVoSnE1SjRSTlNsNFlSN1RFY0p0cHE3M3Vmb21IRDdkT3ZGMnhHVEhSUmJQNGViTFpHV3h0cXhKY0lDQ0JibC1welR2eXlCMnJCNNIBoAFBVV95cUxOQUhuN28za3p1S1h2WU9yRUJnX2VfRHpuTmNZaFpMM3dJSjU5UXZRR19SbmM4aFNEbjVCNVg5SFNuMzdmZTMxQTFyWmVIT0ZfeTY5bFBBMTAwZnF6VDk4VmJ0SlNwRXlQQ3VYZE5OWmJlSWdnd3VET2wtY1FrdWtObmozaHFUUzdnSUlmN2pieFV0d1FlSVM2UUpIVjU3dEhn?oc=5",
-   "published_utc": "2026-12-27T17:17:00Z",
-   "summary": "Luke Littler's warning to girlfriend as he risks World Darts Championship punishment Wales Online",
-   "source": "Wales Online",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
-   "published_utc": "2026-12-27T17:16:53Z",
-   "summary": "Glasgow Warriors edge out Edinburgh by a single late score at Murrayfield as they leapfrogged their Scottish rivals in the United Rugby Championship.",
-   "source": "BBC Sport",
-   "feed": "BBC Sport",
-   "regions": [
-    "global",
-    "uk"
-   ]
-  },
-  {
-   "title": "Fan Ratings - India vs Sri Lanka 3rd T20I 2026/27 - Cricket Insights - Cricinfo",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLUJBSFhvQW1pUEFaWkdHeW5tVTJLRjR5SlJ0OFBZOUpxMk5iY3dURXpwUm9HVE5KbDRPRHhubXlZRG53alp6TmpnSHJyekFyZG9VamMxM2s1dmVNSnRCbk9TdmpMREY2VjdFN2xmQXVoRzlhaEVsQzNYWGRPY2hlM3ZLWlNSc1VKS2RsUUswelFEbjBjSWI0SnVEQXNRUkJ0NEhpaGNlOUwzb29YYmpzRzQtTEpOM042elMyNw?oc=5",
-   "published_utc": "2026-12-27T17:14:37Z",
-   "summary": "Fan Ratings - India vs Sri Lanka 3rd T20I 2026/27 - Cricket Insights Cricinfo",
-   "source": "Cricinfo",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Team India coach Gautam Gambhir hails Sanju Samson’s match-winning knock - DD News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWUJpRWpyNXRDUHkwUE5VME5ua3B4MTIxWUh0OTN1UWh5dmNUU2hRN1hBRmxPUWIxNmhvVjFxNnY1ZXpMck5ZekdmbkVmS1gtSmIxSGh4TGJFaWpmZkRuYVVJajYyY1R6cURWTHIySDNlTTE5Zi1HRjY2TW1FWDR4b0hJVGM3ODc2amhJTVlSSjdFNjhhRG5oUDRBaGd0UQ?oc=5",
-   "published_utc": "2026-12-27T17:10:46Z",
-   "summary": "Team India coach Gautam Gambhir hails Sanju Samson’s match-winning knock DD News",
-   "source": "DD News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "When will India next play a T20I after Sri Lanka series? - Sportstar",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRDhaYkVxeGJEc21VdlFqUTBIMGlCUFBLVTlPRDBrN1R5anQyYXJtSXAzUjYzakhHUzhJeml6NEkxdlgzM2xnRDVzMnBJZS1MM1F6dU1hZ3E5R2EtbVdSeHl0VHZwNF9xRzNQaTcyMXBBQ1FJTlN2ejBoLU4tekw0MVdjaUNlRWtmY3Y3UGpJaDZ3a1BNS0pWNHo4Q1dVbVNjVU0zTEZ3ZUtTTHpnTlo0WE1qZVhXZGE2TFBZZGpldE5fa2pSRXfSAcwBQVVfeXFMTUdFMGdvN1BtQnpCSlF1WWRmblpRaFJoZHJRY19reFNkdnh1LXRjRlZ4MTFJRTdvUi1mRXZmRVMxR1JyU25hLTNJS3QxRDZ5N1YwNHBrc0lpRjczSm1YX0syWDRlRjNFcXBBRkNYeGw5N2kwUndEaGlwNEg1SzNQYVBxYjJFSlkxdXdQSDIydmVIMGVOTHpRZXZONnRUQ0tfQ1RiLWY3UUo2S1RDZUlTSS1mMUZlVkh1TFlORnVjOElYeEl2R2J6clRLQi1T?oc=5",
-   "published_utc": "2026-12-27T17:07:41Z",
-   "summary": "When will India next play a T20I after Sri Lanka series? Sportstar",
-   "source": "Sportstar",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India reap rewards of Sooryavanshi's six-first approach - Cricinfo",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHhBZXZIWVVON0d3MjNhaHRwUTRCSEtkU2VhcXhUS0VaTjVvelhoM0VLcEIwektsRjQyZklueDRIZmY1TFF1VUJoMjZuVFNvTWo0b3Q5cmg2eXE2bkZGb0JDWlJCZkNSUENfakNISlFFRkRtNkc4a3NLTUxUdHduNUROQ0tnU2tEZVRiM2ItczdtVl9LTUs0eXRhRlU3UDBVcS1nN3RmWWQtMk1tUUpWcTF1VW9nSGwta1VRSF9R0gHPAUFVX3lxTE9OUTVobkRjbExIM1BxclNTSXJtSnFoT0JISXJhSHFIZ0xBNENCeXQ1UjFrWnhOcE1GSU13VkN3bUZMaWtqcFJkd2VLWElyWlgxdDJaQzZYN1VuTGJLM3JfblFmemRsTWtFWkJzN0tFemtPckdpbjdxTTF0NEV0R0QyT2dYX2FZVVhXY0RDbFNBWmhUeTRiNjAySVF3XzNtXzVwdlVJRlRpZ0Y4djZfdU5GMzRDTjJTbGItTzRsZGFoV3JfWms3bUlWNXpnRzNfRQ?oc=5",
-   "published_utc": "2026-12-27T17:03:14Z",
-   "summary": "India reap rewards of Sooryavanshi's six-first approach Cricinfo",
-   "source": "Cricinfo",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India vs Sri Lanka third T20I sets record for most sixes in a T20I match - Sportstar",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWx0VWZqQWZyYzBmSGNOa3prX1ZXdnluZlR1WDFnMGlEMktCSXhrZjJxR0dpNEdGbXFNalhGN284NEF3c0owV1hick5laDhnNE9tcUwzdFNkWm5vbm1vTUFmNjBaMnhyQTcyVHc2aThUSkR1OUFiLVZQOEV0dlZfUFc5QzhnUUhia0F3ZG52WnJGYkcwNXRVbGc0cV93MEdEX191aEFNMFQwbFRWZDFSSG1Pd1c0bTIyQkp0LdIBwwFBVV95cUxPbDZxWVR0YmlaQWVkb1V1MDY3a2ZRdS01SFFuX1RubmFGcnQ4ejlaX0d1dEJJNEVneXNtQ3d0SkZaeTZmZkFHZ2FEdWZrSmJRM1JSWnBvalF2RTdQc2pQUzJ5dWNOODZsYVZLSURWQXgySVhaNkFvV2g4SzJXdG5uXzdxT0ZFbGtMV3ZqSk41eFJlVTAxYlVsYTFEY05BeW9mT3RNcUUwOE1KVUgwZ3dxTnhEdzl2MlZZMjhsTW9QbkdfOEE?oc=5",
-   "published_utc": "2026-12-27T17:00:54Z",
-   "summary": "India vs Sri Lanka third T20I sets record for most sixes in a T20I match Sportstar",
-   "source": "Sportstar",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Axar Patel breaks record for most wickets by a spinner in T20Is in a calendar year - Sportstar",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRkhmR0h1cThYd29EY3JkQzhIb2JkaVRZOWNTU1dvbm9WenlTS3Z6SXMySU9OeHpiT0t0azdPUWJfSEVYN0stdTd5Q1J3OEYtM25ETUx4NmJTUWo1cFVGaENlSlgxNXp3d0haWXB3MU9XNllZTWh6eW45N3g2NXJ1UlpVZGU3VTRLbHRvdDlCajlFeTlxTWI0N0RCQW9WZG9QUVVKVmJPWXdhR1loQURsSWYwVmJNWEszcHJXRERkdjdMRzNEa2NsMFJvNWhVUm1TRUtUTEJGV1RqQll1NENOYtIB5wFBVV95cUxQalhGU3RWNEUxRnd6c1FfRjZVOExfTVVtTU9QWGRadm00a3pUX2NjRm9FWWJYX3JjRW1lUENxX3ZZXzNzWjkxYl9fR3gzeFhTRktFRk9oLV9TVlJ3NmNmTndzWUhRVjFUc3V1ckg1cTJKOWNBN2RJbWhIdVIzVkFCS3QyLWxqRVFGcG9MQklqc1djblVmSmNuY0hZRzRNODdYMmpXRE1TbkV3SVljUFgzNlZZZDlUcW51SUl0RlVSSU54SkUwWFVuN25XZmlUTkhzVWd6NkJucmxnWklPNzZTVEJua0VUSzg?oc=5",
-   "published_utc": "2026-12-27T16:55:05Z",
-   "summary": "Axar Patel breaks record for most wickets by a spinner in T20Is in a calendar year Sportstar",
-   "source": "Sportstar",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Suryakumar Yadav dismisses fake social media statement, reiterates support for India - DD News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVlhCTkk3ZU9uQWxSYzh3MjJ6aXFsTnpPc0V6YWl1ZXdQV0tyQ3phV1ltN2k3OEcyYXVoUlZsdWVudFJBQXprajd1aGhZNGZfdFpQSXBHSnJ6VjhSNFdLQ2tPOGR2a0MyeEdvWThSSDBhTjJ5bmxySEp3RzB2clpYYjFfekhTUVZqTEc4WWppbmg0WHlCdFluNzRITDRXODZUWktrQTVQN2VlYWFKR2c?oc=5",
-   "published_utc": "2026-12-27T16:46:47Z",
-   "summary": "Suryakumar Yadav dismisses fake social media statement, reiterates support for India DD News",
-   "source": "DD News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India sweep T20I series 3-0 after 17-run win in final match against Sri Lankan - ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORzQ4elQ2RENxMHEyZURqTUpKZHVfZ05WNjM4Z096aURWN3B6bkFPbEh1QUl2dC1zSzF4bTFWU0NHbVFsaFBYRDM0RUc2dzJ2S3ZmU2VUOUdnUmRpSmhfTVU1MHl4Nl9iUWV4aXJNdXJrZ3FQbXpQam1aSUdvZjZhc1BxR0VxUEFQM0NOQVdyTlhsRDVWNlhkaVBmUXplZmdFNzJUSi1VVWhXbmdTdnpCaE05UdIBuAFBVV95cUxOSkxWLWN6TFdONjdtejBhUzd0VnJ6aEN6Ym03c0dnUFluUW5mTTIxSWZ4RWU3WlJFY1QwX21BRmUzajNnbUFxenlyU2tselJfX3lEeHNPOHh3bVJnOXIwb3lsbVlndnB2bjUxdGMwWDlPdHBQSTdsU3RNSy1kODJDdGJZMmZSci1GSDZwVnJHNGVWOUZWVVpVcTBOOU1GcC1sSFZCV2hMLWJHeFBBdkRqVmFlS2hiaVZS?oc=5",
-   "published_utc": "2026-12-27T16:46:30Z",
-   "summary": "India sweep T20I series 3-0 after 17-run win in final match against Sri Lankan ThePrint",
-   "source": "ThePrint",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Kapil Dev Defends Cricket Commentators Amid Gambhir Dispute - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yZTBVc2R1TjUzMmZKby1tYUYwcEVmbXI0d0JmLUJqQjdfZjRvaWE4WndlNlZmRm5FSVBZQ1FqQlJpTG9ac21jblFEMHFCc2pYMk9FS2M1My0tSzN6QzJzY1dfNHJzcGpHbU5zZHVB?oc=5",
-   "published_utc": "2026-12-27T16:46:12Z",
-   "summary": "Kapil Dev Defends Cricket Commentators Amid Gambhir Dispute cwibc.co.id",
-   "source": "cwibc.co.id",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Shreyas Iyer Scripts History, Breaks Babar Azam's Stunning T20 Record - NDTV Sports",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjhnM3BIM2tLbHZrTkJ2Z2EtbjBVZTUxVHU3WVhwblJ4R1BQVGVZc2VGNnl4Y3hqcmJ0ck0ta05yM3VoSUVWd0pJaVM0M0Z3NG1ySjhuaDB6M1dReGRkZHUxc3B6QXN2QWNmRE1XV2N6SnV6MVNIdFdJN1NwcmJRYWdwYkl4TXlYY2FJMTEzR0NkTTJGQzFkSk1ZUlhWM19yZXRBUlF0UnpJOE9RMlFjR1JSWXlHaUctSXNEVHNMODlOU1hMUmc?oc=5",
-   "published_utc": "2026-12-27T16:44:13Z",
-   "summary": "Shreyas Iyer Scripts History, Breaks Babar Azam's Stunning T20 Record NDTV Sports",
-   "source": "NDTV Sports",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Captain's dream Atkinson a true all-rounder - Agnew",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
-   "published_utc": "2026-12-27T16:40:12Z",
-   "summary": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
-   "source": "BBC Sport",
-   "feed": "BBC Sport",
-   "regions": [
-    "global",
-    "india",
-    "uk"
-   ]
-  },
-  {
-   "title": "India Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04dTFnM2UxeUg4eUJBQV9naDJDZWdSYmRMOERPdDIxYVhRQ2ExWE52TnhDN1NaNkxxaHVkaHlkWFZtLVFzcEdETzBHTk1zVDNDVFRoQXppQVJuTlhJV3pCYw?oc=5",
-   "published_utc": "2026-12-27T16:31:52Z",
-   "summary": "India Cricket Team matches, scorecards, news and statistics Cricbuzz",
-   "source": "Cricbuzz",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-   "published_utc": "2026-12-27T16:20:12Z",
-   "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-   "source": "BBC Sport",
-   "feed": "BBC Sport",
-   "regions": [
-    "global",
-    "uk"
-   ]
-  },
-  {
-   "title": "3rd T20I: Tilak Varma becomes eighth Indian batter to cross 2,000-run mark in T20Is - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQkFuSl9YRnhyd19RcmRnUjZwYms4R1BvdS10ZThldzI3ek5hbXFmSUs2UUN2NlpwNEgtbkRaeDE3aVlLa1k4a1FGT19BSXFFY2Zwa2RnTXljN2JiLUZxcjV0cmowWDBLaThtV0dsOEtMWHpiYnlOS2VYRWxKUE1Fb3pZdVJNcW05NTlBcUJpdzRIYXBZMkgtaFJkdGJGakVUVVFiTUpMVXpwTTZEa1hlbEtmM1hzdGdlXzVMb1BtdEpsX3dtczM1eUNzekw3bXBudWkxMjZB?oc=5",
-   "published_utc": "2026-12-27T16:12:00Z",
-   "summary": "3rd T20I: Tilak Varma becomes eighth Indian batter to cross 2,000-run mark in T20Is ANI News",
-   "source": "ANI News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Vaibhav Sooryavanshi has the shots, but the real deal is his temperament - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmFFdmZLRWctV0pGUzVZYkxVVUxDYnZNS3JGbURNeTJpU1loOXdCYnNwa2o3QmxmWFZZZ1pWdUgta0dNNUI0ZHVEWFRiai0xSkdjWHVGRWc2STZBWjdZS3BGSVAyZkwyaHpMSENXa0VjNUVDbHZUSTN2cTBhTjNDLW03bEIxV3BvYVpHZHQ1ekduMjZIQUZzYUNJdllXZFUxS2ZGaVpVdVU4Y2hBeFJjctIBtwFBVV95cUxOaUR4THdGaE5TN3lQYjUwUEdQb09PYU8wRExFTVl1Vk9pTjNYZTZLTjk3R2dfbjJjWDVVVUgzRjBxei1kRzgzbnJpNThULURkeVFNRFB0TjgzRVJRTnhZUUt4LWVyNmZEa05aLWhPdFQ2NzlUZWh3ZjBiclFVYmFUamFmX3VxV0JVeWdQNkRCaWVUNkstbWlEdVh2OUZEazZ5WEt1SUp2dm9XY0dKbzJWRldiUjhxWDQ?oc=5",
-   "published_utc": "2026-12-27T16:07:02Z",
-   "summary": "Vaibhav Sooryavanshi has the shots, but the real deal is his temperament The Indian Express",
-   "source": "The Indian Express",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "3rd T20I: Sooryavanshi, Iyer and Tilak power India to 259/6 against Sri Lanka - The Statesman",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdWkxekdINm5lb2ZwNzRPVmNEdnJEbUVYM01Sc05RVjdsNjJMNkJuV2d0VFZ6NmlHazBCUV8tbmFRczduaTVKS1owS0ZYSlpiTWFDWGxlYi1zcElZNjR4RHJfMzdvS0VBbDk2Z19wQmU3TjBWX1BNQVJCSkxjQm9kZEJVZ29GTUg3aW83TFlabE81Y1g0RnMzWWxEalU3RnNkbGVYbjc0aVNtOFR6U1hHTW90cXU5TW5FZC04Y0pOc1hHNDZmV3fSAcsBQVVfeXFMTktadDROcXRnNWx5RHVwUnd5UmF0RVk4MnJjb1FCMGFhaktfdWdtVzBNQTNTUm9xRUxHcmkwMzA1VlN1bERPWGxHd2pldmpVdnoxR3pTcGVKcjliUERBejhOVXhoZzZuSUZMMnNacGR6eVNzRzJFaVdGZ2EyWDVBOWJJRUdDRk42ZElWNTNlTGQ1MWJ0X242Mk1jdWN5Y0R2Y0RwbEZrb0Z1MHplUC1JdkpkWGhpaDhRN1JseVBDM1dsNXFZb2dxRjhSNWc?oc=5",
-   "published_utc": "2026-12-27T16:07:00Z",
-   "summary": "3rd T20I: Sooryavanshi, Iyer and Tilak power India to 259/6 against Sri Lanka The Statesman",
-   "source": "The Statesman",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Atkinson keeps England alive in gripping Test",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
-   "published_utc": "2026-12-27T15:54:26Z",
-   "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
-   "source": "BBC Sport",
-   "feed": "BBC Sport",
-   "regions": [
-    "global",
-    "india",
-    "uk"
-   ]
-  },
-  {
-   "title": "Cricket match squads | AFG vs IND, 1st T20I, Afghanistan vs India in India 2026 - Cricbuzz",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0F5aUxkQzlaU0NtR0ZqRXRUdDFUNk9KZUVUcUJ1cTJwcGpvN2hHNUNQZi1fX0ZFWFFVME1kOTdlcHhFUnZXU2k0UUNsaWdBY2U2ZUpZSEhlbnlrV1dHdS1HU0Y5S1FsUTRCeUdma0R2eVB5UEo5T1NCSGxJUC1HOHhadTNRWXlCalRaT3p2Y19CU2dtbzFlbEpKZ3ltN1B6Zl9YWllYd0d5R2M?oc=5",
-   "published_utc": "2026-12-27T15:53:59Z",
-   "summary": "Cricket match squads | AFG vs IND, 1st T20I, Afghanistan vs India in India 2026 Cricbuzz",
-   "source": "Cricbuzz",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "England revived by Gus Atkinson fifty on day two of second Test before South Africa close with lead of 63 runs - Sky Sports",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ184NGU3MllQY09FdWpMMjVqVzZpRFluVGFGaVg5WllscWRhUHQ3LVNhTWRfYTRnZHBCc1hocEx6VjRHZ2RQZDk1ZkViajZlOGJEWlMzeW00VGpHT1pzaWMyaURLVXNFNEZuWnVYQ0gwcFhXb19IQ2J6V3d1cy1sMXBxbllzZ2NvUUJfd3VlaHZlMEsyb0lZYXlDZkRRNVlCSDNmSG85NEJfZkxUWnBrVUNqM0F1V1NmMW5XZjh3aUlGUHpoLTBHcU9PSmNwYjBsMFJvdU1ZcjhKU2ZaQkdManVjV2tXYkI3QlctZTRSOA?oc=5",
-   "published_utc": "2026-12-27T15:48:36Z",
-   "summary": "England revived by Gus Atkinson fifty on day two of second Test before South Africa close with lead of 63 runs Sky Sports",
-   "source": "Sky Sports",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Rangers get new penalty verdict as Willie Collum scorched by ex officials after Ryan Naderi controversy - Daily Record",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakJzOXU0eXFpREF0b2tSaGlINzFEM3BLak1ZcDFlaFFxQ2dUaW1obk5ZWmNSYmc0U3ZOQVNHT21NUVljenRIX2xPMmI3TXFYN19SU0p1U3pXbzd5MlVkci1sYzVCcldnMDRqZEdSZDJlRzE5a3JHS3o0YTd4eHg0NmhhM2ZBc2NWaTd2WGdIZWE2c1pHMDItODVpVlZ1OWtULS1La9IBqgFBVV95cUxOVDZxVGVyaEdLMHY2R0FmR05hZGZJYVEyaGNGOWh6MENyZW10TzhvdEdKd3NkUkE3QW95MjRfS1JscnNwNjRxLUpJMlNtaVpPb1JOX3BYdUdXSGF0NmRtT2x4UTN2emR5WEZFUWR1QlJtOENHWnM4NElfbk01UG5RbU1kVlY0a0FlSHpLUVc2R3A3WnBlSzZ1SGVreTFaYkRZUGs0WjFkZDNwQQ?oc=5",
-   "published_utc": "2026-12-27T15:47:41Z",
-   "summary": "Rangers get new penalty verdict as Willie Collum scorched by ex officials after Ryan Naderi controversy Daily Record",
-   "source": "Daily Record",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Mohammed Shami wishes RLD Chief Jayant Chaudhary on birthday with video message after joining party - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWURsVUJNdkNmQTY3WmRhdkxmcUprNHlEWFJFSjdpdmZod3JPLWpDb0dydjBfV2xKdlB1ampZcWd5Rl9GUk9fTWg1MkZ4cGxTU3BZOVdURVZZSDg1Y3ZNdGZuU3NmN2k1Tk15SkVQVFY5N1VhMHVTZjFjR3NLejVhdXh2Q1RfRE1MaTE4NlhXU0lEXy1RRnZaQXVTTnBHWnJDdV9ITklqLXBVWHBXSlJlaXB2ZHpxWFZKUG5ISm5sS183amZWY0JJVU5xcHdBNmlSaGlzZXBOT1VLb25iSTh5MHF0UTM5a0VBNVlfQ21B?oc=5",
-   "published_utc": "2026-12-27T15:47:00Z",
-   "summary": "Mohammed Shami wishes RLD Chief Jayant Chaudhary on birthday with video message after joining party ANI News",
-   "source": "ANI News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Sooryavanshi, Iyer, Varma Power India To Massive T20I Total - Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcXR6Y3d6d1FwcUZYbjZPN1ZTR0ZVdlRYSDQ1VjJ2TGc4TGZGbmE3ODhzTF90Vlg5blU3MTJKYVpkSzExbnBZc0o2dGROdjU5M1RwZFVfazBGbGE0cTNDSW1jbFpfUlBvd2pZZHBlek1hMC1fWWtGYjI2LVBjc05yUm00eURvejQ1VUl3ZWU3LWFpSmIwYjI4TXFDZGpDNWFhelVSamZtX2diTU56dHctZTM3aE9mbVJNODVkUlNZMEx4WkNZdUtRLU130gHMAUFVX3lxTFBGVGRjNDUwQlVaLWZLUHBlSGhabWc5TnhKWG9XSDgyMHc0U3k3WlBsY2E4TTJFQkt4RmU3YzRtT0dBYjF1ZjZaejk1Q29kTzdUVlpuYkh0b0FCcDdaeDR3SzVFYTBxVWtnOHdxVXJfUGdjdU9JenU0ZmZfWXRlbVo2RUlDMXhXOURjelZwV1BOTENJTF9CTWVOYzAwZDZocDY3TjNXenIxMmhUWkx1M3c1eTBJd2RBcHlUYXFpWkpHTjNpakd5d3k2QldHNg?oc=5",
-   "published_utc": "2026-12-27T15:45:42Z",
-   "summary": "Sooryavanshi, Iyer, Varma Power India To Massive T20I Total Rediff.com",
-   "source": "Rediff.com",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "'Take Some Batting Tips': Suryakumar Yadav's Sensational Praise For Vaibhav Sooryavanshi - NDTV Sports",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMGZGZU1JSXFOSDdJUXhwZHBXcFozTi13eC1EdmRWanBCaFpQZkdCTzFka0JTelNBamhZUFo0dHNFeUU3U09jWlR4Q0RYdV92cnkyb3N3MDF2NlJhU21FTndLT2dkSE5aS0c0MUZtSkhpTHkyZW1PeXkxUzJIdFR4Nkt5d0RWR2dmaXZ4Vnh3N24wQTJlTi1HSXUwa1pySVpzcWpIM2ZvWEJlYWZWck1STnFPM3pGblhFdlA2Mmx4cnpMZmxqUEEyeUN1WDVEQlRfN2YxUzlXTDE1Q18x?oc=5",
-   "published_utc": "2026-12-27T15:45:03Z",
-   "summary": "'Take Some Batting Tips': Suryakumar Yadav's Sensational Praise For Vaibhav Sooryavanshi NDTV Sports",
-   "source": "NDTV Sports",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "J&K Bank lifts All India Black Diamond Football Tournament trophy in Madhya Pradesh - Kashmir Indepth",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUnA1VDJXRF9JUnk2TXhFalRNdnNkNE8xRWFCd3c2UjgtNkZ1UGw1dE1yaG5TZzYzOE1NVkZIemljMkFHS29WbXpVcEFmZzFkaDRvUGZ4M0ktZTNINW5zcFM4S3JWaklaSjAtVGxNQWlzUUVqMTJMNFpHSGFGZ052cEg5dTZvLWFkaUo5cnNlZ3pjQ0UtVDNZVnBPR0lvRnRRQmZjMW02U0xhOFp4TWxHSWZIQmhZWUZjeEZmWExzQTB2YlE?oc=5",
-   "published_utc": "2026-12-27T15:44:07Z",
-   "summary": "J&K Bank lifts All India Black Diamond Football Tournament trophy in Madhya Pradesh Kashmir Indepth",
-   "source": "Kashmir Indepth",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "15-year-old Sooryavanshi steals the show as India hammer Sri Lanka in 3rd T20I; post 259/6 - Telegraph India",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVFN3M3pGQ0NIbWI2di1vSUlQOEZhV3RWNXMydTQwM3JXdi1vRm9IV3R3a19QNDE1QlFPTGlibmNRNlR5b3lrb3ZacjhyT09fNEloNm9UMHdjUjVMWjNWSUFFQno5UjctX2NCM19LOTJGanFDUkFMMUZldU5EcFUydExvSlBtY3JFVmFNTVZ1NXk4VFlHaUpXdG1PUTlES3VnTm9vTDVXdmprem8zZDB3dUgtNlZuS3JPQW1Bb2lkRkF6cUlwdmwwc1VXeDVJZlXSAdQBQVVfeXFMT05ibDhjc0duTy0xRVBOWHYzUlpNdWhfTVRaWDIzN3RraFlsMlB4Q0ZnZ0k3X1Atb2JjYUZtazBTMm1zTzlha0VYTVJia2YxZUlCenNnOHp0bGVSeS0xbXR2MC1SNTJiYVdlZ0MydGZackt6ZDJEQ0ZhMXpMZjJpTTFfQkdhTHJaTmYwa2hfdmUtekNoazJhNW12Q1YzcUFqeTgwZkhTWlZuZlZKM3FDTjdnTGNhNTJfNUVlalZ5OUUzUEk3OXhTYUh3YVFhYXhjNGl6UDg?oc=5",
-   "published_utc": "2026-12-27T15:40:19Z",
-   "summary": "15-year-old Sooryavanshi steals the show as India hammer Sri Lanka in 3rd T20I; post 259/6 Telegraph India",
-   "source": "Telegraph India",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "IND vs SL, 3rd T20I: Sooryavanshi ends year with record-breaking strike rate - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmJlY3B1ZVRJQTZNSFZ2U0JQSHV4ZHFXbTNYbDJ0elg5VF9OajhkZklUcTdicURVVGFIMVZzMkw3Z21CQklMaG5KSzJQbEp0akdtYkpWbFlPZTdyX0Rfc2NKQS1UTFNyRWVhSExvWS1XaWVCVEt1aWNBTlVyMVM4NVRZcHVIVS1mY0ZKcko0YUdjQ2pxSkh5YTU2THg1NldfSlVaQzIwQldSeC1MeUdKdVp6VTJLNk8zenZpOGNBNFRTVEF2b0dNLV9XWl8?oc=5",
-   "published_utc": "2026-12-27T15:32:00Z",
-   "summary": "IND vs SL, 3rd T20I: Sooryavanshi ends year with record-breaking strike rate ANI News",
-   "source": "ANI News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Reaction as Hearts edge by Hibs in Edinburgh derby",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pwb7xc?at_medium=RSS&at_campaign=rss",
-   "published_utc": "2026-12-27T15:31:00Z",
-   "summary": "Richard Gordon and the team review Hearts 1-0 Hibs in the Scottish Premiership",
-   "source": "BBC Sport Football",
-   "feed": "BBC Sport Football",
-   "regions": [
-    "global",
-    "uk"
-   ]
-  },
-  {
-   "title": "ICC World XI Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tNU90a1pXSlhma0tWTUgzdVlITTR5VTdKMmN4cFZxVVEyRW1RM3BMNXYtTFNIMjZBU1ZlM21ScjNkSE9WSW10R3AtQWV0WHdUUmxzZ3EyeVFKZWxwV1JLNUw5NUtWa2hUQ2daYlhR?oc=5",
-   "published_utc": "2026-12-27T15:30:56Z",
-   "summary": "ICC World XI Cricket Team matches, scorecards, news and statistics Cricbuzz",
-   "source": "Cricbuzz",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "J&K Bank clinches All India Black Diamond Football Tournament - thekashmirimages.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDZYbkYtY0lKczg2a0llRndpejVpOEk0djJGcTBxQkMyT3B5LXVTM1ZWWEpQaWlsQXNQZGd0WjduXzgtQ0hEWW52RURlNVd6dHFyT01jUElKY3pRV0VtWm9BQWNvYWw4d05fX3lWSlBFbVFwU3JNczROVmpNbC1ZaUNhVTdfU2tUbnREek1QYzl6OVJSN09kZVpZd3NEMjB2SVNR?oc=5",
-   "published_utc": "2026-12-27T15:30:31Z",
-   "summary": "J&K Bank clinches All India Black Diamond Football Tournament thekashmirimages.com",
-   "source": "thekashmirimages.com",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "IND vs SL, 3rd T20I: Sooryavanshi, Tilak, Shreyas fifties take India to 259/6 against Sri Lanka - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYnVoQmxYSjJfbFo4WWtLX1dKbGF3TzhzY3V4bERKMWc2Rk5lS1FiZl9CWDhRaVUxeFNDMDN1WVZRZDFsMlBoYkxHbXZqU3F6dURDWlFNc09rMzFfTFkxV2oxTDZleGFKUHpsejJPNVI0NTBEb3ptRkxyTnVCUkRMLXlNcXZ0Mk9vU1Q2UU1FRFotQXVUNGVvb215UV8wMC15T3Q3Z2tFWTRkQzlxX1B2SjFHOGhNOGZSUGwyejVnYnlfVXVueVM4WHVaeERQZFZFUTh4dVp4Zkk0c2pKRVBjTmJn?oc=5",
-   "published_utc": "2026-12-27T15:21:00Z",
-   "summary": "IND vs SL, 3rd T20I: Sooryavanshi, Tilak, Shreyas fifties take India to 259/6 against Sri Lanka ANI News",
-   "source": "ANI News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Highest successful run chases in all T20 cricket at Maharashtra Cricket Association Stadium, Pune - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjR3TEExSmhnUFdNMjhpLURHYkdJMUN6akVGLWNKaDlRWDhWYW5wWEJ0RVZ4dEQ2MlJSVzFCeVdIaV9QdWFmZGN1eWJxWEpFWDNqNER5V3k1eF9EZmdTSUNDSWJuREZUMUNrTnJ6MTFlWkVWbWlJZDV2MkVSbGVjVWhROVFicXUyMEF2TUpwWmVRNXZO?oc=5",
-   "published_utc": "2026-12-27T15:10:00Z",
-   "summary": "Highest successful run chases in all T20 cricket at Maharashtra Cricket Association Stadium, Pune Yahoo Sports",
-   "source": "Yahoo Sports",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Top 10 teams who have scored most 200+ totals in T20I cricket ft. India - Khel Now",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EcTE5RUphY2ZSbUhJNjZFVHNMV2JORTltZ1g1TnFIQWh2dVhhdDFZa1M5MklUelczVGgtenFZMzd5aVJ2ZGR4WVY2dWYtVGtfZDNiSElLUXg5bGlhUUtyU1ZmVnhvLUlTd2ZrM2lDcUxxNDkteWc?oc=5",
-   "published_utc": "2026-12-27T14:55:00Z",
-   "summary": "Top 10 teams who have scored most 200+ totals in T20I cricket ft. India Khel Now",
-   "source": "Khel Now",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Kennedy 'sore but conscious' after Leopardstown fall",
-   "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cv1jjgxwjzyno?at_medium=RSS&at_campaign=rss",
-   "published_utc": "2026-12-27T14:47:32Z",
-   "summary": "Irish jockey Jack Kennedy is \"very sore but conscious\" after a heavy final-flight fall in Sunday's opening race at Leopardstown.",
-   "source": "BBC Sport",
-   "feed": "BBC Sport",
-   "regions": [
-    "global",
-    "uk"
-   ]
-  },
-  {
-   "title": "Historic! Sooryavanshi Becomes Youngest International Cricketer to Hit Half-Century In India - Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLTUtWUFsaWlUREI4Mm5yczhqOUwxSDQ1Uy02YVBKMHdWczFIZU5TTWtFOEliUUNsTzVMalIzZ2dHRS1jQk9KalZEMWpFdm5DSHVTRUE1c0NGRXlpaW9sWlZiTkNraDQ0WklldGdLWnpnaFdSb2txSXlXa2FnNEFQY0Y3Z0xUV1ZmVzg2WEp3a1Z6dHlxaFlKMXVJcWN4NUhpR091V1BhSDNrUWdHSENyLWYyTXIzSm1CRWQ2VmZfNEdKQUFrZjdZdnpKOG9HZlZudGpjV2lYaTZld9IB3AFBVV95cUxPZ1RaNHk0S0RIeTZoWnpGaEJQTDdIOEs3VS1fTE5YVXJ1Q1RZSkZSeUp3aWF0bEVmN09RdEJyamUybENUY1pXT2JfMVF4WVhZZGxrcnFETTRtOEJSRF9DSmFZbF9ESXRxMFJHNXVqTS1oSXdtTU1ENzE5cWVQR3dHdlBmZ1Awd2ZvQ055cTRDbmhUTGM3SVdBU1o1Nzd6T1Y0OG5vWk11TkZJRmxvYmIwc3h3eXcweWEySThQRnpkY09ua0NuQnJYeVhITkJ0MEd1RGZQOVlVSnlvajQz?oc=5",
-   "published_utc": "2026-12-27T14:43:08Z",
-   "summary": "Historic! Sooryavanshi Becomes Youngest International Cricketer to Hit Half-Century In India Rediff.com",
-   "source": "Rediff.com",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Vaibhav Sooryavanshi only behind Yuvraj Singh, smashes second most runs by Indian in single men's T20I over | Cricket - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUXpSMnF5TXpSZF9SQmZ2c3BKRGZBYW1OdndVTXBZRWwwNDJHU2tJa3JZNkdXYkxwTjYtZTZKSXZZaDgwM3FqWlFITUJRWnNSLVdmaDdqMUZMeE5BU2x6REJHRmlSTlY4Y2o3dFdrdWJFQklLcW1NLU9OOWJIcVA5RzU2ajJXRFRBVGJPc3ZaN0p4TVRTNEFUaDk1NFg0d3FFTVZmMFVtd3BoY2dCVXNUT2FsX0F6Wmg0ck9Lb2FsaU9zdnprbFc3LXkxYWZhOGVCSE5McU5xMU5vbGVkZFJtV0RwMkhNWmRLenFkaU1hZ3pwaEJsXzZ2MdIB_gFBVV95cUxOLUcwc2lQNjVXNXgxRUdCSjhHSjdzbU9PeF8xaF9lTUZQdmpPMFpqcVNMWkF0UDU0blVKa3VIRFBGOXB0dzR6aW14MzZUaTRpZ1FVSGt2djdXMDV0OWU0c3JQUkZGdG1DbjMwS3M5WnZEd0czWHRLcUlFNFhhTGRXMUJsU2tXM0FRNFg0Qm1JR1Z0ZVpmWVJFSGJOeXcxbWROaGRKSWhrcngzdXZQQ3VPdzNYWER4RXdfSTBZenl0eDdCOHhRekxPNGFTY190Zk45NlJZMm9XYUcxbmZ3VDhkaXVFV2pWY0U2ZFgwb3JrdkxkQ3luT1JyNzdlMU0wUQ?oc=5",
-   "published_utc": "2026-12-27T14:39:51Z",
-   "summary": "Vaibhav Sooryavanshi only behind Yuvraj Singh, smashes second most runs by Indian in single men's T20I over | Cricket Hindustan Times",
-   "source": "Hindustan Times",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Why Joe Gomez Was Forced to Leave Pitch in Liverpool’s 1–1 Draw With Hull - Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeHRJUzJpbmFXd1FObkRxUmoyMjNHU0x2a193aUhOWF9WYnRLaHNlSUg1QVlzcG9QVjBwdGZHdy1NUzZlWHhtLXpZcVBJZGdlUzlyaHIwUTRwOEJfS2VST3FsQlZqeVVjMC1YUS1tNllQcHRDY1dxZkNSNnNCaHdVWjkydw?oc=5",
-   "published_utc": "2026-12-27T14:30:00Z",
-   "summary": "Why Joe Gomez Was Forced to Leave Pitch in Liverpool’s 1–1 Draw With Hull Sports Illustrated",
-   "source": "Sports Illustrated",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Tejasvi Kuthiala secures silver in Junior E 500m at All India Open - The News Mill",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHdYcHNVZTIwaE42UEpfMmdpVTZhXzV3VE1lTE1xYVNMcWpZSWF6endaclp1VDJwQXBZTjVPNERLSU9NWXRLVHBrQ29WRC1HQ1pNZWFlREFyaWZ6Z05rckdYR1BhZU5WcGtPSWdCdjdBUWswOVR6VjA5N2FqcFpJTDRucllPcVdiXzB2LWlfZVZpT2NNS0lsV0cxNk9ESGxI?oc=5",
-   "published_utc": "2026-12-27T14:27:30Z",
-   "summary": "Tejasvi Kuthiala secures silver in Junior E 500m at All India Open The News Mill",
-   "source": "The News Mill",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "NFL controversy rages after new photo evidence reveals shocking error by refs in Denver's brutal loss to Buffalo - Daily Mail",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1BhYTFhSkpBYTVtTHZ1X2R0dkxBOGdvOExHR25nQkJ1VFZZQTRnV2J3UGx3UXBBRlFQc2MyVUcxVkRGUGN6bFpNcm5fVTgyblNlM2MxMWNiYlh0WHlfUVdVUzhHM3pPek1fbHFndUkydU4zS3VWRUlCZXpNYmRKYm5tYjVhWjlWMDdoQng3VzI2MG5KNDN5Y0J0VjUtMzVLbjQ3TVdaU3RUR0VQUkNr?oc=5",
-   "published_utc": "2026-12-27T14:26:08Z",
-   "summary": "NFL controversy rages after new photo evidence reveals shocking error by refs in Denver's brutal loss to Buffalo Daily Mail",
-   "source": "Daily Mail",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Vaibhav Sooryavanshi Scripts History, Shatters World Record With Unique 'Century' - NDTV Sports",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJsU1Y2bUZRaWhMNktjbkZfVjJvbTlweFNjcHdIbW5XZ1JBSG5mdUNQd0lQS0FrN005eDFpMU5aaXBjbVItTGpXWDUzSEpsUmZhcjVQa0FJQXZZZk1kNlVxcURkRU9NWjU4ejV1cHA4RE1yR0pmRHpFSTlULWFxazUzMWg3QmpHbTRvdWl6dVF2T3VZQXltdUxyNDJscXVmVUQtcTZaaE5kVTRISnZRdDQweWRNWXZjMmxzTEt2MU5INWVqVXZpQWZtRTE3dk9o?oc=5",
-   "published_utc": "2026-12-27T14:18:17Z",
-   "summary": "Vaibhav Sooryavanshi Scripts History, Shatters World Record With Unique 'Century' NDTV Sports",
-   "source": "NDTV Sports",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "IND vs SL | Vaibhav Sooryavanshi Smashes His Fastest T20I Fifty in 17 Balls as India Plunder 102 in Six Overs - Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSTBtcTVDaWxuRUZHY05fNXp6bDNkX3Z5VEQxLU56Y1BXU0ZQTzhZbk15Y0daRjlFQTVhTUhBeWlEZ2NlYWhOdlhsYUNXQmVWS3R0bkd3QUcyYzU0bS1Ea1Y1MUtULU9Ha0FSTmMwMnpkUWVKYTFUVEFhM0FsVzFqY2UyVGFnRjljbFhoS2JvOHNKeGdTLWdlaDI2YkxaSkYydnNUdGpLTUNyZTVWZFZrMks2YTBvSUNKMjRJNXV0UjBwOVVXX0ZYR2w3MU5yU00wcEt5VHVHbHREZw?oc=5",
-   "published_utc": "2026-12-27T14:15:43Z",
-   "summary": "IND vs SL | Vaibhav Sooryavanshi Smashes His Fastest T20I Fifty in 17 Balls as India Plunder 102 in Six Overs Open Magazine",
-   "source": "Open Magazine",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Zimbabwe Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rRFZwb19zaXJ1d1BQZUtOOE9ZZXVUY0lOVjJEaGJwOTBaTmFBZ2YxUElIUFZfdmZIQzJHRXZ3eS1BM2Jjb1UzVjE4bURXME9oQWxYOW53Z0tocXZfd0hMNjV3dUZFRWNjbkpSbnMwQQ?oc=5",
-   "published_utc": "2026-12-27T14:03:12Z",
-   "summary": "Zimbabwe Women Cricket Team matches, scorecards, news and statistics Cricbuzz",
-   "source": "Cricbuzz",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Cricket Team - Cricbuzz",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YQl9aZGxtTUVGMkstN2YwUVpLcHkwZm9rX2pvQlRhdjJjaXc1Z2cwUlM5TjkzQVkwbVo3aDJCbHZqUDMtY0xIR21aMmdLZGdSMFM1WllaLVYyR1pMcWRoclAyWUhTMWM?oc=5",
-   "published_utc": "2026-12-27T14:03:12Z",
-   "summary": "Cricket Team Cricbuzz",
-   "source": "Cricbuzz",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "zimbabwe women - Cricbuzz",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42M0thalNrMFhBMnIzV0RxdFZhZnJldnBqWDI1azZWRk9udENEQl9Idlo1UHJLTmh5amlDTHBqNHdUVVV3bWRWNnZWZGVXYUdkRDJYcmw1SWFzMmZsYzJqQXdEYkkyZDZrbWhXYnp1aG5ZQQ?oc=5",
-   "published_utc": "2026-12-27T14:02:58Z",
-   "summary": "zimbabwe women Cricbuzz",
-   "source": "Cricbuzz",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "From sandpapergate to the Sydney Swans saga: 2026 was the year of the sporting scandal - AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczJrVFpQTUtSLXVWeWRYQjNLdVFSM3FPc3F0UmJydFotdXRQenRXNjNLUzVSMlFuSDQtcjFHS2ZUdzNYMXlVVVQ4MUJnV2RxcmFzS0tFSFVkRlNpQnVsV1VBa3lKOVVGdG9vZUpuOXViQWs0VGNHdmlaNlNESTBobmpqelh4SFozTXc?oc=5",
-   "published_utc": "2026-12-27T14:02:54Z",
-   "summary": "From sandpapergate to the Sydney Swans saga: 2026 was the year of the sporting scandal AOL.co.uk",
-   "source": "AOL.co.uk",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Emmanuel Acho says Zaire Franklin’s controversial play ‘wasn’t dirty’ - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21xejlFNTZBUlVGUjhPLVBrWGtycHE0MGxraHBMeU5vZmJpV1o0eWlVSFhrOEItZFpUOFFRVWdrNW1BWnRxRmltb1VLX19NbXhuaUsyem4xaFViM09ISWFoenZIVnJUOVRYRlFDWXlsVFkyYUJ2VEtUQjRWeFplV2J2RXE5azBGaVVCWG1ZVQ?oc=5",
-   "published_utc": "2026-12-27T14:00:28Z",
-   "summary": "Emmanuel Acho says Zaire Franklin’s controversial play ‘wasn’t dirty’ Yahoo Sports",
-   "source": "Yahoo Sports",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Vaibhav Sooryavanshi smashes Chamindu Wickramasinghe for 33 runs in an over in India vs Sri Lanka 3rd T20I - Sportstar",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORTBydzlSSWo5SjlLeEhZVER5a2wyOHRLWU1xNzNJbXdnUFdMTHI2MHJUMGVBTE53dkJ4dnJGMHlfMTUyQjNadEx2LW5HYzFBTjNhTmJIYlhfMkhtaGRoeXZVTGRYejdkLTRMRGFoRWhVSzJmRUhzSUIxOTZLd3loTVc5N3hRVE45dGFUNng1LWJMTTdqMGxsZFNLMndwaXlmVHJQR281SlFib1BOM1A1UU5vb3c5R3J0R3FRWnZNQ3dCeS15M0NvZV9Ld2hhM2hj0gHXAUFVX3lxTE83VmFKVjljc05Pa0VPT01MQ2JMME1sUXFZSXZ4VWExbURIQS0zTmEwYWRSOWcxSi1OMWhnSFRKSDB1blhwR0xqWEx4M0JoaE9TSGZ2MlBDUDFPQkhvOEZ1RmRaY0lWUHRhS08zeUhuWmtxZ0l6bnBabVpIZkYwenNaWUg2R0xpazVDMmVGZTNpcHhuaVY5SzRQTHlrT3prSDZjQURoN2pVMzFtSUdFQnNOXzRJOWNIekdsaHhOcUVzVm1KMnRrV0EzajNNbnc0RWgtX3F0TWdn?oc=5",
-   "published_utc": "2026-12-27T13:54:15Z",
-   "summary": "Vaibhav Sooryavanshi smashes Chamindu Wickramasinghe for 33 runs in an over in India vs Sri Lanka 3rd T20I Sportstar",
-   "source": "Sportstar",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Century for Vaibhav Sooryavanshi on 1st ball! Bihar teen sends Nuwan Thushara packing for massive feat during IND vs SL - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRTNwdEJYeUdnUXVMRGNoUkhxem1Db2dUb3c4R1cyemJhUjFTY2J2bUpOa2xULVEzcDBwMVl5YVZxR2xPS09zMU5yazZKbkc3RHNBSUdoeU5sT3JhRkQwRlljaVZBa0ZaREF5X2liTmpXa0xXcXp2N3EzZTJBNW9GcnFoVUZzRTYxN0M1SkRhZUxVa1R4RFpEZGVXYlZkelhYUldwOVJlX1RJcFg4eUlfZTZuUVJEMmtKYXF1TGNVdHJWNlRQUUtxeThoUHdWa3lkZUNlXzBpMERsRWlWaFV3NTZLM0c2TjN4SmtNNmhJWmIxcnY1cVJMS0NEMnEyUFl5cUdlVEVIeGdwYlgyRzR6Zm5HLXg2VWND0gGeAkFVX3lxTE5RQVVSQ01yQUMtNkIwNDZsUC03QXpBOGl2THNMUVIyQmk2dnBIelBiU0Nwd0o0Z2pWRU9DV095TDYyY2JPdGRTQmh3RDdSNllJSkJqXzlETlJlUWdOdG5oVnp2WnZaTHQzak56VWdjcFNFTERBUVQ5a2pDQUJuYXp5OFNWaTB3YzhzcjJkS2xNMkNfTFV6bHE1Wm9uSXBJZURTcEdncGlqSHZzOE9ITW03ZjdiS3pqU2xseWZDV2NuVWZwTzlXdk1PMWpDMmY1dW01cmh5aThuQ3V1OUMzcHlOV2cwbUVzX3NsQXhxRUFnVEd3eUhiT0hpMjhPcFh5ZVFLT195UkllcXRQN1dEYU5lQmpHTHI1OUE5bGxJemc?oc=5",
-   "published_utc": "2026-12-27T13:50:34Z",
-   "summary": "Century for Vaibhav Sooryavanshi on 1st ball! Bihar teen sends Nuwan Thushara packing for massive feat during IND vs SL Livemint",
-   "source": "Livemint",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "'He handled it with such grace': 29-time World champion recalls MS Dhoni being mobbed by fans amid Virat Kohli controversy - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXkwbjBEOHg4SUxUZ2hyYU1lem1sTHcwRkU5Nkl3QWhQbTdYdmFvZ3pCd0pwaEgybG9Bc2JHSVZqMTBaWFBjb19qNzhFMEtBS3BwWE1VR08zdmlaQW1ucERSd3ZRZXJDQ05OaGlBWk1XdU9VQ0dxUDZtNC1sdThIQldfNzF2aldqLTZPZA?oc=5",
-   "published_utc": "2026-12-27T13:42:20Z",
-   "summary": "'He handled it with such grace': 29-time World champion recalls MS Dhoni being mobbed by fans amid Virat Kohli controversy Yahoo Sports",
-   "source": "Yahoo Sports",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "3rd T20I: India wins toss, opts to bat first against Sri Lanka as Gurnoor Brar makes T20I debut - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN3J5cU50VVZiRk9wY0oyUkZya2VHYVdtZU1WbThrbVdrdDJDZTB2NmpCUzlrMVF1bHhtamJxZ3ZvdDBack44VENXLXpqOTZrMXBLckxaZm1FeDBwSVpCaXNBLU8tUGNSS2xZS21qSEVOS09SeFhWRFhYanRVSDJuaUV6Ni1QU2ROeGxRMHVaWG1vMXRyNDQzQzdqeml4VXZNbFFMTElFdGZ0aTFwblNjRUhjRThCSER3VGFrWjk5X0VrbDZKT05MbWVtMS1oLW9uQl81Y2M3TUM2c3d4YVNnZnZ3anRfM1J6ekZCMXVRQ1llR1ZVN2pRWVo4ONIBgAJBVV95cUxPbk41TG1XRWNTb3lGT3ZDNzB3WTFrVmtCT3B3eHdkNjhQejNpRWdLNmhicVhCZXdIVEw1d3hhUk54b2ZEVWRtdTZmOWd0RUNBbER5UUVsTkFEcXRwOUZGR2l3VmxzYkVTcVdKQjFEQzA1TGNwRWxqVlI5OVc3T0kwMXprWnRSWEQ2LUQwajlHZjVDcWc5LWJjdEN5QVlJWTl4VmcySjdSR216ZDZxcDZrYlpfRnVYTW81cmlUWjZqZFNtR3IxRVBPQnh6RVV3aUZabmFnZ0VCMnpPd25BcFVyRmdGLUxod3FVWGgzakY3MlpnRjAxOHdGYTlMV1ptZ0Y5?oc=5",
-   "published_utc": "2026-12-27T13:33:35Z",
-   "summary": "3rd T20I: India wins toss, opts to bat first against Sri Lanka as Gurnoor Brar makes T20I debut The Economic Times",
-   "source": "The Economic Times",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Who is Gurnoor Brar? Meet Indian men’s cricket team’s final debutant of 2026 during IND vs SL 3rd T20I in Pune - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOa0pwSVRxNHBTSmI4QzhMaHRHcVZqV0hiTEx2WWh6cTEtazgzM1ZnWGo0dDV6S2tJNzZEVE9PQ0Vza0VYd2pqM1Y5RlY3Rm1rTVhpd3poX19hRWRhTDMwRnJNMndDYm9xMmVYT0VpSWl2cmVvNDZIdUdudGFfbVFGVmlsUkF0WlMtUUdvNWF0QmdxLXJHWENHSVY1b1YwUHRRVG1ER21TbGVDZ1VURE5EWFdiVm9udWJKTGU4RHFYU2ZxM010b1JzZXI0bnlERVZ5YWhWQmxhVnlqSmJZckJwanJvMXd0RjlJcldzZHFoUHE3bnAyMFJORS15aUJpSVNrR2JTYkNB0gGLAkFVX3lxTE0zaEpQdzFTUk1lSDZPX0ZlcFFxdXU4WTJvQjhkdkxIRVZtYlZ5MlNuRHgxZklUNkY0M1AwaVNEaC1NRUlhLURBX3kzM2ZJV2tjT2RXWFlWcDJEdWZLaW4zQUpaVG5HTVdzTGZnNmhhS1ctbnUwVW1VUS1tTml1dHA4QndVRHVNU0FIcWRpRWg0azlZX3NYOVF0cE9IUlpod3hYT0pIa1N6X1dKM3k1V21mN3R1MXlFYnRKb3B6M3V0OUl2Rm81Y0J1Wnh4NGRsM2RfUC1rdWVScjJEWS05YW5KNWlKbE9qaWxXZi1jT0QyTkV1RHZyS0ZJSlNnVEF1NG9oZklLbTJqZmh4QQ?oc=5",
-   "published_utc": "2026-12-27T13:25:55Z",
-   "summary": "Who is Gurnoor Brar? Meet Indian men’s cricket team’s final debutant of 2026 during IND vs SL 3rd T20I in Pune Livemint",
-   "source": "Livemint",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "[FREE++!LIVESTREAMs!]™ India vs Sri Lanka 3rd T20I Live free Cricket December, 27, 2026 - Steady",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSG5hT0tPSEYxNmdKdFltN3RRdDhqMWpFX2hxczU0eHRhdjB4TWF3djQ2MzNsQkJBNDQ2X3Blc0RHekpWampFM0JLYTZndjZ0WjYxaHpRdUotYWItcXdlTzdpdEd0ck9OZVV1N1RUdHJHa1pmbG1JMVYwT183dUJtNA?oc=5",
-   "published_utc": "2026-12-27T13:25:54Z",
-   "summary": "[FREE++!LIVESTREAMs!]™ India vs Sri Lanka 3rd T20I Live free Cricket December, 27, 2026 Steady",
-   "source": "Steady",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India tour of Japan, 2026 schedule, live scores and results - Cricbuzz",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWmc1THFic0JLWk5KdXcwRmprbHNuSlg2MVNobEp0SFYyaXVHNHB1RlNDY2xhSTNOM3I3R1doYVlYaWVyX3lZR0xiR3EzWjJqUEZ2eHQyS3hkenFEQmVySGdFTWNxbVNzT3g2Tko4emxzbnV1ZVFZLXhCbFhfYXhrNndpckc?oc=5",
-   "published_utc": "2026-12-27T13:07:36Z",
-   "summary": "India tour of Japan, 2026 schedule, live scores and results Cricbuzz",
-   "source": "Cricbuzz",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "KIYG 2026 Medal Tally: Final List and Top Medalists - Chase Your Sport",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPXzFZRFBONV9XNEZBdklFVXByUGptV3kxZ2ZvSVhwRVREV2lLLXI4QXhLYVk3aGJNaklRSVJ0MFNTUGhOSEJHeG5JckZka1dVc0lIMXN2cVM1ejByeGRXY2F5OWxGODU1SkdYLTlCX2JRYWtja01RR0dEU3IyVElPSnV3?oc=5",
-   "published_utc": "2026-12-27T13:06:25Z",
-   "summary": "KIYG 2026 Medal Tally: Final List and Top Medalists Chase Your Sport",
-   "source": "Chase Your Sport",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Hyderabad Toofans vs Delhi SG Pipers (Men's) — Preview, Men’s Hockey India League - IndiaSportsHub",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wMXdLYU12NUk1ZWdsZ2JpT1BvRFBiT2Y3cU8zbFNNU2JKVWEtS0FFdy1PYmZueDZXbnIxVWMwSk9Ub2hqcnB2bENLX3MzTEFaU2hSWk1DQWJSQ2Q5OGVOdDhxSF9MOXdqQnZuUDkwYw?oc=5",
-   "published_utc": "2026-12-27T13:04:24Z",
-   "summary": "Hyderabad Toofans vs Delhi SG Pipers (Men's) — Preview, Men’s Hockey India League IndiaSportsHub",
-   "source": "IndiaSportsHub",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "IND vs SL, 3rd T20I, Sri Lanka tour of India, 2026 - Commentary - Cricbuzz",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWNNN3lzbmRjZ2V2YjNuRG10OTJLYWxoUTM4WXA4bEZSNFJwNjVSMTIwUk1Td05NMTdpdHhDYTBrX0RUd2N3T3daMG53cXpKV0xuMnJkQ1NSTnhycWVjX2R6djNuUHJocmlERzFWclFORUdUM2NuTHdSQzhXN0tsamg3ZTNVZ2ZsZ2x1dnl2SQ?oc=5",
-   "published_utc": "2026-12-27T13:02:42Z",
-   "summary": "IND vs SL, 3rd T20I, Sri Lanka tour of India, 2026 - Commentary Cricbuzz",
-   "source": "Cricbuzz",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "'100 times more knowledge': Kapil praises Harsha, advises Gambhir - Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU3UtSVhjWnRUWE5rWmJ3cm82M0tXZWR1UktJOFFwVTFCejFmRXdFd29FZ1gyUC1CdTFWV0xkVl96dExtemdoNUt0c3JhcWtneTNqRVRVQjR2SzE0QmNvREl2V0pDOHEwdTRkS3p2NGljbGpQeW1FdE9IUTdjdzVwQmJQS3c4ZEk2TXVQbF9tQVpLcGlucm5CQm94aHNVbWRhaEh1UlpVYms3YnY5Nkg4WExn?oc=5",
-   "published_utc": "2026-12-27T12:43:16Z",
-   "summary": "'100 times more knowledge': Kapil praises Harsha, advises Gambhir Rediff.com",
-   "source": "Rediff.com",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "IND vs SL Live streaming details, where & how to watch 3rd T20I of Sri Lanka tour of India 2026 - Khel Now",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xLUxVRy1BaU5Xb3ZFWmk0OHcyS2NZT0tEakZyU25KeldoTTBrVFUyS1U1MlRoM3htWjQ5ekhTYW5jVDlGakJOSUZsSkFORkt5MXhfblhYVEZmSXNhdldDclRiTEIxd3hxbm5CMXdWNTBxWkNPTEZ6M0FUTQ?oc=5",
-   "published_utc": "2026-12-27T12:37:00Z",
-   "summary": "IND vs SL Live streaming details, where & how to watch 3rd T20I of Sri Lanka tour of India 2026 Khel Now",
-   "source": "Khel Now",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Okello signing complicates Uganda’s regional title bid - Daily Monitor",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkN2U04waHRuYW9WdjQ5QzhfdXBmckFVaW9xYl9oTm9INDNBOXFrN1RJNkxJVDNvZkZCY0Y0LTFZcUk0SGZLUFVlUGdyZVZhbHNEUGxiV0Zfa3dSQk83VDRXaWt3MTNxRHJYVHNMNENTQ0dETDY0c0tFMm5JeVpiWXZsSllJZUJtRF9obmdsZHpzcW9uYWRXeU12U0xmOGhDTi1peU1GTVJNb3pCQmVqZTZicU5wZw?oc=5",
-   "published_utc": "2026-12-27T12:36:40Z",
-   "summary": "Okello signing complicates Uganda’s regional title bid Daily Monitor",
-   "source": "Daily Monitor",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "‘Let It Go’: Kapil Dev Breaks Silence On Gautam Gambhir Controversy, Calls For Focus On Positives - Outlook India",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWjd3NEh1UVJhWEc1ZzFDajFRTzZQdkZXT0w5SlFhdnlWRnN3TlppcFZ4dFhBdHZyWmVvRy1WTGRBQUJ5SGF5Ql9SSHJJLTBKLVVyQjB5ZWhTMDBIWVlacWZ0QTJsODQ4eC1KM1lDTTdDLVRMWm56VkpNR2FsOTZ5WnE3bXhPandDVzlHaHF0cHNwTHFrLVBTWVpLakFtQlVQOEVCaWdZbTdza3p3NGNzTXdBYmhobXFWaERGSGExU3dxZW92X2llT1NnZTNtMk9ELTFud0lKZnFoYkxUWHlLQdIB7gFBVV95cUxQYkk2Ull1b2RBekIteDN4OEdjSnV3N2IyazduWkRsYm5sTThxOGxJY1JkMTBqdU13WEFVaURRT2xvcTZPbVhSbzVDalNnMnhocTZVYjVRMVF6X2dka0tCNUhIZGtKR0hVUEZ0NV9QeGJtVjVqRF9obzBWQjl4UV9YVWI4alNTeDRIUjJPbV9HbFZSUFFhcm0xZW5ZODVYdU1FNVNsR2dHdEhfWndTNmRobER2cm5DQWI5TGRLVG4tV2o5U0NzM2o3dUYyQUg0LURsUlJEbWhVYWstMFNpaEJNR3JwZzBQdEJqd2FjMjRn?oc=5",
-   "published_utc": "2026-12-27T12:24:32Z",
-   "summary": "‘Let It Go’: Kapil Dev Breaks Silence On Gautam Gambhir Controversy, Calls For Focus On Positives Outlook India",
-   "source": "Outlook India",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "WATCH | Virat Kohli hits out after mobbing ordeal leaves children ‘scared and confused’ - IOL",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzdwcFlJQmVYdFQwRG90SzFybExqeW5IcHJUcVJweGQzS09kRnc0M3FGRGxXWW9TYkg1R0RPak05cF9sZkk5am1BdXNrY1BoOFZFYVRmMmRkWG1SRzluUVJ3cm1hbTcwQnhZY3JBQ0ctLWE0RnAyN0lvRkNyRkNCVExPTzNVek45VHIzLUpqODVJUGNpLU91LXhjT3dTc3c3Q05reFFFZ0V5RXVKZjVyVzZrTlV5eHVoRTUwbV9xWHVTeWlaMTQzVU8yallUMEFtS0tZQkk4M1Q?oc=5",
-   "published_utc": "2026-12-27T12:21:57Z",
-   "summary": "WATCH | Virat Kohli hits out after mobbing ordeal leaves children ‘scared and confused’ IOL",
-   "source": "IOL",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India vs Sri Lanka 3rd T20I: Visitors suffer double injury blow - Mathrubhumi English",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcDMwZXA5dmRlOHdLWDRJb3FMcHg0eG8zTUd5RDc5ZHllemVpMkVLRUU4OEJsX0FXSno2bzRjMmZ6OEZjNW4yZ2UwWDlieW1TSWdnbTJ0dTBDSG1aU1JPd3dHbVpPa2FuRUpEbEVLRFBMSHRVU3E3ZnUxQzFuV3ZMdjJ6b1RBNW9QX0wzeV80elBSU1VKMU1KUzA0ckJqU1BYLWVNVnFtYW9ibWNjLUVQOGE0X3pmZDM5SG5ER252ZWJtWUVybWE3UGNn0gHPAUFVX3lxTE10TUhqa3l3SVZoT2kwT2tHV210bVV3a3p6TlVYYUNvUThwOVNlV2tlVjExVzBiUEp2T05OeFZnSjRULVhDWWVOWWJ0eWxoanR4aGNReC1aYW16MWx5X3QyOUstVi1ZX0tFZEZBVEhDLTUwc0xod2VHU1JUbWFhOVQ4Q3k0QW1rY0JsR25vZmxkUU5lQm5DLUFoR1dpU2NXZkFUMXI0Z1pLQjBGNU1mTDFuajYxZjhaMGpncWtVU2VDa1d2WWMwcVVSOFc2dVc1QQ?oc=5",
-   "published_utc": "2026-12-27T12:15:49Z",
-   "summary": "India vs Sri Lanka 3rd T20I: Visitors suffer double injury blow Mathrubhumi English",
-   "source": "Mathrubhumi English",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Will result of SA vs ENG Test affect India’s chances in reaching ICC WTC 2025-27 final? - Khel Now",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HWWZIYTd2dFdQVThMSXd1QVFRcmw2LXRlUUVtVkN2eGMzRHFIaFJfMnl0bUpKb09oTEcyZVl6QUFCVjg1bWxXZG9wcVFOMzhaRTdaanZicGdWWjRVbUswb21MaFk4bmZlNUR4d1Z4Mm1IZ2syWkxBSVN3TDhlZw?oc=5",
-   "published_utc": "2026-12-27T12:14:00Z",
-   "summary": "Will result of SA vs ENG Test affect India’s chances in reaching ICC WTC 2025-27 final? Khel Now",
-   "source": "Khel Now",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India vs Sri Lanka Live Telecast, 3rd T20I Live Streaming: When And Where To Watch IND vs SL - NDTV Sports",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYVJEVTlPX1phY3ZSYVpJUC1UNG9neEd4TURDcjRmNzlMNVluR1NURW1mTGJkYnByZkpKZFhLRTM0QkFBNGNzNUtXajU2Z1U4UGhtV0xVQzlSN1hwdy1lOWNxcHJBZ2FUS1lING0wT0d1d2thd0t0VXhOMzFrLWZCUVNRamlEY25tU00yaVRvRWkxMDNXay1jWnNsbmoxYU5pbHN3dTlxQ1ZaTzJCTXZQVWNVLUtvYkJSczB3UkFWNXMyNklGMy03Ulkzdw?oc=5",
-   "published_utc": "2026-12-27T12:12:58Z",
-   "summary": "India vs Sri Lanka Live Telecast, 3rd T20I Live Streaming: When And Where To Watch IND vs SL NDTV Sports",
-   "source": "NDTV Sports",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "India vs Sri Lanka Live Telecast, 3rd T20I Live Streaming: When And Where To Watch IND vs SL - NDTV Sports",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONGMwT0JkN1BPS1ZLNkoyN2Zob05qcTUzY2hLUElNemxzaGJPallzUFhTNTFvbXY1Wl9SZnd5MzVuR3h6cXB1RnlWdktYR196VHhORGNDMWVHQUFJeHJnMFRaaF9FNzBfSWhWMDRPc3AtbWdvd1BNQ29HcHNVNWhnOXREUkJzZ0RxRTdQNnc1SG9TN25wYy04T3hSNTBQMldSZlplSlFqUXREc1F0YXphMkx6d1ppb1BEMl94UFJYcHRqUjVQR1d5VGdEWlJ3TUY1TGQzdER0SG1GanVOMjdHOEZwSFY?oc=5",
-   "published_utc": "2026-12-27T12:12:58Z",
-   "summary": "India vs Sri Lanka Live Telecast, 3rd T20I Live Streaming: When And Where To Watch IND vs SL NDTV Sports",
-   "source": "NDTV Sports",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Shafali Verma Becomes First Woman to Score 1,000 T20I Runs in a Year: How She Did It - Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSldGZ2JkNFktZVRlUEpTb0lqQkR3dmxEQllPU2RlbmpWWEJkQlRqeUZ1Nm9xcHpJbWxSY0NrMUoxaExySzk2NWdwcVl3RjRqLURNdmdlaFZIcG0wVVZraVRJZV83d0dpYkRoVFlDc3AzdHBNZl9GM2dscnprQlZGRHVNd1lTR1ptZU9iVVRqd1htb0U2STNuVS1kMFd1WFVBR3BINXk1WHFKcGVUSmV2UUd2b3AzMWV2UlEtLUtPWklPaFNVeHVqS0RjTlkwdXRVcjJFZGUwbw?oc=5",
-   "published_utc": "2026-12-27T12:11:40Z",
-   "summary": "Shafali Verma Becomes First Woman to Score 1,000 T20I Runs in a Year: How She Did It Open Magazine",
-   "source": "Open Magazine",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Cricket ace Virat Kohli hits out at fans after they mob his car in India, frighten his children - Gulf Today",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVmpua0pOaTU4dk9NQ2pGTlFOME95QVJJRFdVWjNsTWY3R0pSbUNRdEZtcGsxa3pVWHBiSEZMYTk3Z2ZxZFNqQXdCd0I4VER2Sko1c21WZllPVmNZZm9MbnJPUHA5VmNua0xLQ0hjUm1VellQd2tEUGh3bmREdnpFT0wzbkNUblBHTzg5dnEzQ2pYS0xCU3BDM1QzUTJub1NKTC1YeVJLUGhoZnRiTkxaTHlyUC13SmYxS0c0aWYxM3d3dU5uUHZsWHk1SGMwQTk1ZWc?oc=5",
-   "published_utc": "2026-12-27T12:08:27Z",
-   "summary": "Cricket ace Virat Kohli hits out at fans after they mob his car in India, frighten his children Gulf Today",
-   "source": "Gulf Today",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Cricketer Mohammed Shami Gets General Secretary Post In RLD Ahead Of UP Polls - NDTV",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcDlMUVRXNmhQNU9UQU1Nbm91YV9nal8xMlRjak56Mk1NYUthTGUxR2pTN0JwckJad3ZMb3dINi1scUNuWXVUWUpVQlpFb3FMOVdXUlBsallabU85dFR1VXo5TjloN0lTM3dUYlVscEtSUFE2VU1vUWdfSWtWbkswblNNNEJyczhXTWltX0pFaS14eExRTkR3LV9QbUowLXljTnU5QkthWWRIWG1ZX2Vmb3NKUzM5NW1uYlHSAcIBQVVfeXFMTjRXcWpoamJMMHNlTUdxVFo4V0tBTXBFMndjU2lnZ19teURMWFhBOEY4U05Ha3QxcGdvOWxZYnlITUd3NE1ZT0loWFUtcm0wYnEzeExtMnNXY0hMR0podDBuOWdCTW5fQ25ZODZsSmIxWVFBM08zLVVuczVBZmZsZW1MRjJqU3JFWEJCS1Ztd2RER2I3Y3FzZnEzR2JValRwOS1ER3ZsZnJYZEtmUi1aazVJS0lIOGZTZXJuQUJvTGJLSkE?oc=5",
-   "published_utc": "2026-12-27T12:08:07Z",
-   "summary": "Cricketer Mohammed Shami Gets General Secretary Post In RLD Ahead Of UP Polls NDTV",
-   "source": "NDTV",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Dragons end hoodoo and Davies under pressure",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o?at_medium=RSS&at_campaign=rss",
-   "published_utc": "2026-12-27T12:08:05Z",
-   "summary": "The talking points as Dragons and Ospreys enjoy wins against Cardiff and Scarlets in the first of the festive URC Welsh derbies.",
-   "source": "BBC Sport",
-   "feed": "BBC Sport",
-   "regions": [
-    "global",
-    "uk"
-   ]
-  },
-  {
-   "title": "Indian sports wrap, December 27: Sahaja Yamalapalli wins ITF title in Pune - Sportstar",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNC1Gd2RUc1M3bk01bkRGSWUzNDhGY3ltdHRqTEl0M0FoTFc3X2laSUdmZkNxTVpuRjZFaElDOUdnMTNBdTVleGVrc180VTM3MUJTNFpydXVDdjA5U2V3NjRpdGhoazZiNnZReHVPRXZ1ZjlGTHg2SFVfM3g4Mkc0cTk2RWpmb2FPUk5wZm9XUmYxRmQ0dHJqOFZ4d0lrQS1ZTDdyVlQ4clM4VkdOTWZpS0cyaWJWT0NXTFlzMnE2T3B4bkQwUHRrM2ZnRTFLV3hLNFHSAdgBQVVfeXFMT0lrNXFWZk1Ic0prWG5aNEtiTDV2ZWo5ZmhlWXhRZ2FjRHFRZlRqcGtPTWthN3E5WUc4OXotVnJTLVpxeHBTelZBbTZPWFNGajByTXEyX3kwb3RvdzJNcVhXSWN2QmJMV19FSHZYb3NjanA4V2d0SkFVX3ZNdVMtLXM1cjZ3c3RDOWRkV1VZZFlpRjZGc21idl9vak8yUVhfbWFFUEFveVVOQ1pDUndzVzFfcFlud2VnYkUtaDBHYWZrM2NzbGtXTmZqTXVyYVhENUhabWplRWxI?oc=5",
-   "published_utc": "2026-12-27T12:05:25Z",
-   "summary": "Indian sports wrap, December 27: Sahaja Yamalapalli wins ITF title in Pune Sportstar",
-   "source": "Sportstar",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Root becomes first batter to score 7,000 runs in WTC: Pant slams most runs for India; no Indians in top 10 - Bhaskar English",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRHNfMVF1czFEaDlDSmNJb2NDMFh4LVVhb3dEZHRNT1pkYmx3My1weTBqeUxKUFo5MzlMMWVkNHh2Y2tYUThQXzljeXpwZ3VNMTI1U09tNmtWUzd3bWVJcmVTSW1SdnpYRkw5VW5HU1hnS3Y3NElKcUhNS1A2cHpyaG9jRm9mYUJ6dG42Q0loN3ZmalFMdDRSUC1PeFhXMzg3S2x4eHluY0pvUXFiVEhSOHBuX0xvUDFiaG5GbFVBYklTcmV0eV9Ea9IBzgFBVV95cUxNMEhhc2NPUVoxVkI4S2hvbmdIN0tsYjNMWEw0S0QyT2k1MGwyYjctR04yWDFWMVlPZnpnQkhqV2dvUXA4MV91NFB0X2xSdi1DbmpMYy1LMnNQYzRHVWwyQm1YVTVhc0F5eWNaZTI5Zk1wX2NGMFRPaWM3Q2R5X1JFMmlvRW9IOUF5UmlrZW5qQ0ZOQV9iR3E5T19zUEhBMVdMaEM3N2RSSnEwMTZHbkU3Q2tRZVVfY0ZqcW1nYW1qemQ0aUZEMUNNLV9rYktkZw?oc=5",
-   "published_utc": "2026-12-27T12:05:24Z",
-   "summary": "Root becomes first batter to score 7,000 runs in WTC: Pant slams most runs for India; no Indians in top 10 Bhaskar English",
-   "source": "Bhaskar English",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "From Field To Parliament: India's Sporting Stars In Politics - Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFJOeWxiUHQtalVjSXhVYU1XOHpxTGVwTFhfQ2hvRjlsVXhvZnp3MVc1Vmo0N19xbk1XdHFHekM3T1daMktraUQxcTNGbWRJWThmUjJFVVhjQVFBWlZMVkpTeFpmSzM1ZGJubmJENGVqWUVEMlE1SG92RkNtc3FZSm9iVHN0eFJUbGpLek5wS05tSHVPbnM5TnBIUWlHdmd1cjBTSXpkdE_SAasBQVVfeXFMT1B4SnhMXzM0V2x1Y3dnOUV0WXZodnlXNUxtc29rMlV3T1NsM21VUnlyS1RvajlRTmFYaUE1aVZuRy1lcVpvVVdnUUNJNjdvT0dUelFBU0p1YUJGaS1RczNzMEhpUE0wVDRxalRUV1ZpX3hmcThQOWVkbmNhSEdkM1dlaG1KMkpnUlUtVVRpM3NkMnJtYXMyeFdHUkt0aGFfOHJGa05SU2VpRmpR?oc=5",
-   "published_utc": "2026-12-27T12:03:13Z",
-   "summary": "From Field To Parliament: India's Sporting Stars In Politics Rediff.com",
-   "source": "Rediff.com",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "'Not a finisher!': Head coach Abhishek Nayar reveals KKR's specific plan for Nehal Wadhera - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUUY1R3IzS0gwSlJkNTBLWU9PZ3J0aWR4QVdhOWRXUlZ1N21ha2J0ZzE2SE9uYVlLbWxaVURSZml3V0M2THUwMGh0Rkx1Z3pveTZzT1J1azhrYzNnU2FRNExRQklNaVJKQ0pKV2dmVXJBWXEzY3JfQnRxNDJDNXhaYmR3cTZqNkRhVC1uWHJfT2dlc3lScHFsMERkanFnWjFNSzB4ampOeXlEMXRBYjQ2eXJsbUxSUnN2ZElHaThpa2NfU0huaDV5aWl4dkw4b2phZkR0SDBQQXpjWV9PaU1kcF9ad0lUOU55MmE1TTRlTG9yQ19NY1IzLVdFYm9CZU1kdE5Cek530gGLAkFVX3lxTFBBRG5JUjJlVkdmMXF1dzloLXhxaG5ZUG16eEpPb29UTk1rRWppbG5PdmNPZlhrRzBoS0FyOW40TExjVDZyUVlfa2VCaU1LLVdiLW5RNXplcW03dW5aLTBPai1JN1p3RU54YzNDUE1xUzJlMFlPLW90MGUtSmRYN0RVV2FhMXJPNE9kRDB5VmV3dThRTmJlVGVLVE9QOXJfMVMxZGo1cG5xWFhTZWdnX0didkhFcHNvdk0tOE5vNnpkT0NtSzA5NTN1d1NjcTA4T1ExM1Rlb3ZGQ2ZHYVlFU2w3SGRDVXRjWVpWTWZvdm1aeVZIcTdGN05saGx3c0pMMngwcGFTLVNlWlVtUQ?oc=5",
-   "published_utc": "2026-12-27T11:55:00Z",
-   "summary": "'Not a finisher!': Head coach Abhishek Nayar reveals KKR's specific plan for Nehal Wadhera The Times of India",
-   "source": "The Times of India",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Dushmantha Chameera, Binura Fernando ruled out of India vs Sri Lanka third T20I - Sportstar",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3d4TEREZjlWMmRKc0dpUmxBRjVaS3h3REsxMWkwd0M3Tklxc1JYbDI2N3RpZVFERzNfODJ3VW5ETkprc1pFeWc4X0t3bFVZTWZ1ZU1KX085cGVLTC1kZlgteXRPcDZGMURHYkNERW5WLTJHVU1wb21kR2F4TWdwUGVRX3R1YzNTcjRJbEpGVVVNS0VHeFI1ZHhEQTI2blZBeVQtSHRvNnlHLWxHT3ExOEh2RlRNRVNEcEJVcklUb2FVR1o4cmNCVTFzd0pONkZRdTNyTWp6UDhmUTR6RFo1YWNlYlI0UdIB7AFBVV95cUxOM3FmUnJMT0lCVjNLVDFuOVNnT201Tm9aUW1xZEdCUjV5MVJtNFZWTUlhUDh2Q2JPSGhvZlNIb1BubnVWbEpVUkc5QjBLZHFhczJ1ZV9kX09sb0F0TnFqZVRMakEyMU1Nd21wTUEtS2lQZm9HOU1vQnFuWnNhZ1ZZbkVERy1WdjB4eDBpUVJsNW5VRlZhQWtKZnJQamsxbWJJQURlYnYzSDh3SVZlczF2bDZ0MUE1TUprU2xxTlA5ZHN1RDl2TEFILVRXaE1XdnZqQXRqc3pNd0pMTTg4cUs1YnFCMHc5b2ZUX2F0Yg?oc=5",
-   "published_utc": "2026-12-27T11:50:46Z",
-   "summary": "Dushmantha Chameera, Binura Fernando ruled out of India vs Sri Lanka third T20I Sportstar",
-   "source": "Sportstar",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "AUS benefit from controversial wicket - Fox Sports",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdy1YbGltdWJmMDFWNU9GRUFXMV84WXVFME40YmpBQzV6MUtJRE84LTMyNGJDNWZiRHFwZ2hua3dMcU81Qk56R05vME5nWExSMkp4cVl0TGJUb0hNTjZ2Ti1UcTBSNzkzLXJhRnVZaEdlY2hULWNyQTFDeFB5YzdWNUMzcDE0NEoyZzhtc1Y5SjV0UEFqdFhxLUo4OGR3ZGQ0NnJmeVpWcmVCN2k3b1ozWA?oc=5",
-   "published_utc": "2026-12-27T11:47:35Z",
-   "summary": "AUS benefit from controversial wicket Fox Sports",
-   "source": "Fox Sports",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "India's Kohli slams 'frightening' fans, urges privacy - HeraldLIVE",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWl9ZNmVOUTROVDhram90NVh2YkMwTnNQNlQyOGxHSkRmdW40a3ZXN1JkaHFoRlBpSC1nZFYzaTZ1T0dxZDh4V2o3SmJyTzZibGpwSlRDNzdNX0hhdkhIclNPdWNsd2wyYzlFSmg3bG9MUmpNMkQ2YmpZR2tORUZSS1hKTlhnaldDcUVpVExLNVhGSGRXbjlz?oc=5",
-   "published_utc": "2026-12-27T11:43:38Z",
-   "summary": "India's Kohli slams 'frightening' fans, urges privacy HeraldLIVE",
-   "source": "HeraldLIVE",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Uday Saharan smashes most sixes in a Vijay Hazare Trophy innings; Karnataka's Nikin Jose slams five tons in six matches | Cricket - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMlBaSFp4OWFsREZhTmxLdUJPREtSSGlsRXJmcW42UnZUMnVtVE1zN0JUQU4tU1U0WUFUcDQ1RUVVQjhTLXZTX1lFaWx2UGcwT3ZzS0lQbWRQSVpRak9CcmY2LW03czM1eTJPVnl4UUlydkdUZTBnMHpuQUF0VlZGck1aOTRJUTFDWHBsOThDdVYtekVvM2VvTFc2N3FDN3piWmpHZ2tEbnlKUm9fNm1taTE0eHVveTRPN1dxenhOaHB1RzY1TzdhNzNPVVBYYVFBNlFYZ3YzdDhEX256VEFtMjVWc3U1LW9VamZFZlBBQUczQVRYSlVURy1EZEU5VGd1SUlFSWU4Z0PSAY4CQVVfeXFMTUJFa2lPVlc3cGtZeDdta0JvQ3pXSnNWN1NLendlQmM3dkFWMmU1ZjA0dTRjekZXUHhxZzFaX1ZzbkpBdkIydGtyVG9yVEdHOGVGMkpNY2tLUW9hQ05HdnhXSlVHMC1pbm5kcm5rNGpCY0hxaUlWZDU0REQ3VEQ5RFJxTjNrcTl5TFlDY29IZnh6c0s5YmJ5cVppSW40REpRQ21IS19vOFNqUWc3NlpYVmZrU294R1JhYzBCRGpsRWdxal8yaWJPNWFrOFA1NURWZmZWRDhWNndqbUpIS2dKUzZORVE0S2VWMFRfeGo4aEdFNHhWNDJ0WkhsVlBJc1NucUtMWHVwd0FhcGpxVS13?oc=5",
-   "published_utc": "2026-12-27T11:43:00Z",
-   "summary": "Uday Saharan smashes most sixes in a Vijay Hazare Trophy innings; Karnataka's Nikin Jose slams five tons in six matches | Cricket Hindustan Times",
-   "source": "Hindustan Times",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Abhishek Sharma’s Punjabi Boliyan Sets The Mood Ahead Of India’s Last T20I Of The Year | Watch - Outlook India",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV1F2aW85VV9nT056c0xZSUhkcHNVQkNCNlU3aWpNNS1pbDVEb1VSUGllQ2t4el9sd0hCRzhGMFdoQ012ZFQ2a2JNbXF2S3E2TXdWcVZ1MUNTaEx0a20yQ0ZjYUhGQXp0SGxSTTRLYmo1WE0xdDJNUThmbmFYbzVNVUM5WXcyWTM3NmhLX2VTYkV3eWdoVWNnLWNrU1FBcnVlTnpPbU5WNEM2SHM4V2lmcjVQVVN1MHZnT25LNFN0NWrSAc4BQVVfeXFMTnhYTUNraUZMcktiYVdFQmNfMUw1TXFZbVIzQkxYVjJZc0RVQ3dPLS1scHMxSXBUcEU4T3hBRzM2YTd0Y2Y2QlJ2ZFU2SmJmWEswcVdvcmJDWGF6N3J2THhDRDFEbUpXeEJ2amRKMHdpalR1THN2OEloUkhOQTQwaGM1Z2EtWGxEdV82cDQzX1pETlg3OUs0TWh2TkhmRmRIZGI5b2I5YmdYYk5ua2dPMk9ncG4xdDdxTVlFclBCRF9PVnM3MGFOZy1nYkF6N0E?oc=5",
-   "published_utc": "2026-12-27T11:41:02Z",
-   "summary": "Abhishek Sharma’s Punjabi Boliyan Sets The Mood Ahead Of India’s Last T20I Of The Year | Watch Outlook India",
-   "source": "Outlook India",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "AUS vs NZ, 3rd Test: Test hangs in balance after Rachin gets four, Aussies take early wickets - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUWREdVdnN09GbkppWEdsUlM1Q1Q4ODcyTVBLU0ZBdkE2d0NuMzdHcm1EVVVrVFk0QWVEZ0M3M1hEaENXaVdXc2lUUDZKSWVCT3pZcnhpSEN3VkRoc1JST3F0R2lnQXZJR3JLTG5WNmQ1QmU3SHFUeXFDeW5DXzJscTBwQlozc1N4YnRhc3k4LTlBYzJjNDM3NFZ3bnQwTHUydlczbVF5Nk1MVWdfcVdKWFFveTFvVmE3UDVVNTg3RXQyX2hJbXpMU2VXNU1iZG1rbWRidlZfekpPbHZtbEt1RVhR?oc=5",
-   "published_utc": "2026-12-27T11:36:00Z",
-   "summary": "AUS vs NZ, 3rd Test: Test hangs in balance after Rachin gets four, Aussies take early wickets ANI News",
-   "source": "ANI News",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHZNWjdIVHkxN1VJYVI2T3NlVW5WTlA4Vk1ob3hDQU8tclJsaDRTMFVfZnlnT2NsekFHSXQyMkd4OFZlUURlbmRXbjhFejk4MVV3QUdBd0dlQ2VCZlkxVXZzZXdLbW9ZLXdLS25TZ1dfc0VrajVZXzFZQmVRM2ZLcGVrTnN2MEktTGpKTFNRMGM5M2lKdll5STZwTjNsb1hvSThZMTkxTGQtc2Z3UDNTdG9GR3jSAboBQVVfeXFMTldVZllvc05GeXltVDAybHBnNWtFUW5qTjFTV2UzS2J4NllwVTBGMHdGbzJwMm5QT2w3V0RnckZoSUkyenJQYlhSV2NOSjh6ODVQUnA3cGVBYXI4TkhHSnFldktjZVpUaW5scHVIS0FFMnZNcHBSN2R5azFwS2ZkajNXU3lwcHplZFJzc0FKOWxxSDduQzRLemtVRGdGUlVNTWo5RVJNV3ZtUTNNWkFxN1IwSE1ick5JVHVR?oc=5",
-   "published_utc": "2026-12-27T11:32:13Z",
-   "summary": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy Al Jazeera",
-   "source": "Al Jazeera",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Men’s Cricket: first T20I of five match series between India-West Indies to be played in Lucknow today - News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1puVUZYVmM0VmtuSnRZa3hDOWNoQ3BMRXBFWGpTWFlCc1lscFBTZ09vSmJUVkVYaUxnUTE0VndOalRBR0NENnUwQ0NtMzYyaDd6bDh4ZTRuS2t5YVFNSDNRWGgzTWI1RDJ4NHJOUGwwc1FzOGdrVXRHSmo4YlRKQUk4UGIxMExIVjREMjRUNHg5dkN4MkdUYW1LS2VFYkdRMHh4dzJvQ2RyOW1DMkpLX050dkg2dlRjaDd3VlF3ZElVZzVB?oc=5",
-   "published_utc": "2026-12-27T11:31:18Z",
-   "summary": "Men’s Cricket: first T20I of five match series between India-West Indies to be played in Lucknow today News On AIR",
-   "source": "News On AIR",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Hamdan bin Mohammed welcomes guests to World Sports Summit 2026, opening tomorrow in Dubai - www.indiagazette.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb3FHUmVlV0VnU254c2dYVFFfQS1YR0ZhTk9MR3ZDTGtWWlhMd19UWVpSeTJ2UTFPSGZTdlpCMXhZTEtEa3hlV0RsOW8yWkM3OEI2NnE2TldtZGNia1ZydE4tbXhldzJUa3h5d29wSzA2SEZobWUzN3hkbzJGWS16M1B2ZHFzRjE2QkgxYlhlTE1kMGpYV3ZXSHJtRU9xRnp2SDRMRWZ4aXFKSHg4WDBObk1JUXdrejFfMXF3WWpHX09vMmJMT04yVDNzamhxdw?oc=5",
-   "published_utc": "2026-12-27T11:30:00Z",
-   "summary": "Hamdan bin Mohammed welcomes guests to World Sports Summit 2026, opening tomorrow in Dubai www.indiagazette.com",
-   "source": "www.indiagazette.com",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "Brits calls for basics reset, not complete overhaul after India T20 defeat - HeraldLIVE",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTHRqM3pZOG9QVXpQSEljZmtLLUpBSE5TS3BFMEhxLVBrWTZ3VC1LNVNLN290d3MxdTg1a1dNSl9JTTZLMnhnR1Q3b3lzQnZ6dnUyLWRzMktOU2drT3JNNXktWlJJTy0xeDAxNldBWUd0Qm94TXlHQUdfX0hDTExydmRfUU5sYndpVFpyeEFlYU9DeTdJYnlZOUdXdzNiTThnR0RRb0IzaGwzNmh0Z0F4bzhFeldPUTY2OHNCczAtVW0?oc=5",
-   "published_utc": "2026-12-27T11:26:17Z",
-   "summary": "Brits calls for basics reset, not complete overhaul after India T20 defeat HeraldLIVE",
-   "source": "HeraldLIVE",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "National Anthem Controversy: The WNBA Needs to Wake Up - NGSC Sports -",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXhxc0hmTkg5Y2JfS0F2OVROX2FUQWsxUFZTYVhEcnRMazZ3d1pBdnFtcWktbWVJNzMyakpVY1hQTnhFZGNzSThVT3l0ZmpIRVM4ZXcxd2pGa0M5aXBGemxKUUEza2NJNl9rN20zUEhLQWxic0JkX1cxeEZVRjZVQngtOA?oc=5",
-   "published_utc": "2026-12-27T11:24:31Z",
-   "summary": "National Anthem Controversy: The WNBA Needs to Wake Up NGSC Sports -",
-   "source": "NGSC Sports -",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss",
-   "published_utc": "2026-12-27T11:22:46Z",
-   "summary": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
-   "source": "BBC Sport",
-   "feed": "BBC Sport",
-   "regions": [
-    "global",
-    "india",
-    "uk"
-   ]
-  },
-  {
-   "title": "Five staggering Indian cricket statistics from 2026 | Cricket - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1E4cTBXWE1yYU1EYzBZOWNCRU1fVVVsSXJDOTdWT1ppWWQ0YnE2aXRPY3pTZ2xoYnVLeXNrdlJqZ20xaGxnUlZrZG1IT0VmWDlCMU9hM1BWakpyd05nVURmZUNhZ0RXZ1BxU3ZrWUR5cDR4dzZRTTB2a2pXeUJaV3FYQUtqbFhzd2NJR0xvNHR4ZWYwd09ESWx4aHBicm9HbHY0TWRkcWxvak02eWQ1M9IBtgFBVV95cUxOSVBlQnAxSHdjX01xYmNMQVpuTEtNdzhQNF93aWdGTDZPa2huS3dGTjlJMXB6T2xlWGRXNTA2NmVLNl9PcWFOcFRDaFZqY1VDOVJqVENfNW1fZ0EwamREUHMyV1M4RGs3QkYzTTJmZ3dncUN2X3lNbUZsNFE0WXlyOUh1Vi0yby03YWVQNHZKNXNwZUdhcHVZd0drdWF0WEloSEFoZW9TamNFakxqUHZ0eFdQSk9EQQ?oc=5",
-   "published_utc": "2026-12-27T11:22:37Z",
-   "summary": "Five staggering Indian cricket statistics from 2026 | Cricket Hindustan Times",
-   "source": "Hindustan Times",
-   "feed": "Google News: Indian cricket",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "FKFPL 2026 Review: Gor Mahia's resurgence, managerial merry-go-round and legal controversies - Mozzart Sport Kenya",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1UtQnFyaEpqV2V5OXh1VF9WNTJ2eGZvVl9sOExBLXJEekFocnFRaW0zNDRPbE9icTh0OGhuWDZjSzg0dzROQXhnWW1ldm5BcmpWekJwcTRCMWw1a0Fla1RqR1VfSl8yNzUzamNyWEdaS1oteUV4UHlpOUZSa0pvYnlrVkVidWlGMW0ybDkzWnFKQjZSdDVnSFktUzhFcVYwdmFORy10dU40N2JfdEYwLVB1S2M0WjAzTGFjLURYdHU1ZGZLbG1GN2UxdHNKblhweXBicQ?oc=5",
-   "published_utc": "2026-12-27T11:17:06Z",
-   "summary": "FKFPL 2026 Review: Gor Mahia's resurgence, managerial merry-go-round and legal controversies Mozzart Sport Kenya",
-   "source": "Mozzart Sport Kenya",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Range Rover Sport Electric: Launch, Price, Features, Spec, Rivals - MotorOctane",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1janY4NUYyVGNQa2RNX1cyTFBDNmNkMUF4dTJadXVUczcydEZ0VnczOFVpVEFpU3laMlZrSU5kRTJ2OHhoVWhXT1QtQ2ZzeHc2ZVZobWltRXRXdnZBYS1DaG9fSU11VGJxNjRGazN3?oc=5",
-   "published_utc": "2026-12-27T11:10:48Z",
-   "summary": "Range Rover Sport Electric: Launch, Price, Features, Spec, Rivals MotorOctane",
-   "source": "MotorOctane",
-   "feed": "Google News: Indian sport",
-   "regions": [
-    "india"
-   ]
-  },
-  {
-   "title": "F1 Abu Dhabi Grand Prix LIVE: Updates as Hamilton and Verstappen go for F1 title - The Irish Sun",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzFXNE1YWWdERDVlLXVKbEFrbXZISkFZN1lpSDlNS0kxeDNPbXdmU1pXSmVBcHJrbHJjeFZ2dnlBU3ZmSm9BbHNmLVV1Q3NQblhRWlVxanllTGJOMXdEUGpZbl9aakZQZGQ3djZkcXF4MVZkRnM5WlEyTmNTY0QyZnZybTZUWENianUwc3NhSmFETGlmVXRGUG5jeWtPNGVTZmFSYk1iaG8?oc=5",
-   "published_utc": "2026-12-27T11:08:25Z",
-   "summary": "F1 Abu Dhabi Grand Prix LIVE: Updates as Hamilton and Verstappen go for F1 title The Irish Sun",
-   "source": "The Irish Sun",
-   "feed": "Google News: sport controversy",
-   "regions": [
-    "global"
-   ]
-  },
-  {
-   "title": "Khushi Katariya joins Hyderabad Toofans, eyes Indian team spot - The News Mill",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM09MTWFVc1J5cVNxY0QxM2RYci1pelRKRDljMjJGV1Y4d0YxamRDX2VwNHVXZFdSc0Q4dDF2WGNkMUtmajhsdXlMbEpCU25JczhhelF3bXF4b3JMOFNmUC1mcDRKLWdoalFjQy1WbE5TWnExZjdPSnJTLWFVRGZFY0hsRlozV0JvNmlNb0xXNVc5akVlNFRRUnBn?oc=5",
-   "published_utc": "2026-12-27T11:08:12Z",
-   "summary": "Khushi Katariya joins Hyderabad Toofans, eyes Indian team spot The News Mill",
-   "source": "The News Mill",
-   "feed": "Google News: Indian sport",
    "regions": [
     "india"
    ]
