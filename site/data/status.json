@@ -1,6 +1,6 @@
 {
- "last_run": "1 Jan 2027, 14:50 GMT",
- "last_run_utc": "2027-01-01T14:50:38Z",
+ "last_run": "1 Jan 2027, 22:38 GMT",
+ "last_run_utc": "2027-01-01T22:38:56Z",
  "failed": [
   "football-data.org",
   "CricketData.org",
@@ -69,13 +69,13 @@
   {
    "name": "News: BBC Sport",
    "ok": true,
-   "count": 42,
+   "count": 31,
    "note": ""
   },
   {
    "name": "News: BBC Sport Cricket",
    "ok": true,
-   "count": 22,
+   "count": 23,
    "note": ""
   },
   {
@@ -87,19 +87,19 @@
   {
    "name": "News: Google News: Indian sport",
    "ok": true,
-   "count": 44,
+   "count": 15,
    "note": ""
   },
   {
    "name": "News: Google News: Indian cricket",
    "ok": true,
-   "count": 71,
+   "count": 30,
    "note": ""
   },
   {
    "name": "News: Google News: sport controversy",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "note": ""
   }
  ],
