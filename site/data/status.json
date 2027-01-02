@@ -1,6 +1,6 @@
 {
- "last_run": "2 Jan 2027, 02:54 GMT",
- "last_run_utc": "2027-01-02T02:54:36Z",
+ "last_run": "2 Jan 2027, 13:28 GMT",
+ "last_run_utc": "2027-01-02T13:28:23Z",
  "failed": [
   "football-data.org",
   "CricketData.org",
@@ -37,6 +37,12 @@
    "note": "RuntimeError: GitHub's AI service is not answering requests from this repository yet"
   },
   {
+   "name": "Wikipedia: 2026 Diamond League",
+   "ok": true,
+   "count": 0,
+   "note": "no dates in the tracking window"
+  },
+  {
    "name": "Wikipedia: 2026 ATP Tour",
    "ok": false,
    "count": 0,
@@ -46,7 +52,7 @@
    "name": "Wikipedia: 2026 WTA Tour",
    "ok": false,
    "count": 0,
-   "note": "AI extraction unavailable this run"
+   "note": "KeyError: 'query'"
   },
   {
    "name": "Wikipedia: 2025–26 Men's FIH Pro League",
@@ -69,13 +75,13 @@
   {
    "name": "News: BBC Sport",
    "ok": true,
-   "count": 28,
+   "count": 34,
    "note": ""
   },
   {
    "name": "News: BBC Sport Cricket",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "note": ""
   },
   {
@@ -87,19 +93,19 @@
   {
    "name": "News: Google News: Indian sport",
    "ok": true,
-   "count": 4,
+   "count": 38,
    "note": ""
   },
   {
    "name": "News: Google News: Indian cricket",
    "ok": true,
-   "count": 16,
+   "count": 84,
    "note": ""
   },
   {
    "name": "News: Google News: sport controversy",
    "ok": true,
-   "count": 3,
+   "count": 7,
    "note": ""
   }
  ],
